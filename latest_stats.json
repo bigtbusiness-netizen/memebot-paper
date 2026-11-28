@@ -1,30 +1,30 @@
 {
- "updated": "2026-11-28 16:12:12",
+ "updated": "2026-11-28 16:42:22",
  "final": false,
  "pid": 2534,
  "started": "2026-11-28 12:27:09",
  "ends": "2026-11-28 18:07:09",
  "counts": {
-  "launches_seen": 4922,
-  "candidates_evaluated": 169,
-  "passed_filters": 10,
+  "launches_seen": 5745,
+  "candidates_evaluated": 185,
+  "passed_filters": 12,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 109,
-  "dev holds too much": 16,
+  "dev already sold": 116,
+  "dev holds too much": 17,
+  "weak live activity (#m buys/sells/volume)": 10,
   "bundler rate high": 10,
-  "weak live activity (#m buys/sells/volume)": 8,
-  "mcap out of range": 8,
-  "serial dev (many launches, low graduation)": 8,
-  "score # below min #": 3,
+  "mcap out of range": 9,
+  "serial dev (many launches, low graduation)": 9,
+  "score # below min #": 5,
   "copycat X link": 3,
+  "snipers hold too much": 3,
   "mcap fell below range": 1,
   "mcap ran before entry": 1,
-  "top# concentration": 1,
-  "snipers hold too much": 1
+  "top# concentration": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,27 +34,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1374,
+  "calls": 1558,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795875132.6947072
+  "last_ok": 1795876932.7169697
  },
- "sol_usd": 70.25983636250352,
+ "sol_usd": 70.67764595744373,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-28 16:12:12",
-  "monitor": "2026-11-28 16:12:10",
+  "scan": "2026-11-28 16:42:12",
+  "monitor": "2026-11-28 16:42:22",
   "price": null,
-  "heartbeat": "2026-11-28 16:11:32"
+  "heartbeat": "2026-11-28 16:41:33"
  },
  "ticks_epoch": {
-  "scan": 1795875132.694955,
-  "monitor": 1795875130.064156,
+  "scan": 1795876932.7171483,
+  "monitor": 1795876942.0961962,
   "price": 0,
-  "heartbeat": 1795875092.2271218
+  "heartbeat": 1795876893.9829657
  }
 }
