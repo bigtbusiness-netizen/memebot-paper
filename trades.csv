@@ -1,4 +1,4 @@
 id,opened,closed,symbol,mint,status,score,entry_price_usd,last_price_usd,sol_in,sol_out,pnl_sol,pnl_pct,tp_hits,exit_reason,signal
-1,2026-11-28 23:05,,CEO,FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat,open,68,0.000174206,0.0001636,0.1000,0.0000,,,0,,"score 68 (momentum +20, buy_pressure +18.5, depth +15; vol x0.54)"
-2,2026-11-28 23:09,,XRP1000,BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump,open,66,0.00012162,0.000115,0.1000,0.0000,,,0,,"score 66 (momentum +20, buy_pressure +16.7, depth +13.9; vol x0.54)"
-3,2026-11-28 23:15,,WLFI,HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump,open,89,0.000113154,0.0001042,0.1000,0.0000,,,0,,"score 89 (vol_accel +25, momentum +20, depth +15; vol x5.19)"
+1,2026-11-28 23:05,,CEO,FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat,open,68,0.000174206,0.0001724,0.1000,0.0000,,,0,,"score 68 (momentum +20, buy_pressure +18.5, depth +15; vol x0.54)"
+2,2026-11-28 23:09,,XRP1000,BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump,open,66,0.00012162,0.0001071,0.1000,0.0000,,,0,,"score 66 (momentum +20, buy_pressure +16.7, depth +13.9; vol x0.54)"
+3,2026-11-28 23:15,,WLFI,HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump,open,89,0.000113154,0.0001103,0.1000,0.0000,,,0,,"score 89 (vol_accel +25, momentum +20, depth +15; vol x5.19)"
