@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-28 22:53:56",
+ "updated": "2026-11-28 23:23:56",
  "final": false,
  "pid": 2347,
  "started": "2026-11-28 18:08:44",
  "ends": "2026-11-28 23:48:44",
  "counts": {
-  "launches_seen": 11020,
-  "candidates_evaluated": 291,
+  "launches_seen": 12220,
+  "candidates_evaluated": 315,
   "passed_filters": 20,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 3
  },
  "filtered_by_reason": {
-  "dev already sold": 194,
-  "dev holds too much": 22,
-  "bundler rate high": 15,
+  "dev already sold": 212,
+  "dev holds too much": 23,
+  "bundler rate high": 16,
   "weak live activity (#m buys/sells/volume)": 13,
   "score # below min #": 11,
   "mcap out of range": 9,
   "snipers hold too much": 7,
-  "serial dev (many launches, low graduation)": 4,
-  "copycat X link": 3,
+  "serial dev (many launches, low graduation)": 5,
+  "copycat X link": 4,
   "top# concentration": 2,
   "age window": 2,
   "serial dev (many launches, none graduated)": 2,
@@ -39,27 +39,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1758,
-  "errors": 0,
-  "rate_limited": 0,
+  "calls": 1924,
+  "errors": 25,
+  "rate_limited": 25,
   "timeouts": 0,
-  "last_error": "",
-  "last_ok": 1795899227.1047554
+  "last_error": "[gmgn-cli] POST /v1/trenches failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:19:17 GMT+02:00 (~17s remaining). Stop sending requests before then; repeated requests can extend the ban by ",
+  "last_ok": 1795901024.6895397
  },
- "sol_usd": 70.42311240369742,
+ "sol_usd": 70.21297714672306,
  "error_count": 0,
- "api_warnings": 0,
+ "api_warnings": 25,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-28 22:53:47",
-  "monitor": "2026-11-28 22:53:56",
+  "scan": "2026-11-28 23:23:44",
+  "monitor": "2026-11-28 23:23:56",
   "price": null,
-  "heartbeat": "2026-11-28 22:53:01"
+  "heartbeat": "2026-11-28 23:23:04"
  },
  "ticks_epoch": {
-  "scan": 1795899227.1050599,
-  "monitor": 1795899236.5825922,
+  "scan": 1795901024.6898336,
+  "monitor": 1795901036.6102529,
   "price": 0,
-  "heartbeat": 1795899181.9236102
+  "heartbeat": 1795900984.302781
  }
 }
