@@ -1,30 +1,21 @@
 {
- "updated": "2026-11-28 18:07:25",
- "final": true,
- "pid": 2534,
- "started": "2026-11-28 12:27:09",
- "ends": "2026-11-28 18:07:09",
+ "updated": "2026-11-28 18:13:32",
+ "final": false,
+ "pid": 2347,
+ "started": "2026-11-28 18:08:44",
+ "ends": "2026-11-28 23:48:44",
  "counts": {
-  "launches_seen": 7994,
-  "candidates_evaluated": 256,
-  "passed_filters": 13,
+  "launches_seen": 176,
+  "candidates_evaluated": 10,
+  "passed_filters": 1,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 162,
-  "dev holds too much": 20,
-  "serial dev (many launches, low graduation)": 13,
-  "bundler rate high": 12,
-  "weak live activity (#m buys/sells/volume)": 11,
-  "score # below min #": 11,
-  "mcap out of range": 8,
-  "copycat X link": 8,
-  "snipers hold too much": 3,
-  "top# concentration": 2,
-  "mcap fell below range": 1,
-  "mcap ran before entry": 1
+  "dev already sold": 7,
+  "snipers hold too much": 2,
+  "weak live activity (#m buys/sells/volume)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,42 +25,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2083,
+  "calls": 32,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795882045.7220232
+  "last_ok": 1795882406.932534
  },
- "sol_usd": 70.63257948677848,
+ "sol_usd": 70.57013239497388,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-28 18:06:52",
-  "monitor": "2026-11-28 18:06:58",
+  "scan": "2026-11-28 18:13:26",
+  "monitor": "2026-11-28 18:13:32",
   "price": null,
-  "heartbeat": "2026-11-28 18:06:40"
+  "heartbeat": "2026-11-28 18:12:44"
  },
  "ticks_epoch": {
-  "scan": 1795882012.799182,
-  "monitor": 1795882018.1810246,
+  "scan": 1795882406.9328218,
+  "monitor": 1795882412.3244,
   "price": 0,
-  "heartbeat": 1795882000.7567055
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 7,
-  "rugged_70pct": 0,
-  "examples": [
-   "Percolator pumped (skip $3733 -> ATH $18570, why: dev already sold)",
-   "Fenrir pumped (skip $4888 -> ATH $13909, why: dev already sold)",
-   "GPU pumped (skip $3257 -> ATH $45722, why: score 2.25 below min 4.0)",
-   "NONAME pumped (skip $3417 -> ATH $7884, why: activity)",
-   "PENUMBRA pumped (skip $3044 -> ATH $7713, why: dev already sold)",
-   "fug pumped (skip $3968 -> ATH $12545, why: dev already sold)",
-   "BCurve pumped (skip $4298 -> ATH $12690, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1795882364.4479809
  }
 }
