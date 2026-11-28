@@ -13,6 +13,10 @@ A second strategy running next to the main paper bot so the two can be compared.
 | Stake | $2 | 0.1 SOL |
 | Costs | 4%/side + fee + rent | 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy |
 
+GMGN key: B runs on GMGN's public read-only demo key so it never eats into the main bot's
+rate budget (the main bot uses nearly all of the `GMGN_API_KEY` secret's limit). Add a repo secret
+`GMGN_API_KEY_B` to give B its own key.
+
 Results: `SUMMARY.md` and `trades.csv` on the **`state-b`** branch, updated every 30 min.
 
 Score (`bot/signals.py`, 0–100): buy pressure 25, volume acceleration 25, momentum 20, liquidity depth 15,

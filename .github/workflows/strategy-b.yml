@@ -78,9 +78,11 @@ jobs:
       - name: Run strategy B
         working-directory: strategy_b
         env:
-          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
+          # B uses GMGN's PUBLIC read-only demo key (published in the gmgn-cli README), NOT the repo secret:
+          # the main bot uses almost all of the secret key's rate budget, and GMGN bans the whole key on overuse.
+          # To give B a key of its own later, add a repo secret GMGN_API_KEY_B; it is used when present.
+          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY_B || 'gmgn_solbscbaseethmonadtron' }}
         run: |
-          if [ -z "$GMGN_API_KEY" ]; then echo "GMGN_API_KEY secret missing"; exit 1; fi
           ( cd .. ; sleep 600; bash strategy_b/scripts/save_state.sh; while sleep 1800; do bash strategy_b/scripts/save_state.sh; done ) &
           SAVER=$!
           rc=0
@@ -92,7 +94,7 @@ jobs:
       - name: Save final state
         if: always()
         env:
-          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
+          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}   # only used by the leak scan in save_state.sh
         run: |
           bash strategy_b/scripts/save_state.sh
           head -12 state-b-wt/SUMMARY.md 2>/dev/null || true
