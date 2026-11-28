@@ -1,0 +1,11 @@
+[23:24:52] START              strategy B (gmgn) mode=paper size=0.1 SOL min_score=60 confirm=2 run=340m
+[scan] 36 trending, 3 pass filters+safety ({'filters': 29, 'safety': 1}), top: STEADY:60(1/2), Artcoin:50(0/2), nelson:41(0/2)
+[scan] 38 trending, 4 pass filters+safety ({'filters': 31}), top: STEADY:56(1/2), Artcoin:50(0/2), KARENBENCH:44(0/2), nelson:42(0/2)
+[scan] 37 trending, 4 pass filters+safety ({'filters': 29, 'safety': 1}), top: Vicewire:69(1/2), Artcoin:51(0/2), nelson:43(0/2), KARENBENCH:40(0/2)
+[scan] 37 trending, 4 pass filters+safety ({'filters': 30, 'safety': 1}), top: Vicewire:63(2/2), Artcoin:50(0/2), nelson:41(0/2), KARENBENCH:40(0/2)
+[scan] 37 trending, 3 pass filters+safety ({'filters': 30, 'safety': 1}), top: KARENBENCH:52(0/2), Artcoin:49(0/2), nelson:41(0/2)
+[scan] 35 trending, 4 pass filters+safety ({'filters': 27, 'safety': 1}), top: BITGOIN:54(0/2), KARENBENCH:50(0/2), Artcoin:43(0/2), nelson:42(0/2)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 29, 'safety': 1}), top: nelson:63(1/2), Artcoin:44(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 33, 'safety': 1}), top: Artcoin:45(0/2)
+[scan] 36 trending, 2 pass filters+safety ({'filters': 29, 'safety': 2}), top: BITGOIN:72(1/2), nelson:61(2/2)
+[scan] 35 trending, 3 pass filters+safety ({'safety': 2, 'filters': 27}), top: BITGOIN:72(2/2), nelson:60(2/2), Artcoin:43(0/2)
