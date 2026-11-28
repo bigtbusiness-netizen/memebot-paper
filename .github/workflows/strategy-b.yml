@@ -1,0 +1,119 @@
+name: strategy-b
+
+# Strategy B paper bot (GMGN data, older/deeper coins). Paper only: no wallet, no private key.
+# Runs back-to-back like paper-bot.yml; open positions persist between runs via bot.db on the state-b branch.
+
+on:
+  schedule:
+    - cron: '30 */5 * * *'    # BACKUP only; runs chain themselves via `relaunch`
+  workflow_dispatch:
+    inputs:
+      run_minutes:
+        description: 'Paper-trading minutes for this run (max ~340)'
+        required: false
+        default: '340'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: strategy-b
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Nicosia
+  PYTHON_VERSION: '3.12'
+  NODE_VERSION: '22'
+  GMGN_CLI_VERSION: '1.7.2'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: strategy_b } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '${{ env.PYTHON_VERSION }}' }
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q test_b.py
+
+  run:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      RUN_TAG: ${{ github.run_id }}-${{ github.run_attempt }}
+      RUN_MINUTES: ${{ github.event.inputs.run_minutes || '340' }}
+      STATE_DIR: out
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '${{ env.PYTHON_VERSION }}' }
+      - uses: actions/setup-node@v5
+        with: { node-version: '${{ env.NODE_VERSION }}' }
+      - name: Install
+        run: |
+          pip install -r strategy_b/requirements.txt
+          npm install -g gmgn-cli@${GMGN_CLI_VERSION}
+          echo "GMGN_CLI=$(command -v gmgn-cli)" >> "$GITHUB_ENV"
+
+      - name: Restore state-b branch
+        run: |
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p strategy_b/data
+          if git fetch -q --depth=1 origin state-b 2>/dev/null; then
+            git worktree add -q state-b-wt FETCH_HEAD
+            (cd state-b-wt && git checkout -q -B state-b)
+            [ -f state-b-wt/bot.db ] && cp state-b-wt/bot.db strategy_b/data/bot.db && echo "restored bot.db"
+          else
+            git worktree add -q --detach state-b-wt
+            (cd state-b-wt && git checkout -q --orphan state-b && git rm -rqf . && \
+             printf '# state-b branch\nStrategy B paper results. See SUMMARY.md. Paper only.\n' > README.md)
+            echo "new state-b branch"
+          fi
+
+      - name: Run strategy B
+        working-directory: strategy_b
+        env:
+          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
+        run: |
+          if [ -z "$GMGN_API_KEY" ]; then echo "GMGN_API_KEY secret missing"; exit 1; fi
+          ( cd .. ; sleep 600; bash strategy_b/scripts/save_state.sh; while sleep 1800; do bash strategy_b/scripts/save_state.sh; done ) &
+          SAVER=$!
+          rc=0
+          timeout --signal=TERM --kill-after=60 $(( RUN_MINUTES * 60 + 300 )) python -u -m bot.main 2>&1 | tee bot.log || rc=$?
+          kill $SAVER 2>/dev/null || true
+          echo "bot exit code $rc"
+          exit $rc
+
+      - name: Save final state
+        if: always()
+        env:
+          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
+        run: |
+          bash strategy_b/scripts/save_state.sh
+          head -12 state-b-wt/SUMMARY.md 2>/dev/null || true
+
+  relaunch:
+    needs: run
+    if: ${{ always() && needs.run.result == 'success' && vars.AUTO_RESTART_B != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start next run
+        run: |
+          state=$(gh api "repos/$GH_REPO/actions/workflows/strategy-b.yml" --jq .state)
+          if [ "$state" != "active" ]; then echo "workflow disabled ($state): not relaunching"; exit 0; fi
+          waiting=$(gh run list --workflow strategy-b.yml --limit 20 --json databaseId,status \
+                    --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status==\"queued\" or .status==\"pending\" or .status==\"waiting\" or .status==\"requested\" or .status==\"in_progress\")] | length")
+          if [ "${waiting:-0}" != "0" ]; then echo "$waiting other run(s) already queued/active: not relaunching"; exit 0; fi
+          gh workflow run strategy-b.yml --ref "${{ github.ref_name }}"
+          echo "next run requested"

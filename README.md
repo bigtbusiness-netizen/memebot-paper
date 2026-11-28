@@ -32,6 +32,10 @@ not refunded). Before 2026-11-28 trades used a flat 3% haircut only, so older re
   `dev.creator_token_balance`, `stat.creator_hold_rate`; > 20% drop since watch = sold).
 - `trades.csv` has a `MARKER` row where v2 started; `SUMMARY.md` shows v2 and all-time stats separately.
 
+## Strategy B
+A second paper strategy (older, deeper coins, own order-flow score on GMGN data) runs from
+`.github/workflows/strategy-b.yml`; see `strategy_b/README.md`. Results on the `state-b` branch.
+
 ## Stop it
 `gh workflow disable paper-bot.yml -R bigtbusiness-netizen/memebot-paper` (and `gh run cancel <id>` for
 a run in progress). Re-enable with `gh workflow enable`. To keep cron but stop the back-to-back chain:

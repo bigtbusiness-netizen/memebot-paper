@@ -17,3 +17,7 @@ logs/
 __pycache__/
 .pytest_cache/
 .venv/
+strategy_b/data/
+strategy_b/out/
+strategy_b/bot.log
+state-b-wt/
