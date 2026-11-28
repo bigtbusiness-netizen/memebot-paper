@@ -50,3 +50,21 @@ def test_paper_costs(monkeypatch):
     assert abs(b.tokens - (0.1 - CFG.fee_per_tx_sol - CFG.account_rent_sol) * 100 * (1 - h)) < 1e-9
     s = p.sell("x", b.tokens, 1.0)  # flat price round trip must lose money
     assert s.sol < 0.1 and abs(s.sol - (b.tokens * (1 - h) / 100 - CFG.fee_per_tx_sol)) < 1e-12
+
+
+def test_rate_limit_stops_all_calls(monkeypatch):
+    import subprocess
+    import pytest
+    from bot import gmgn
+    calls = []
+
+    def fake_run(*a, **k):
+        calls.append(1)
+        return subprocess.CompletedProcess(a, 1, "", "HTTP 429 error=RATE_LIMIT_BANNED")
+    monkeypatch.setattr(gmgn.subprocess, "run", fake_run)
+    g = gmgn.Gmgn(min_gap_s=0)
+    with pytest.raises(gmgn.GmgnError):
+        g.call("market", "trending")
+    with pytest.raises(gmgn.GmgnError, match="cooldown"):
+        g.call("market", "trending")
+    assert len(calls) == 1  # no retry, and nothing sent during the cooldown

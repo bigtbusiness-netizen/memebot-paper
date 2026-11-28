@@ -15,8 +15,15 @@ class GmgnError(Exception):
     pass
 
 
+RATE_COOLDOWN_S = 330  # GMGN bans for up to 5 min and EXTENDS the ban on every request during it
+
+
 class Gmgn:
-    def __init__(self, min_gap_s: float = 1.2, timeout_s: float = 20, retries: int = 3):
+    """Strategy B shares its API key with the main paper bot, so it must stay a tiny fraction of the
+    key's rate budget: >= 5 s between calls, and a hard stop of all calls while rate-limited."""
+
+    def __init__(self, min_gap_s: float = float(os.environ.get("GMGN_MIN_GAP_S", 5)), timeout_s: float = 20,
+                 retries: int = 2):
         self.min_gap = min_gap_s
         self.timeout = timeout_s
         self.retries = retries
@@ -25,12 +32,16 @@ class Gmgn:
         self.calls = 0
         self.errors = 0
         self.last_error = ""
+        self.cooldown_until = 0.0
+        self.rate_limited = 0
 
     def _redact(self, s: str) -> str:
         key = os.environ.get("GMGN_API_KEY", "")
         return s.replace(key, "<key>") if key else s
 
     def call(self, *args: str):
+        if time.time() < self.cooldown_until:
+            raise GmgnError(f"rate-limit cooldown, {self.cooldown_until - time.time():.0f}s left")
         last = ""
         for attempt in range(self.retries):
             with self._lock:
@@ -51,7 +62,11 @@ class Gmgn:
                 last = f"non-JSON reply: {out[:120]}"
             self.errors += 1
             self.last_error = self._redact(last)
-            time.sleep(2 * (attempt + 1) + (5 if "429" in last or "rate" in last.lower() else 0))
+            if "429" in last or "RATE_LIMIT" in last:
+                self.rate_limited += 1
+                self.cooldown_until = time.time() + RATE_COOLDOWN_S
+                raise GmgnError(self._redact(f"rate limited, pausing GMGN {RATE_COOLDOWN_S}s: {last[:120]}"))
+            time.sleep(3 * (attempt + 1))
         raise GmgnError(self._redact(f"gmgn-cli {' '.join(args[:2])} failed: {last}"))
 
     # ---- typed helpers ----

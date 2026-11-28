@@ -51,16 +51,20 @@ class Scanner:
         self.c = client
         self.gm = gm
         self._last: dict[str, Market] = {}
+        self._h1: dict = {}
+        self._h1_at = 0.0
 
     def scan(self) -> dict[str, Market]:
         """One 5m call (flow) + one 1h call (baseline volume). Returns mint -> Market."""
         flt = dict(min_liquidity=CFG.min_liquidity_usd, min_marketcap=CFG.min_fdv_usd, max_marketcap=CFG.max_fdv_usd)
         rows5 = self.gm.trending("5m", 100, **flt)
-        try:
-            rows1 = {r.get("address"): r for r in self.gm.trending("1h", 100, **flt)}
-        except GmgnError as e:
-            print(f"[scanner] 1h trending failed, using 5m only: {e}")
-            rows1 = {}
+        if time.time() - self._h1_at > 300:  # 1h baseline changes slowly: refresh every 5 min
+            try:
+                self._h1 = {r.get("address"): r for r in self.gm.trending("1h", 100, **flt)}
+                self._h1_at = time.time()
+            except GmgnError as e:
+                print(f"[scanner] 1h trending failed, keeping last: {e}")
+        rows1 = self._h1
         out = {}
         for r in rows5:
             if r.get("chain", "sol") != "sol" or not r.get("address"):
@@ -86,7 +90,16 @@ class Scanner:
         )
 
     def price(self, mint: str) -> tuple[float, str]:
-        """Live price for an open position: GMGN first, DexScreener fallback."""
+        """Live price for an open position: DexScreener first (free, saves the shared GMGN budget),
+        GMGN token info only as fallback."""
+        try:
+            r = self.c.get(f"https://api.dexscreener.com/latest/dex/tokens/{mint}", timeout=10)
+            pairs = [p for p in (r.json().get("pairs") or []) if p.get("chainId") == "solana"]
+            best = max(pairs, key=lambda p: (p.get("liquidity") or {}).get("usd") or 0)
+            if float(best["priceUsd"]) > 0:
+                return float(best["priceUsd"]), "dexscreener"
+        except Exception:  # noqa: BLE001
+            pass
         try:
             j = self.gm.token_info(mint)
             p = _n((j.get("price") or {}).get("price")) if isinstance(j.get("price"), dict) else _n(j.get("price"))
@@ -94,10 +107,4 @@ class Scanner:
                 return p, "gmgn"
         except GmgnError as e:
             print(f"[scanner] gmgn price failed for {mint[:6]}: {e}")
-        try:
-            r = self.c.get(f"https://api.dexscreener.com/latest/dex/tokens/{mint}", timeout=10)
-            pairs = [p for p in (r.json().get("pairs") or []) if p.get("chainId") == "solana"]
-            best = max(pairs, key=lambda p: (p.get("liquidity") or {}).get("usd") or 0)
-            return float(best["priceUsd"]), "dexscreener"
-        except Exception:  # noqa: BLE001
-            return 0.0, "none"
+        return 0.0, "none"

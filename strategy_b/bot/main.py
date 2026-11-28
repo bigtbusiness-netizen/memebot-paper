@@ -62,7 +62,8 @@ def main():
             strat.cycle()
         except Exception as e:  # noqa: BLE001
             store.event("ERROR", f"cycle crashed: {str(e)[:200]}")
-            traceback.print_exc()
+            if "rate" not in str(e).lower():
+                traceback.print_exc()
         n += 1
         if CFG.state_dir and time.time() - last_report > 300:
             _report(store, client)
@@ -74,7 +75,7 @@ def main():
                 break
             time.sleep(1)
 
-    store.event("STOP", f"after {n} cycles, {(time.time() - started) / 60:.0f}m | gmgn calls {gm.calls} errors {gm.errors}")
+    store.event("STOP", f"after {n} cycles, {(time.time() - started) / 60:.0f}m | gmgn calls {gm.calls} errors {gm.errors} rate-limited {gm.rate_limited}")
     if CFG.state_dir:
         _report(store, client)
 
