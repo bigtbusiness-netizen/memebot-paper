@@ -1,29 +1,32 @@
 {
- "updated": "2026-11-28 21:23:47",
+ "updated": "2026-11-28 21:53:56",
  "final": false,
  "pid": 2347,
  "started": "2026-11-28 18:08:44",
  "ends": "2026-11-28 23:48:44",
  "counts": {
-  "launches_seen": 7208,
-  "candidates_evaluated": 200,
-  "passed_filters": 8,
+  "launches_seen": 8469,
+  "candidates_evaluated": 232,
+  "passed_filters": 11,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 137,
-  "dev holds too much": 18,
-  "bundler rate high": 10,
-  "score # below min #": 8,
-  "weak live activity (#m buys/sells/volume)": 7,
+  "dev already sold": 157,
+  "dev holds too much": 20,
+  "bundler rate high": 12,
+  "weak live activity (#m buys/sells/volume)": 9,
+  "score # below min #": 9,
+  "mcap out of range": 7,
   "snipers hold too much": 6,
-  "mcap out of range": 6,
   "serial dev (many launches, low graduation)": 3,
   "top# concentration": 2,
   "age window": 2,
-  "mcap ran before entry": 1
+  "serial dev (many launches, none graduated)": 2,
+  "mcap ran before entry": 1,
+  "watch: down #% from peak": 1,
+  "copycat X link": 1
  },
  "watching": [],
  "open_positions": [],
@@ -33,27 +36,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1188,
+  "calls": 1374,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795893827.060619
+  "last_ok": 1795895627.0718899
  },
- "sol_usd": 70.33180534829526,
+ "sol_usd": 70.47036393266131,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-28 21:23:47",
-  "monitor": "2026-11-28 21:23:44",
+  "scan": "2026-11-28 21:53:47",
+  "monitor": "2026-11-28 21:53:56",
   "price": null,
-  "heartbeat": "2026-11-28 21:22:56"
+  "heartbeat": "2026-11-28 21:52:57"
  },
  "ticks_epoch": {
-  "scan": 1795893827.060917,
-  "monitor": 1795893824.4954429,
+  "scan": 1795895627.0721912,
+  "monitor": 1795895636.5280015,
   "price": 0,
-  "heartbeat": 1795893776.518956
+  "heartbeat": 1795895577.7754514
  }
 }
