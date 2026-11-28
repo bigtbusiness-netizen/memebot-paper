@@ -9,3 +9,36 @@
 [scan] 38 trending, 1 pass filters+safety ({'filters': 33, 'safety': 1}), top: Artcoin:45(0/2)
 [scan] 36 trending, 2 pass filters+safety ({'filters': 29, 'safety': 2}), top: BITGOIN:72(1/2), nelson:61(2/2)
 [scan] 35 trending, 3 pass filters+safety ({'safety': 2, 'filters': 27}), top: BITGOIN:72(2/2), nelson:60(2/2), Artcoin:43(0/2)
+[scan] 36 trending, 2 pass filters+safety ({'safety': 1, 'filters': 30}), top: KarenBench:51(0/2), Artcoin:45(0/2)
+[23:36:11] SELL    XRP1000    stop loss -30% | +0.0634 SOL | CLOSED pnl -0.0366 SOL
+[scan] 41 trending, 2 pass filters+safety ({'safety': 2, 'filters': 34}), top: KarenBench:52(0/2), Artcoin:46(0/2)
+[scan] 45 trending, 3 pass filters+safety ({'safety': 2, 'filters': 37}), top: KarenBench:52(0/2), Artcoin:45(0/2), nelson:42(1/2)
+[scan] 42 trending, 4 pass filters+safety ({'safety': 1, 'filters': 34}), top: 𝕏:68(1/2), KarenBench:52(0/2), Artcoin:47(0/2), nelson:42(0/2)
+[scan] 43 trending, 5 pass filters+safety ({'filters': 35}), top: BITGOIN:72(2/2), 𝕏:69(2/2), nelson:54(0/2), KarenBench:52(0/2), Artcoin:39(0/2)
+[23:39:17] BUY     BITGOIN    0.100 SOL @ $10000.4 | mcap $210,008 liq $33,564 | smart 80 kol 4 | score 72 (vol_accel +25, momentum +20, depth +11; vol x3.13)
+[scan] 42 trending, 2 pass filters+safety ({'filters': 34, 'safety': 2}), top: nelson:43(0/2), Artcoin:42(0/2)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 27, 'safety': 2}), top: nelson:60(1/2), Artcoin:40(0/2)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 27, 'safety': 2}), top: Artcoin:63(1/2), nelson:42(1/2)
+[scan] 34 trending, 2 pass filters+safety ({'safety': 2, 'filters': 26}), top: nelson:46(0/2), Artcoin:42(1/2)
+[scan] 34 trending, 1 pass filters+safety ({'safety': 2, 'filters': 27}), top: nelson:44(0/2)
+[scan] 33 trending, 1 pass filters+safety ({'safety': 2, 'filters': 26}), top: nelson:44(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'safety': 2, 'filters': 28}), top: nelson:42(0/2)
+[scan] 37 trending, 2 pass filters+safety ({'safety': 2, 'filters': 29}), top: Artcoin:53(0/2), nelson:43(0/2)
+[scan] 38 trending, 2 pass filters+safety ({'filters': 30, 'safety': 2}), top: Artcoin:54(0/2), nelson:41(0/2)
+[scan] 40 trending, 2 pass filters+safety ({'safety': 3, 'filters': 31}), top: Artcoin:58(0/2), nelson:41(0/2)
+[scan] 38 trending, 2 pass filters+safety ({'filters': 30, 'safety': 2}), top: Artcoin:58(0/2), LEAN:56(0/2)
+[scan] 39 trending, 3 pass filters+safety ({'safety': 2, 'filters': 30}), top: Artcoin:58(0/2), LEAN:52(0/2), nelson:45(0/2)
+[23:52:36] SELL    WLFI       stop loss -26% | +0.0670 SOL | CLOSED pnl -0.0330 SOL
+[scan] 40 trending, 2 pass filters+safety ({'safety': 2, 'filters': 32}), top: LEAN:49(0/2), nelson:47(0/2)
+[scan] 41 trending, 1 pass filters+safety ({'safety': 2, 'filters': 34}), top: nelson:45(0/2)
+[scan] 41 trending, 3 pass filters+safety ({'safety': 2, 'filters': 32}), top: NWO:71(1/2), nelson:43(0/2), KarenBench:21(0/2)
+[scan] 43 trending, 1 pass filters+safety ({'safety': 3, 'filters': 35}), top: nelson:45(0/2)
+[scan] 40 trending, 1 pass filters+safety ({'safety': 3, 'filters': 33}), top: nelson:65(1/2)
+[scan] 34 trending, 1 pass filters+safety ({'safety': 2, 'filters': 28}), top: nelson:60(2/2)
+[23:57:48] BUY     nelson     0.100 SOL @ $0.000225503 | mcap $211,502 liq $34,430 | smart 101 kol 1 | score 60 (momentum +17.3, activity +15, depth +11.3; vol x0.46)
+[scan] 29 trending, 0 pass filters+safety ({'safety': 2, 'filters': 23}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'safety': 2, 'filters': 23}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'safety': 2, 'filters': 22}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 27, 'safety': 1}), top: 
+[scan] 32 trending, 1 pass filters+safety ({'filters': 25, 'safety': 1}), top: SPSC:68(1/2)
+[scan] 35 trending, 0 pass filters+safety ({'safety': 2, 'filters': 28}), top: 
