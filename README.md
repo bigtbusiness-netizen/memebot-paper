@@ -4,7 +4,9 @@
 
 A Solana memecoin "sniper" simulator. It reads public market data from GMGN (`gmgn-cli` market/token
 commands, read-only API key) and DexScreener, applies safety/activity filters, and records
-*simulated* $2 buys and sells with a 3% haircut each way. Nothing is ever bought or sold.
+*simulated* $2 buys and sells with a 4% haircut each way, plus a fixed network fee per transaction
+(`fee_per_tx_usd`, ~0.001 SOL) and token-account rent on every buy (`account_rent_usd`, ~0.00204 SOL, assumed
+not refunded). Before 2026-11-28 trades used a flat 3% haircut only, so older results are slightly optimistic. Nothing is ever bought or sold.
 
 ## How it runs (GitHub Actions)
 - `.github/workflows/paper-bot.yml` runs back-to-back: when a run finishes successfully, its `relaunch` job

@@ -501,10 +501,22 @@ def reject_pending(mint, why, skip=True):
     return True
 
 
+def fixed_costs_in():
+    """USD lost on the buy before any tokens are bought: network fee + token-account rent."""
+    return CFG.get("fee_per_tx_usd", 0.0) + CFG.get("account_rent_usd", 0.0)
+
+
+def exit_value(tokens, price):
+    """USD actually received selling `tokens` now: -haircut, minus one tx network fee."""
+    if tokens <= 0:
+        return 0.0
+    return max(0.0, tokens * price * (1 - CFG["haircut_pct"] / 100) - CFG.get("fee_per_tx_usd", 0.0))
+
+
 def entry_value(usd):
-    """Mark-to-market value right after a buy: pay +haircut on entry, receive -haircut on exit."""
+    """Mark-to-market value right after a buy: pay +haircut and fixed costs on entry, -haircut and a fee on exit."""
     h = CFG["haircut_pct"] / 100
-    return usd * (1 - h) / (1 + h)
+    return max(0.0, (usd - fixed_costs_in()) * (1 - h) / (1 + h) - CFG.get("fee_per_tx_usd", 0.0))
 
 
 def open_position(x, score, price, mc, b5, s5, v5, note_extra=""):
@@ -523,7 +535,7 @@ def open_position(x, score, price, mc, b5, s5, v5, note_extra=""):
             reason(mint, "passed but max positions")
             return False
         entry = price * (1 + CFG["haircut_pct"] / 100)
-        tokens = CFG["trade_usd"] / entry
+        tokens = max(0.0, CFG["trade_usd"] - fixed_costs_in()) / entry
         now = time.time()
         POS[mint] = {
             "symbol": x.get("symbol"), "name": x.get("name"), "opened": now,
@@ -531,7 +543,7 @@ def open_position(x, score, price, mc, b5, s5, v5, note_extra=""):
             "tp1": False, "entry_mcap": mc,
             "realized": 0.0, "score": score, "last_price": price, "mcap": mc,
             "value": entry_value(CFG["trade_usd"]),
-            "peak_value_per_cost": entry_value(1.0), "last_price_ts": now,
+            "peak_value_per_cost": entry_value(CFG["trade_usd"]) / CFG["trade_usd"], "last_price_ts": now,
         }
         COUNTS["bought"] += 1
         REASONS[mint] = "BOUGHT"
@@ -664,7 +676,7 @@ def sell(mint, frac, why):
         p = POS[mint]
         frac = min(1.0, max(0.0, frac))
         tok = p["tokens"] * frac
-        usd = tok * p["last_price"] * (1 - CFG["haircut_pct"] / 100)
+        usd = exit_value(tok, p["last_price"])
         cost = p["cost"] * frac
         pnl = usd - cost
         full = frac >= 0.999
@@ -674,7 +686,7 @@ def sell(mint, frac, why):
             p["tokens"] -= tok
             p["cost"] -= cost
         p["realized"] += pnl
-        p["value"] = p["tokens"] * p["last_price"] * (1 - CFG["haircut_pct"] / 100)
+        p["value"] = exit_value(p["tokens"], p["last_price"])
         record({"time": ts(), "action": "SELL" if full else f"SELL{int(round(frac*100))}%",
                 "mint": mint, "symbol": p["symbol"], "name": p["name"], "reason": why,
                 "price_usd": f"{p['last_price']:.4e}", "mcap_usd": f"{p.get('mcap', 0):.0f}",
@@ -696,7 +708,7 @@ def mark_to_market(p, price, mc=None):
     p["last_price_ts"] = time.time()
     if mc is not None and mc > 0:
         p["mcap"] = mc
-    val = p["tokens"] * price * (1 - CFG["haircut_pct"] / 100)
+    val = exit_value(p["tokens"], price)
     p["value"] = val
     return (val / p["cost"] - 1) * 100 if p["cost"] else 0
 
@@ -709,7 +721,7 @@ def maybe_exit(mint, stale=False):
         p = POS[mint]
         if p["cost"] <= 0 or p["tokens"] <= 0:
             return None
-        val = p["tokens"] * p["last_price"] * (1 - CFG["haircut_pct"] / 100)
+        val = exit_value(p["tokens"], p["last_price"])
         p["value"] = val
         ratio = val / p["cost"]
         pnl_pct = (ratio - 1) * 100

@@ -87,7 +87,7 @@ def demo(tmp_path, monkeypatch):
     mod.CFG.update({"haircut_pct": 3.0, "trade_usd": 2.0, "max_open": 5, "confirm_wait_s": 45,
                     "confirm_max_drop_pct": 12, "early_stop_pct": -20, "early_stop_window_min": 3,
                     "tp1_pct": 100, "tp1_frac": 0.5, "trail_pct": 30, "stop_pct": -35, "time_stop_min": 45,
-                    "min_score": 4.0})
+                    "min_score": 4.0, "fee_per_tx_usd": 0.0, "account_rent_usd": 0.0})
     yield mod
     mod.STOP_EVENT.set()
 
@@ -356,6 +356,35 @@ def test_tp1_then_trailing_stop(demo):
     st = stats(demo)
     assert approx(st["realized_pnl_usd"], round(total, 3)) and st["unrealized_pnl_usd"] == 0
     assert st["win_rate"] == 1.0
+
+
+def test_fixed_costs_tp1_then_trailing_stop(demo):
+    """Network fee per tx + unrefunded token-account rent are charged on top of the haircut."""
+    demo.CFG.update({"fee_per_tx_usd": 0.07, "account_rent_usd": 0.14})
+    m = buy_one(demo)
+    p = demo.POS[m]
+    tokens = (2.0 - 0.07 - 0.14) / (4.5e-6 * 1.03)
+    assert approx(p["tokens"], tokens) and approx(p["cost"], 2.0)
+    # 2.5x -> TP1 sells half: proceeds = half tokens * price * 0.97 - fee
+    set_price(demo, m, 4.5e-6 * 2.5, age_min=5)
+    demo.monitor_once()
+    tp1_usd = tokens * 0.5 * 4.5e-6 * 2.5 * 0.97 - 0.07
+    assert demo.POS[m]["tp1"] and approx(demo.POS[m]["realized"], tp1_usd - 1.0)
+    set_price(demo, m, 4.5e-6 * 3.0); demo.monitor_once()
+    set_price(demo, m, 4.5e-6 * 2.0); demo.monitor_once()
+    assert m not in demo.POS
+    rest_usd = tokens * 0.5 * 4.5e-6 * 2.0 * 0.97 - 0.07
+    total = tp1_usd + rest_usd - 2.0
+    assert approx(demo.CLOSED[0]["pnl_exact"], total)
+    # same price path with zero fixed costs: fewer tokens lost to entry costs, no per-sell fees
+    no_fee = (2.0 / (4.5e-6 * 1.03)) * 0.5 * 4.5e-6 * 0.97 * (2.5 + 2.0) - 2.0
+    lost_entry = (0.07 + 0.14) / (4.5e-6 * 1.03) * 0.5 * 4.5e-6 * 0.97 * (2.5 + 2.0)
+    assert approx(no_fee - total, lost_entry + 2 * 0.07)
+
+
+def test_exit_value_never_negative(demo):
+    demo.CFG.update({"fee_per_tx_usd": 0.07})
+    assert demo.exit_value(1.0, 1e-9) == 0.0 and demo.exit_value(0, 1.0) == 0.0
 
 
 def test_time_stop_with_stale_price_when_gmgn_down(demo):
