@@ -1,0 +1,12 @@
+[23:13:30] START              strategy B (gmgn) mode=paper size=0.1 SOL min_score=60 confirm=2 run=340m
+[scan] 28 trending, 3 pass filters+safety ({'filters': 23}), top: STEADY:46(0/2), BITGOIN:46(0/2), nelson:42(0/2)
+[scan] 28 trending, 4 pass filters+safety ({'filters': 22}), top: WLFI:80(1/2), BITGOIN:58(0/2), nelson:48(0/2), STEADY:46(0/2)
+[scan] 31 trending, 6 pass filters+safety ({'filters': 23}), top: WLFI:89(2/2), Artcoin:88(1/2), BITGOIN:60(1/2), nelson:50(0/2), STEADY:46(0/2)
+[23:15:41] BUY     WLFI       0.100 SOL @ $0.000113154 | mcap $110,027 liq $25,385 | smart 148 kol 7 | score 89 (vol_accel +25, momentum +20, depth +15; vol x5.19)
+[scan] 31 trending, 2 pass filters+safety ({'filters': 26}), top: BITGOIN:57(1/2), nelson:52(0/2)
+[scan] 34 trending, 3 pass filters+safety ({'filters': 28}), top: Artcoin:86(2/2), BITGOIN:55(0/2), nelson:49(0/2)
+[23:18:43] ERROR              cycle crashed: rate limited, pausing GMGN 330s: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_EXCEEDED message=account rate limit exceeded. 
+[23:19:43] ERROR              cycle crashed: rate-limit cooldown, 270s left
+[23:20:43] ERROR              cycle crashed: rate-limit cooldown, 210s left
+[23:21:43] ERROR              cycle crashed: rate-limit cooldown, 150s left
+[23:22:43] ERROR              cycle crashed: rate-limit cooldown, 89s left
