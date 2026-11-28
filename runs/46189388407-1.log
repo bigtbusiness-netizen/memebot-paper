@@ -74,3 +74,4 @@ Traceback (most recent call last):
 bot.gmgn.GmgnError: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:10:49 G
 [scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:11:44 G
 [scan] 29 trending, 2 pass filters+safety ({'filters': 25}), top: nelson:42(0/2), STEADY:35(0/2)
+[scanner] gmgn price failed for FfpFYB: gmgn-cli token info failed: [gmgn-cli] GET /v1/token/info failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:12:15 GM
