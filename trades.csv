@@ -1,0 +1,2 @@
+id,opened,closed,symbol,mint,status,score,entry_price_usd,last_price_usd,sol_in,sol_out,pnl_sol,pnl_pct,tp_hits,exit_reason,signal
+1,2026-11-28 23:05,,CEO,FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat,open,68,0.000174206,0.0001833,0.1000,0.0000,,,0,,"score 68 (momentum +20, buy_pressure +18.5, depth +15; vol x0.54)"

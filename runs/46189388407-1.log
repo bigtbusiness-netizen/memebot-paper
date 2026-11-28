@@ -1,0 +1,76 @@
+[23:01:39] START              strategy B (gmgn) mode=paper size=0.1 SOL min_score=60 confirm=2 run=340m
+[scan] 29 trending, 2 pass filters+safety ({'filters': 27}), top: Artcoin:45(0/2), nelson:44(0/2)
+[scan] 30 trending, 3 pass filters+safety ({'filters': 27}), top: nelson:45(0/2), Artcoin:41(0/2), CEO:36(0/2)
+[scan] 31 trending, 4 pass filters+safety ({'filters': 27}), top: Artcoin:61(1/2), nelson:45(0/2), XRP1000:44(0/2), CEO:36(0/2)
+[scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:03:30 G
+[scan] 33 trending, 4 pass filters+safety ({'filters': 29}), top: XRP1000:48(0/2), Artcoin:43(1/2), nelson:39(0/2), CEO:38(0/2)
+[23:04:01] ERROR              cycle crashed: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limi
+Traceback (most recent call last):
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/main.py", line 62, in main
+    strat.cycle()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 25, in cycle
+    self.look_for_entries()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 86, in look_for_entries
+    mk = self.sc.scan()  # scored every scan, even when full, so confirmation streaks stay real
+         ^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/scanner.py", line 58, in scan
+    rows5 = self.gm.trending("5m", 100, **flt)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 62, in trending
+    d = self.call(*args)
+        ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 55, in call
+    raise GmgnError(self._redact(f"gmgn-cli {' '.join(args[:2])} failed: {last}"))
+bot.gmgn.GmgnError: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:03:58 G
+[scan] 34 trending, 4 pass filters+safety ({'filters': 30}), top: CEO:50(0/2), nelson:44(0/2), XRP1000:44(0/2), Artcoin:41(0/2)
+[scan] 33 trending, 4 pass filters+safety ({'filters': 29}), top: CEO:67(1/2), XRP1000:45(0/2), nelson:44(0/2), Artcoin:42(0/2)
+[scan] 33 trending, 4 pass filters+safety ({'filters': 29}), top: CEO:68(2/2), XRP1000:46(0/2), nelson:44(0/2), Artcoin:43(0/2)
+[23:05:06] BUY     CEO        0.100 SOL @ $0.000174206 | mcap $174,206 liq $72,696 | smart 42 kol 1 | score 68 (momentum +20, buy_pressure +18.5, depth +15; vol x0.54)
+[scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:06:14 G
+[scan] 32 trending, 4 pass filters+safety ({'filters': 27}), top: WLFI:55(0/2), XRP1000:52(0/2), Artcoin:51(0/2), nelson:39(0/2)
+[scanner] gmgn price failed for FfpFYB: gmgn-cli token info failed: [gmgn-cli] GET /v1/token/info failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:06:42 GM
+[23:07:13] ERROR              cycle crashed: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limi
+Traceback (most recent call last):
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/main.py", line 62, in main
+    strat.cycle()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 25, in cycle
+    self.look_for_entries()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 86, in look_for_entries
+    mk = self.sc.scan()  # scored every scan, even when full, so confirmation streaks stay real
+         ^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/scanner.py", line 58, in scan
+    rows5 = self.gm.trending("5m", 100, **flt)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 62, in trending
+    d = self.call(*args)
+        ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 55, in call
+    raise GmgnError(self._redact(f"gmgn-cli {' '.join(args[:2])} failed: {last}"))
+bot.gmgn.GmgnError: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:07:12 G
+[scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:08:16 G
+[scan] 29 trending, 3 pass filters+safety ({'filters': 25}), top: XRP1000:63(1/2), nelson:40(0/2), Artcoin:40(0/2)
+[scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:09:10 G
+[scan] 30 trending, 3 pass filters+safety ({'filters': 26}), top: XRP1000:63(2/2), nelson:59(0/2), Artcoin:44(0/2)
+[23:09:21] SKIP    XRP1000    security unavailable (gmgn-cli token security failed: [gmgn-cli] GET /v1/token/security failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:09:3) | score 63 (momentum +20, depth +13.7, buy_pressure +13.3; vol x1.0)
+[scan] 30 trending, 2 pass filters+safety ({'filters': 27}), top: XRP1000:66(2/2), nelson:40(0/2)
+[23:09:45] BUY     XRP1000    0.100 SOL @ $0.00012162 | mcap $118,040 liq $22,345 | smart 29 kol 0 | score 66 (momentum +20, buy_pressure +16.7, depth +13.9; vol x0.54)
+[23:10:36] ERROR              cycle crashed: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limi
+Traceback (most recent call last):
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/main.py", line 62, in main
+    strat.cycle()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 25, in cycle
+    self.look_for_entries()
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/strategy.py", line 86, in look_for_entries
+    mk = self.sc.scan()  # scored every scan, even when full, so confirmation streaks stay real
+         ^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/scanner.py", line 58, in scan
+    rows5 = self.gm.trending("5m", 100, **flt)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 62, in trending
+    d = self.call(*args)
+        ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/memebot-paper/memebot-paper/strategy_b/bot/gmgn.py", line 55, in call
+    raise GmgnError(self._redact(f"gmgn-cli {' '.join(args[:2])} failed: {last}"))
+bot.gmgn.GmgnError: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:10:49 G
+[scanner] 1h trending failed, using 5m only: gmgn-cli market trending failed: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_BANNED message=account is temporarily banned due to repeated rate limit violations. Rate limit resets at 2026-11-28 23:11:44 G
+[scan] 29 trending, 2 pass filters+safety ({'filters': 25}), top: nelson:42(0/2), STEADY:35(0/2)
