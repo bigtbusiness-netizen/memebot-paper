@@ -1,0 +1,12 @@
+[11:12:03] START              strategy B (gmgn) mode=paper size=0.1 SOL min_score=60 confirm=2 run=340m
+[11:12:03] MARKER  v2         v2 started: copycat filter, 15s exit checks, exit on 30% liquidity pull
+[scan] 27 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 5}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'safety': 1, 'filters': 15, 'copycat': 3}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 19, 'copycat': 5}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 17, 'copycat': 6}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 18, 'copycat': 6}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'safety': 1, 'filters': 17, 'copycat': 6}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'safety': 1, 'filters': 17, 'copycat': 6}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'safety': 1, 'filters': 13, 'copycat': 4}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'safety': 1, 'filters': 13, 'copycat': 5}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'safety': 1, 'filters': 13, 'copycat': 5}), top: 
