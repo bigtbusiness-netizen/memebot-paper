@@ -1,12 +1,12 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 10:46 EET
+- updated: 2026-11-29 10:52 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 
 - closed trades: **19** | open: 0
 - win rate: **42%**
-- realized P&L: **-0.2166 SOL** (~$-15.16) | per trade avg: -11.4%
+- realized P&L: **-0.2166 SOL** (~$-15.15) | per trade avg: -11.4%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
