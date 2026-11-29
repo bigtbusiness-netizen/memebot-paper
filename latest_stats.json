@@ -1,28 +1,28 @@
 {
- "updated": "2026-11-29 10:47:07",
- "final": false,
+ "updated": "2026-11-29 11:12:11",
+ "final": true,
  "pid": 2576,
  "started": "2026-11-29 05:31:55",
  "ends": "2026-11-29 11:11:55",
  "counts": {
-  "launches_seen": 6056,
-  "candidates_evaluated": 236,
+  "launches_seen": 6524,
+  "candidates_evaluated": 253,
   "passed_filters": 13,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 3
  },
  "filtered_by_reason": {
-  "dev already sold": 158,
+  "dev already sold": 169,
   "serial dev (many launches, low graduation)": 16,
-  "score # below min #": 12,
-  "dev holds too much": 12,
+  "score # below min #": 14,
+  "dev holds too much": 14,
   "weak live activity (#m buys/sells/volume)": 9,
-  "mcap out of range": 7,
+  "mcap out of range": 8,
   "copycat X link": 5,
   "snipers hold too much": 5,
+  "bundler rate high": 4,
   "serial dev (many launches, none graduated)": 3,
-  "bundler rate high": 3,
   "top# concentration": 2,
   "mcap $#,# above $#,# hard cap": 1,
   "dumped #% during confirm wait": 1,
@@ -37,27 +37,42 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1921,
+  "calls": 2084,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795942018.2735775
+  "last_ok": 1795943531.2223728
  },
- "sol_usd": 69.92698068510202,
+ "sol_usd": 69.76915042524284,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 10:46:58",
-  "monitor": "2026-11-29 10:47:07",
+  "scan": "2026-11-29 11:11:38",
+  "monitor": "2026-11-29 11:11:43",
   "price": null,
-  "heartbeat": "2026-11-29 10:46:19"
+  "heartbeat": "2026-11-29 11:11:19"
  },
  "ticks_epoch": {
-  "scan": 1795942018.273893,
-  "monitor": 1795942027.6219282,
+  "scan": 1795943498.2605178,
+  "monitor": 1795943503.6423216,
   "price": 0,
-  "heartbeat": 1795941979.280816
+  "heartbeat": 1795943479.819601
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 7,
+  "rugged_70pct": 1,
+  "examples": [
+   "GYATTMAS pumped (skip $3087 -> ATH $6662, why: score 2.38 below min 4.0)",
+   "Rich pumped (skip $3601 -> ATH $21414, why: dev already sold)",
+   "4PLEBS pumped (skip $3912 -> ATH $16729, why: dev already sold)",
+   "Newari pumped (skip $3348 -> ATH $11684, why: dev already sold)",
+   "BONK pumped (skip $5478 -> ATH $11770, why: mcap $5,478 above $5,000 hard cap)",
+   "ELON pumped (skip $4771 -> ATH $10494, why: dev already sold)",
+   "Nora pumped (skip $4390 -> ATH $9687, why: dev already sold)"
+  ],
+  "errors": 0
  }
 }
