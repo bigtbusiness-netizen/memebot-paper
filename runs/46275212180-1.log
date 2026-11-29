@@ -9,3 +9,38 @@
 [scan] 35 trending, 1 pass filters+safety ({'filters': 23, 'safety': 1, 'copycat': 4}), top: Burn:46(0/2)
 [scan] 33 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1, 'copycat': 4}), top: Burn:46(0/2)
 [scan] 36 trending, 1 pass filters+safety ({'filters': 21, 'safety': 1, 'copycat': 5}), top: Burn:68(1/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 20, 'safety': 2, 'copycat': 5}), top: Burn:60(2/2)
+[17:02:50] BUY     Burn       0.100 SOL @ $9.88435e-05 | mcap $95,771 liq $20,242 | smart 3 kol 0 | score 60 (vol_accel +25, depth +15, activity +15; vol x4.43)
+[scan] 31 trending, 0 pass filters+safety ({'filters': 18, 'safety': 1, 'copycat': 3}), top: 
+[scan] 33 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1, 'copycat': 3}), top: Genmini:42(0/2)
+[scan] 32 trending, 2 pass filters+safety ({'filters': 19, 'copycat': 3, 'safety': 1}), top: LINEAGTAVI:57(0/2), Genmini:42(0/2)
+[17:06:02] SELL    Burn       liquidity pulled (94% off high, -99%) | +0.0004 SOL | CLOSED pnl -0.0996 SOL
+[scan] 35 trending, 3 pass filters+safety ({'filters': 22, 'copycat': 4}), top: LINEAGTAVI:56(0/2), Everything:45(0/2), Genmini:41(0/2)
+[scan] 35 trending, 3 pass filters+safety ({'filters': 21, 'copycat': 4, 'safety': 1}), top: LINEAGTAVI:61(1/2), Genmini:42(0/2), Everything:42(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 21, 'safety': 2, 'copycat': 5}), top: Genmini:41(0/2)
+[scan] 42 trending, 1 pass filters+safety ({'filters': 24, 'safety': 2, 'copycat': 6}), top: Genmini:65(1/2)
+[scan] 40 trending, 1 pass filters+safety ({'filters': 23, 'safety': 2, 'copycat': 6}), top: Genmini:56(1/2)
+[scan] 39 trending, 1 pass filters+safety ({'filters': 22, 'safety': 2, 'copycat': 5}), top: Genmini:71(1/2)
+[scan] 43 trending, 1 pass filters+safety ({'filters': 25, 'safety': 2, 'copycat': 6}), top: Genmini:71(2/2)
+[17:12:54] BUY     Genmini    0.100 SOL @ $0.000104389 | mcap $101,027 liq $20,767 | smart 2 kol 0 | score 71 (momentum +20, vol_accel +19.7, depth +15; vol x2.57)
+[scan] 45 trending, 1 pass filters+safety ({'filters': 25, 'safety': 2, 'copycat': 8}), top: LINEAGTAVI:60(2/2)
+[17:13:54] BUY     LINEAGTAVI 0.100 SOL @ $0.000138296 | mcap $133,312 liq $42,043 | smart 14 kol 0 | score 60 (momentum +20, depth +15, activity +15; vol x1.75)
+[scan] 37 trending, 0 pass filters+safety ({'filters': 22, 'copycat': 6, 'safety': 1}), top: 
+[17:15:05] SELL    Genmini    liquidity pulled (93% off high, -99%) | +0.0003 SOL | CLOSED pnl -0.0997 SOL
+[scan] 37 trending, 0 pass filters+safety ({'safety': 2, 'copycat': 4, 'filters': 24}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'safety': 2, 'copycat': 4, 'filters': 24}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'safety': 2, 'copycat': 5, 'filters': 25}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 2, 'filters': 26, 'copycat': 4}), top: 
+[scan] 44 trending, 0 pass filters+safety ({'safety': 2, 'filters': 32, 'copycat': 4}), top: 
+[scan] 42 trending, 0 pass filters+safety ({'safety': 1, 'filters': 30, 'copycat': 5}), top: 
+[scan] 45 trending, 0 pass filters+safety ({'safety': 1, 'filters': 32, 'copycat': 6}), top: 
+[scan] 44 trending, 0 pass filters+safety ({'filters': 34, 'safety': 1, 'copycat': 3}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 29, 'safety': 2, 'copycat': 2}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 6, 'filters': 26}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 6, 'filters': 23}), top: 
+[scan] 40 trending, 0 pass filters+safety ({'copycat': 8, 'safety': 3, 'filters': 23}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 4, 'filters': 20}), top: 
+[scan] 42 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 26, 'safety': 2}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'filters': 27, 'safety': 2, 'copycat': 5}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 4, 'filters': 26}), top: 
+[scan] 45 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 6, 'filters': 28}), top: 

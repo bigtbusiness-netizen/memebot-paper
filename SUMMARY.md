@@ -1,22 +1,25 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 16:57 EET
+- updated: 2026-11-29 17:28 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 - v2: copycat filter, exits checked every 15s, exit on 30% liquidity pull
 
 ## v2 (current, since 2026-11-29 11:12)
-- closed trades: **2** | open: 0
+- closed trades: **4** | open: 1
 - win rate: **0%**
-- realized P&L: **-0.0705 SOL** (~$-5.07) | per trade avg: -35.2%
+- realized P&L: **-0.2699 SOL** (~$-19.41) | per trade avg: -67.5%
 
 ## before v2
 - closed trades: **20** | open: 0
 - win rate: **40%**
-- realized P&L: **-0.2681 SOL** (~$-19.26) | per trade avg: -13.4%
+- realized P&L: **-0.2681 SOL** (~$-19.29) | per trade avg: -13.4%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
+| 25 | 2026-11-29 17:13 | LINEAGTAVI | open | 60 | open (-14%) |  |
+| 24 | 2026-11-29 17:12 | Genmini | closed | 71 | -99.7% | liquidity pulled (93% off high, -99%) |
+| 23 | 2026-11-29 17:02 | Burn | closed | 60 | -99.6% | liquidity pulled (94% off high, -99%) |
 | 22 | 2026-11-29 14:45 | CHUD | closed | 61 | -37.5% | stop loss -30% |
 | 21 | 2026-11-29 14:10 | WOLF21 | closed | 65 | -33.0% | stop loss -26% |
 | 20 | 2026-11-29 11:08 | 凌龙 | closed | 60 | -51.4% | stop loss -46% |
