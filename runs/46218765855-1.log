@@ -250,3 +250,33 @@
 [scan] 31 trending, 1 pass filters+safety ({'filters': 21}), top: RETIREDCEO:53(0/2)
 [scan] 31 trending, 1 pass filters+safety ({'filters': 21}), top: RETIREDCEO:47(0/2)
 [scan] 29 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'safety': 2, 'filters': 17}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'safety': 2, 'filters': 18}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 17, 'safety': 1}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 19, 'safety': 1}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'filters': 16}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'filters': 17}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 21}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 29 trending, 1 pass filters+safety ({'filters': 19}), top: POD:49(0/2)
+[scan] 26 trending, 1 pass filters+safety ({'filters': 15}), top: POD:16(0/2)
+[scan] 27 trending, 0 pass filters+safety ({'filters': 18, 'safety': 1}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 25}), top: 
+[scan] 35 trending, 1 pass filters+safety ({'filters': 25}), top: RETIREDCEO:44(0/2)
+[scan] 33 trending, 1 pass filters+safety ({'filters': 22}), top: RETIREDCEO:45(0/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 23}), top: RETIREDCEO:44(0/2)
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[09:44:19] SELL    PUMPMAN    TP1 +50% (+61%) | +0.0722 SOL
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
