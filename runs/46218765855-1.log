@@ -341,3 +341,6 @@
 [scan] 32 trending, 0 pass filters+safety ({'filters': 22}), top: 
 [scan] 29 trending, 0 pass filters+safety ({'filters': 21}), top: 
 [scan] 27 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[10:46:44] SELL    RETIREDCEO stop loss -98% | +0.0011 SOL | CLOSED pnl -0.0989 SOL
+[scan] 26 trending, 0 pass filters+safety ({'filters': 18}), top: 
+[10:46:44] STOP               after 334 cycles, 341m | gmgn calls 400 errors 1 rate-limited 1
