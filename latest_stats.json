@@ -1,28 +1,28 @@
 {
- "updated": "2026-11-29 08:16:58",
+ "updated": "2026-11-29 08:46:58",
  "final": false,
  "pid": 2576,
  "started": "2026-11-29 05:31:55",
  "ends": "2026-11-29 11:11:55",
  "counts": {
-  "launches_seen": 3439,
-  "candidates_evaluated": 128,
-  "passed_filters": 8,
+  "launches_seen": 4007,
+  "candidates_evaluated": 156,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 3
  },
  "filtered_by_reason": {
-  "dev already sold": 80,
+  "dev already sold": 104,
   "serial dev (many launches, low graduation)": 10,
   "dev holds too much": 9,
-  "score # below min #": 6,
-  "weak live activity (#m buys/sells/volume)": 4,
+  "score # below min #": 7,
+  "weak live activity (#m buys/sells/volume)": 5,
+  "bundler rate high": 4,
   "copycat X link": 3,
+  "mcap out of range": 3,
   "snipers hold too much": 3,
-  "bundler rate high": 3,
   "serial dev (many launches, none graduated)": 2,
-  "mcap out of range": 2,
   "top# concentration": 2,
   "mcap $#,# above $#,# hard cap": 1,
   "dumped #% during confirm wait": 1,
@@ -37,27 +37,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1011,
+  "calls": 1193,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795933018.183098
+  "last_ok": 1795934818.201882
  },
- "sol_usd": 70.7756704264092,
+ "sol_usd": 70.78662844216247,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 08:16:58",
-  "monitor": "2026-11-29 08:16:55",
+  "scan": "2026-11-29 08:46:58",
+  "monitor": "2026-11-29 08:46:55",
   "price": null,
-  "heartbeat": "2026-11-29 08:16:07"
+  "heartbeat": "2026-11-29 08:46:09"
  },
  "ticks_epoch": {
-  "scan": 1795933018.1834214,
-  "monitor": 1795933015.4937258,
+  "scan": 1795934818.202205,
+  "monitor": 1795934815.520576,
   "price": 0,
-  "heartbeat": 1795932967.5555935
+  "heartbeat": 1795934769.8644922
  }
 }
