@@ -168,3 +168,35 @@
 [scan] 39 trending, 0 pass filters+safety ({'filters': 32}), top: 
 [scan] 32 trending, 1 pass filters+safety ({'filters': 25}), top: Fortnite2:52(0/2)
 [scan] 34 trending, 1 pass filters+safety ({'filters': 27}), top: Fortnite2:51(0/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 28}), top: Fortnite2:52(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 25}), top: Fortnite2:54(0/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 27}), top: Fortnite2:34(0/2)
+[scan] 31 trending, 2 pass filters+safety ({'filters': 22}), top: Fortnite2:53(0/2), AI:39(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 20}), top: Fortnite2:51(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 20}), top: Fortnite2:50(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 23}), top: Fortnite2:50(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 29}), top: Fortnite2:51(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 30}), top: Fortnite2:31(0/2)
+[scan] 41 trending, 1 pass filters+safety ({'filters': 33}), top: Fortnite2:33(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 31}), top: Fortnite2:33(0/2)
+[scan] 39 trending, 1 pass filters+safety ({'filters': 32}), top: Fortnite2:32(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 29, 'safety': 1}), top: Fortnite2:51(0/2)
+[scan] 38 trending, 2 pass filters+safety ({'filters': 28, 'safety': 1}), top: USD1:47(0/2), Fortnite2:47(0/2)
+[scan] 32 trending, 1 pass filters+safety ({'filters': 23, 'safety': 1}), top: Fortnite2:61(1/2)
+[scan] 30 trending, 2 pass filters+safety ({'filters': 20, 'safety': 1}), top: USD1:43(0/2), Fortnite2:36(1/2)
+[scan] 28 trending, 2 pass filters+safety ({'filters': 18, 'safety': 1}), top: USD1:72(1/2), Fortnite2:66(1/2)
+[scan] 33 trending, 2 pass filters+safety ({'filters': 23, 'safety': 1}), top: Fortnite2:66(2/2), USD1:39(1/2)
+[02:23:09] BUY     Fortnite2  0.100 SOL @ $0.000256996 | mcap $248,999 liq $37,337 | smart 72 kol 7 | score 66 (momentum +20, activity +15, depth +10; vol x1.13)
+[02:24:09] SELL    Artcoin    time stop 90m (+6%) | +0.0965 SOL | CLOSED pnl -0.0035 SOL
+[scan] 28 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
+[scan] 28 trending, 2 pass filters+safety ({'filters': 19}), top: SPSC:82(1/2), NWO:59(0/2)
+[scan] 31 trending, 2 pass filters+safety ({'filters': 22}), top: SPSC:81(2/2), NWO:56(0/2)
+[02:26:20] BUY     SPSC       0.100 SOL @ $0.000164785 | mcap $159,364 liq $28,375 | smart 79 kol 1 | score 81 (vol_accel +25, momentum +20, depth +12.8; vol x3.71)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 21}), top: NWO:39(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 19}), top: NWO:38(0/2)
+[scan] 30 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 27}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 25}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 25}), top: 
