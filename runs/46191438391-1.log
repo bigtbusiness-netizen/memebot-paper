@@ -230,3 +230,43 @@
 [scan] 37 trending, 3 pass filters+safety ({'filters': 27}), top: KarenBench:66(2/2), SS:49(0/2), FAUCET:44(0/2)
 [scan] 38 trending, 1 pass filters+safety ({'filters': 29}), top: FAUCET:42(0/2)
 [scan] 42 trending, 3 pass filters+safety ({'filters': 30, 'safety': 1}), top: FAUCET:71(1/2), SS:55(0/2), fortnite2:52(0/2)
+[scan] 40 trending, 3 pass filters+safety ({'filters': 28}), top: SS:52(0/2), FAUCET:34(1/2), USD1:33(0/2)
+[03:06:13] SELL    SPSC       stop loss -26% | +0.0670 SOL | CLOSED pnl -0.0330 SOL
+[scan] 38 trending, 2 pass filters+safety ({'filters': 27}), top: fortnite2:62(1/2), USD1:48(0/2)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 25}), top: fortnite2:53(1/2), USD1:53(0/2)
+[scan] 36 trending, 2 pass filters+safety ({'filters': 26}), top: fortnite2:66(1/2), USD1:53(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'filters': 26}), top: USD1:81(1/2)
+[scan] 33 trending, 1 pass filters+safety ({'filters': 24}), top: USD1:93(2/2)
+[03:10:24] BUY     USD1       0.100 SOL @ $5.50915e-05 | mcap $53,050 liq $18,905 | smart 80 kol 3 | score 93 (momentum +20, vol_accel +19.5, depth +15; vol x2.56)
+[scan] 36 trending, 0 pass filters+safety ({'filters': 27}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'filters': 27}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 25}), top: 
+[scan] 37 trending, 2 pass filters+safety ({'filters': 25}), top: FAUCET:41(0/2), fortnite2:36(1/2)
+[scan] 37 trending, 2 pass filters+safety ({'filters': 25}), top: fortnite2:70(1/2), FAUCET:39(0/2)
+[03:16:31] SELL    Fortnite2  trailing stop (31% off peak, +30%) | +0.0582 SOL | CLOSED pnl +0.0269 SOL
+[scan] 36 trending, 2 pass filters+safety ({'filters': 24}), top: fortnite2:68(2/2), FAUCET:41(0/2)
+[03:16:36] BUY     fortnite2  0.100 SOL @ $9.1469e-05 | mcap $85,858 liq $19,765 | smart 20 kol 3 | score 68 (depth +15, activity +15, smart_money +10; vol x1.7)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 22}), top: KarenBench:61(2/2), FAUCET:44(0/2)
+[03:18:37] SELL    USD1       stop loss -25% | +0.0671 SOL | CLOSED pnl -0.0329 SOL
+[scan] 37 trending, 1 pass filters+safety ({'filters': 25}), top: FAUCET:43(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 25}), top: FAUCET:71(1/2)
+[03:20:37] SELL    KarenBench time stop 90m (+39%) | +0.1261 SOL | CLOSED pnl +0.0261 SOL
+[scan] 34 trending, 1 pass filters+safety ({'filters': 22}), top: FAUCET:38(1/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 27}), top: FAUCET:41(0/2)
+[scan] 46 trending, 1 pass filters+safety ({'filters': 34}), top: FAUCET:77(1/2)
+[scan] 46 trending, 1 pass filters+safety ({'filters': 34}), top: FAUCET:80(2/2)
+[03:23:49] BUY     FAUCET     0.100 SOL @ $0.000123089 | mcap $123,089 liq $27,806 | smart 53 kol 5 | score 80 (vol_accel +25, momentum +20, depth +15; vol x3.18)
+[scan] 42 trending, 1 pass filters+safety ({'filters': 29}), top: KarenBench:74(2/2)
+[03:24:54] BUY     KarenBench 0.100 SOL @ $6.58069e-05 | mcap $64,455 liq $20,415 | smart 94 kol 5 | score 74 (vol_accel +22.7, momentum +20, depth +15; vol x2.81)
+[03:25:54] SELL    fortnite2  TP1 +50% (+57%) | +0.0706 SOL
+[scan] 40 trending, 0 pass filters+safety ({'filters': 27}), top: 
+[scan] 43 trending, 0 pass filters+safety ({'filters': 30}), top: 
+[scan] 46 trending, 1 pass filters+safety ({'filters': 32}), top: NWO:83(1/2)
+[03:29:00] SELL    fortnite2  trailing stop (47% off peak, -13%) | +0.0385 SOL | CLOSED pnl +0.0090 SOL
+[scan] 44 trending, 1 pass filters+safety ({'filters': 30, 'safety': 1}), top: NWO:92(2/2)
+[03:29:06] BUY     NWO        0.100 SOL @ $9.72487e-05 | mcap $95,237 liq $19,835 | smart 31 kol 1 | score 92 (vol_accel +25, momentum +19.4, buy_pressure +18.3; vol x7.96)
+[scan] 38 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 40 trending, 0 pass filters+safety ({'filters': 25, 'safety': 1}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'safety': 2, 'filters': 20}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'safety': 2, 'filters': 17}), top: 

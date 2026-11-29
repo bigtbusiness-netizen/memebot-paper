@@ -1,18 +1,23 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 03:00 EET
+- updated: 2026-11-29 03:31 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 
-- closed trades: **6** | open: 3
-- win rate: **33%**
-- realized P&L: **-0.0436 SOL** (~$-3.06) | per trade avg: -7.3%
+- closed trades: **11** | open: 3
+- win rate: **45%**
+- realized P&L: **-0.0474 SOL** (~$-3.34) | per trade avg: -4.3%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
-| 9 | 2026-11-29 02:26 | SPSC | open | 81 | open (-21%) |  |
-| 8 | 2026-11-29 02:23 | Fortnite2 | open | 66 | open (+47%) |  |
-| 7 | 2026-11-29 01:50 | KarenBench | open | 66 | open (+31%) |  |
+| 14 | 2026-11-29 03:29 | NWO | open | 92 | open (+1%) |  |
+| 13 | 2026-11-29 03:24 | KarenBench | open | 74 | open (-10%) |  |
+| 12 | 2026-11-29 03:23 | FAUCET | open | 80 | open (+21%) |  |
+| 11 | 2026-11-29 03:16 | fortnite2 | closed | 68 | +9.0% | trailing stop (47% off peak, -13%) |
+| 10 | 2026-11-29 03:10 | USD1 | closed | 93 | -32.9% | stop loss -25% |
+| 9 | 2026-11-29 02:26 | SPSC | closed | 81 | -33.0% | stop loss -26% |
+| 8 | 2026-11-29 02:23 | Fortnite2 | closed | 66 | +26.9% | trailing stop (31% off peak, +30%) |
+| 7 | 2026-11-29 01:50 | KarenBench | closed | 66 | +26.1% | time stop 90m (+39%) |
 | 6 | 2026-11-29 00:54 | Artcoin | closed | 64 | -3.5% | time stop 90m (+6%) |
 | 5 | 2026-11-28 23:57 | nelson | closed | 60 | +19.2% | trailing stop (36% off peak, +15%) |
 | 4 | 2026-11-28 23:39 | BITGOIN | closed | 72 | -35.1% | stop loss -27% |
