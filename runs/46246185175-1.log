@@ -100,3 +100,33 @@
 [scan] 26 trending, 1 pass filters+safety ({'filters': 12, 'copycat': 3}), top: XRPCOMMA:23(0/2)
 [scan] 25 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 2}), top: 
 [scan] 25 trending, 0 pass filters+safety ({'filters': 12, 'copycat': 3}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'filters': 9, 'copycat': 3}), top: 
+[scan] 19 trending, 0 pass filters+safety ({'filters': 10, 'copycat': 2}), top: 
+[scan] 21 trending, 0 pass filters+safety ({'filters': 10, 'copycat': 3}), top: 
+[scan] 21 trending, 1 pass filters+safety ({'filters': 8, 'copycat': 4}), top: XRPCOMMA:40(0/2)
+[scan] 21 trending, 1 pass filters+safety ({'filters': 8, 'copycat': 4}), top: XRPCOMMA:41(0/2)
+[scan] 17 trending, 1 pass filters+safety ({'filters': 6, 'copycat': 4}), top: XRPCOMMA:41(0/2)
+[scan] 16 trending, 1 pass filters+safety ({'filters': 7, 'copycat': 2}), top: XRPCOMMA:40(0/2)
+[scan] 24 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 3}), top: 
+[scan] 24 trending, 0 pass filters+safety ({'filters': 13, 'safety': 1, 'copycat': 2}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'filters': 14, 'safety': 1, 'copycat': 2}), top: 
+[scan] 23 trending, 1 pass filters+safety ({'filters': 11, 'copycat': 3}), top: XRPCOMMA:55(0/2)
+[scan] 25 trending, 1 pass filters+safety ({'copycat': 4, 'filters': 12}), top: XRPCOMMA:57(0/2)
+[scan] 27 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 13}), top: XRPCOMMA:57(0/2)
+[scan] 22 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 8}), top: XRPCOMMA:58(0/2)
+[scan] 22 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 9}), top: XRPCOMMA:57(0/2)
+[scan] 22 trending, 1 pass filters+safety ({'filters': 9, 'copycat': 4}), top: XRPCOMMA:46(0/2)
+[scan] 23 trending, 0 pass filters+safety ({'filters': 10, 'copycat': 5}), top: 
+[scan] 21 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 7}), top: XRPCOMMA:56(0/2)
+[scan] 26 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 11}), top: 
+[scan] 26 trending, 1 pass filters+safety ({'copycat': 7, 'filters': 9}), top: XRPCOMMA:57(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'copycat': 8, 'filters': 13}), top: XRPCOMMA:46(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'copycat': 7, 'filters': 15}), top: XRPCOMMA:58(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 15}), top: XRPCOMMA:58(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 16}), top: XRPCOMMA:58(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 15, 'copycat': 6}), top: XRPCOMMA:55(0/2)
+[scan] 26 trending, 0 pass filters+safety ({'filters': 12, 'copycat': 6}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 5}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 12, 'copycat': 5}), top: 
+[scan] 24 trending, 0 pass filters+safety ({'filters': 12, 'copycat': 5}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 4}), top: 
