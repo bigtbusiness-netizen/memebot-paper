@@ -99,3 +99,33 @@
 [scan] 38 trending, 0 pass filters+safety ({'filters': 27, 'safety': 1}), top: 
 [scan] 33 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
 [scan] 31 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 23, 'safety': 1}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 25, 'safety': 1}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 28 trending, 1 pass filters+safety ({'safety': 1, 'filters': 18}), top: COUNTEROFR:44(0/2)
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22, 'safety': 2}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 24, 'safety': 2}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 23, 'safety': 2}), top: 
+[scan] 30 trending, 1 pass filters+safety ({'safety': 2, 'filters': 19}), top: COUNTEROFR:45(0/2)
+[scan] 34 trending, 2 pass filters+safety ({'filters': 22, 'safety': 1}), top: PUMPMAN:53(0/2), peanooh:35(0/2)
+[scan] 34 trending, 3 pass filters+safety ({'filters': 23}), top: peanooh:73(1/2), PUMPMAN:54(0/2), COUNTEROFR:45(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 27}), top: PUMPMAN:53(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 28}), top: PUMPMAN:53(0/2)
+[scan] 37 trending, 2 pass filters+safety ({'filters': 26}), top: PUMPMAN:50(0/2), SULLY:16(0/2)
+[scan] 37 trending, 2 pass filters+safety ({'filters': 26}), top: PUMPMAN:45(0/2), SULLY:18(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 25}), top: SULLY:77(1/2)
+[scan] 38 trending, 0 pass filters+safety ({'filters': 28}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 29}), top: 
+[scan] 39 trending, 1 pass filters+safety ({'filters': 28}), top: PUMPMAN:46(0/2)
+[scan] 40 trending, 1 pass filters+safety ({'filters': 29}), top: PUMPMAN:48(0/2)
+[scan] 39 trending, 1 pass filters+safety ({'filters': 29}), top: PUMPMAN:51(0/2)
+[scan] 38 trending, 0 pass filters+safety ({'filters': 28}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'filters': 32}), top: 
+[scan] 38 trending, 1 pass filters+safety ({'filters': 28}), top: USDC:16(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 26}), top: USDC:17(0/2)
+[scan] 34 trending, 0 pass filters+safety ({'filters': 26}), top: 
+[scan] 33 trending, 1 pass filters+safety ({'filters': 23}), top: USDC:19(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 19}), top: USDC:37(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 21}), top: USDC:38(0/2)
