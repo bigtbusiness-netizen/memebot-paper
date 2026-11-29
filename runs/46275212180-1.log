@@ -44,3 +44,5 @@
 [scan] 41 trending, 0 pass filters+safety ({'filters': 27, 'safety': 2, 'copycat': 5}), top: 
 [scan] 41 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 4, 'filters': 26}), top: 
 [scan] 45 trending, 0 pass filters+safety ({'safety': 3, 'copycat': 6, 'filters': 28}), top: 
+[17:32:58] SELL    LINEAGTAVI liquidity pulled (40% off high, -71%) | +0.0252 SOL | CLOSED pnl -0.0748 SOL
+[17:32:58] HALT               daily loss limit hit (-0.543 SOL) - no new entries today
