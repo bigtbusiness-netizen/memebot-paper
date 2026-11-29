@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-29 19:26:44",
+ "updated": "2026-11-29 19:56:44",
  "final": false,
  "pid": 2504,
  "started": "2026-11-29 17:41:42",
  "ends": "2026-11-29 23:21:42",
  "counts": {
-  "launches_seen": 3665,
-  "candidates_evaluated": 97,
-  "passed_filters": 9,
+  "launches_seen": 4899,
+  "candidates_evaluated": 130,
+  "passed_filters": 10,
   "security_rejects": 0,
   "bought": 1,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 61,
-  "score # below min #": 10,
-  "serial dev (many launches, low graduation)": 7,
-  "weak live activity (#m buys/sells/volume)": 6,
-  "copycat X link": 3,
-  "dev holds too much": 3,
-  "bundler rate high": 1,
-  "mcap out of range": 1,
-  "serial dev (many launches, none graduated)": 1,
+  "dev already sold": 81,
+  "score # below min #": 12,
+  "serial dev (many launches, low graduation)": 8,
+  "weak live activity (#m buys/sells/volume)": 7,
+  "copycat X link": 5,
+  "dev holds too much": 5,
+  "snipers hold too much": 3,
+  "bundler rate high": 2,
+  "mcap out of range": 2,
+  "serial dev (many launches, none graduated)": 2,
   "activity faded during confirm": 1,
-  "snipers hold too much": 1,
   "BOUGHT": 1,
   "watch: down #% from peak": 1
  },
@@ -45,27 +45,27 @@
  "total_pnl_usd": -0.418,
  "win_rate": 0.0,
  "api": {
-  "calls": 655,
+  "calls": 837,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795973204.827614
+  "last_ok": 1795975004.8291633
  },
- "sol_usd": 71.6140820733336,
+ "sol_usd": 71.90857594768183,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 19:26:44",
-  "monitor": "2026-11-29 19:26:42",
+  "scan": "2026-11-29 19:56:44",
+  "monitor": "2026-11-29 19:56:42",
   "price": null,
-  "heartbeat": "2026-11-29 19:26:43"
+  "heartbeat": "2026-11-29 19:56:43"
  },
  "ticks_epoch": {
-  "scan": 1795973204.8277996,
-  "monitor": 1795973202.1806777,
+  "scan": 1795975004.8294663,
+  "monitor": 1795975002.2106013,
   "price": 0,
-  "heartbeat": 1795973203.5071397
+  "heartbeat": 1795975003.9029384
  }
 }
