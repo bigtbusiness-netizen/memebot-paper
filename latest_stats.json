@@ -1,34 +1,35 @@
 {
- "updated": "2026-11-29 14:58:28",
+ "updated": "2026-11-29 15:28:28",
  "final": false,
  "pid": 2603,
  "started": "2026-11-29 11:13:24",
  "ends": "2026-11-29 16:53:24",
  "counts": {
-  "launches_seen": 5414,
-  "candidates_evaluated": 159,
-  "passed_filters": 8,
+  "launches_seen": 6156,
+  "candidates_evaluated": 181,
+  "passed_filters": 10,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 3
+  "confirm_rejects": 4
  },
  "filtered_by_reason": {
-  "dev already sold": 108,
+  "dev already sold": 118,
   "score # below min #": 12,
+  "dev holds too much": 10,
+  "mcap out of range": 8,
+  "bundler rate high": 7,
   "serial dev (many launches, low graduation)": 7,
-  "dev holds too much": 7,
-  "bundler rate high": 5,
-  "mcap out of range": 5,
+  "weak live activity (#m buys/sells/volume)": 4,
   "snipers hold too much": 3,
-  "weak live activity (#m buys/sells/volume)": 3,
-  "copycat X link": 2,
+  "copycat X link": 3,
+  "top# concentration": 2,
   "dumped #% during confirm wait": 1,
   "watch: down #% from peak": 1,
   "mcap $#,# above $#,# hard cap": 1,
   "mcap ran before entry": 1,
   "serial dev (many launches, none graduated)": 1,
   "sellers outweigh buyers (last #m)": 1,
-  "top# concentration": 1
+  "down #% from peak": 1
  },
  "watching": [],
  "open_positions": [],
@@ -38,27 +39,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1375,
+  "calls": 1561,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795957108.0024638
+  "last_ok": 1795958908.0177674
  },
- "sol_usd": 70.58751231491509,
+ "sol_usd": 71.6960604373135,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 14:58:28",
-  "monitor": "2026-11-29 14:58:25",
+  "scan": "2026-11-29 15:28:28",
+  "monitor": "2026-11-29 15:28:25",
   "price": null,
-  "heartbeat": "2026-11-29 14:57:43"
+  "heartbeat": "2026-11-29 15:27:46"
  },
  "ticks_epoch": {
-  "scan": 1795957108.0027757,
-  "monitor": 1795957105.3176372,
+  "scan": 1795958908.0180268,
+  "monitor": 1795958905.3432038,
   "price": 0,
-  "heartbeat": 1795957063.4757023
+  "heartbeat": 1795958866.385173
  }
 }
