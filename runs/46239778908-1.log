@@ -9,3 +9,19 @@
 [scan] 30 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
 [scan] 28 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
 [scan] 29 trending, 0 pass filters+safety ({'safety': 1, 'filters': 21}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 19, 'safety': 1}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 19, 'safety': 1}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'filters': 15}), top: 
+[scan] 23 trending, 0 pass filters+safety ({'filters': 15, 'safety': 1}), top: 
+[scan] 21 trending, 0 pass filters+safety ({'filters': 13, 'safety': 1}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'filters': 16}), top: 
+[scan] 25 trending, 1 pass filters+safety ({'filters': 17}), top: 凌龙:39(0/2)
+[scan] 24 trending, 0 pass filters+safety ({'filters': 16}), top: 
+[scan] 21 trending, 0 pass filters+safety ({'filters': 13}), top: 
+[scan] 24 trending, 1 pass filters+safety ({'filters': 14, 'safety': 1}), top: 凌龙:53(0/2)
+[scan] 25 trending, 1 pass filters+safety ({'filters': 16, 'safety': 1}), top: 凌龙:64(1/2)
+[scan] 26 trending, 1 pass filters+safety ({'filters': 16, 'safety': 1}), top: 凌龙:60(2/2)
+[11:08:56] BUY     凌龙         0.100 SOL @ $6.16338e-05 | mcap $58,798 liq $15,027 | smart 32 kol 1 | score 60 (momentum +20, depth +15, activity +15; vol x1.45)
+[scan] 28 trending, 0 pass filters+safety ({'filters': 19, 'safety': 1}), top: 
+[11:10:56] SELL    凌龙         stop loss -46% | +0.0486 SOL | CLOSED pnl -0.0514 SOL
+[scan] 28 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
