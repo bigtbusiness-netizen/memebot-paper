@@ -40,3 +40,33 @@
 [scan] 22 trending, 0 pass filters+safety ({'filters': 11, 'copycat': 1}), top: 
 [scan] 26 trending, 0 pass filters+safety ({'filters': 15, 'copycat': 1}), top: 
 [scan] 25 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 1}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'copycat': 3, 'filters': 16}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 15, 'copycat': 2}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 15}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 17, 'copycat': 3}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 14}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 3}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 15, 'copycat': 3}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'copycat': 3, 'filters': 13}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 12}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 11}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 4}), top: 
+[scan] 25 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 11}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 13}), top: 
+[scan] 31 trending, 1 pass filters+safety ({'filters': 16, 'copycat': 6}), top: TVMARE:50(0/2)
+[scan] 28 trending, 0 pass filters+safety ({'safety': 1, 'filters': 15, 'copycat': 5}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'safety': 1, 'filters': 12, 'copycat': 5}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 4}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 4}), top: 
+[scan] 28 trending, 0 pass filters+safety ({'filters': 13, 'copycat': 4}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 11, 'copycat': 4}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'copycat': 2, 'filters': 9}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'copycat': 3, 'filters': 9}), top: 
+[scan] 20 trending, 0 pass filters+safety ({'copycat': 2, 'filters': 10}), top: 
+[scan] 20 trending, 0 pass filters+safety ({'copycat': 1, 'filters': 10}), top: 
+[scan] 24 trending, 0 pass filters+safety ({'filters': 14, 'copycat': 1}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 17}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 20, 'copycat': 2}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 20, 'copycat': 2}), top: 
+[scan] 26 trending, 1 pass filters+safety ({'filters': 13, 'copycat': 3}), top: XRPCOMMA:41(0/2)
