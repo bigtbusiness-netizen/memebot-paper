@@ -280,3 +280,35 @@
 [09:44:19] SELL    PUMPMAN    TP1 +50% (+61%) | +0.0722 SOL
 [scan] 32 trending, 0 pass filters+safety ({'filters': 22}), top: 
 [scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 27 trending, 0 pass filters+safety ({'filters': 18}), top: 
+[scan] 24 trending, 0 pass filters+safety ({'filters': 15}), top: 
+[scan] 24 trending, 1 pass filters+safety ({'filters': 14}), top: RETIREDCEO:46(0/2)
+[scan] 26 trending, 1 pass filters+safety ({'filters': 16}), top: RETIREDCEO:46(0/2)
+[scan] 25 trending, 1 pass filters+safety ({'filters': 15}), top: RETIREDCEO:45(0/2)
+[scan] 23 trending, 1 pass filters+safety ({'filters': 13}), top: RETIREDCEO:44(0/2)
+[scan] 22 trending, 1 pass filters+safety ({'filters': 12}), top: RETIREDCEO:45(0/2)
+[scan] 29 trending, 1 pass filters+safety ({'filters': 19}), top: RETIREDCEO:44(0/2)
+[scan] 26 trending, 1 pass filters+safety ({'filters': 16}), top: RETIREDCEO:44(0/2)
+[scan] 24 trending, 1 pass filters+safety ({'filters': 14}), top: RETIREDCEO:45(0/2)
+[scan] 23 trending, 1 pass filters+safety ({'filters': 13}), top: RETIREDCEO:45(0/2)
+[scan] 27 trending, 1 pass filters+safety ({'filters': 17}), top: RETIREDCEO:30(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: RETIREDCEO:32(0/2)
+[scan] 29 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1}), top: RETIREDCEO:45(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: RETIREDCEO:46(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 21}), top: RETIREDCEO:47(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 21}), top: RETIREDCEO:47(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: RETIREDCEO:46(0/2)
+[scan] 27 trending, 1 pass filters+safety ({'filters': 16, 'safety': 2}), top: RETIREDCEO:45(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 17, 'safety': 2}), top: RETIREDCEO:45(0/2)
+[scan] 29 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1}), top: RETIREDCEO:45(0/2)
+[scan] 27 trending, 1 pass filters+safety ({'filters': 17, 'safety': 1}), top: RETIREDCEO:61(1/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: RETIREDCEO:62(2/2)
+[10:09:57] BUY     RETIREDCEO 0.100 SOL @ $6.31456e-05 | mcap $60,784 liq $31,682 | smart 1 kol 0 | score 62 (momentum +20, depth +15, activity +15; vol x0.57)
+[scan] 30 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
+[10:13:03] SELL    PUMPMAN    trailing stop (35% off peak, +6%) | +0.0473 SOL | CLOSED pnl +0.0195 SOL
+[scan] 30 trending, 0 pass filters+safety ({'filters': 20, 'safety': 1}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 17, 'safety': 1}), top: 
+[scan] 22 trending, 0 pass filters+safety ({'filters': 14, 'safety': 1}), top: 
+[scan] 23 trending, 0 pass filters+safety ({'filters': 14, 'safety': 1}), top: 

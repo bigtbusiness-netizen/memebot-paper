@@ -1,16 +1,17 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 09:42 EET
+- updated: 2026-11-29 10:13 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 
-- closed trades: **17** | open: 1
-- win rate: **41%**
-- realized P&L: **-0.1372 SOL** (~$-9.73) | per trade avg: -8.1%
+- closed trades: **18** | open: 1
+- win rate: **44%**
+- realized P&L: **-0.1177 SOL** (~$-8.33) | per trade avg: -6.5%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
-| 18 | 2026-11-29 09:03 | PUMPMAN | open | 80 | open (+46%) |  |
+| 19 | 2026-11-29 10:09 | RETIREDCEO | open | 62 | open (+2%) |  |
+| 18 | 2026-11-29 09:03 | PUMPMAN | closed | 80 | +19.5% | trailing stop (35% off peak, +6%) |
 | 17 | 2026-11-29 07:24 | MEMEROOKIE | closed | 71 | -31.2% | stop loss -96% |
 | 16 | 2026-11-29 05:40 | EMMA | closed | 79 | -33.1% | stop loss -26% |
 | 15 | 2026-11-29 04:10 | KarenBench | closed | 67 | -35.5% | stop loss -28% |
