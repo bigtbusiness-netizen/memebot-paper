@@ -89,7 +89,7 @@ class Scanner:
             socials=socials, raw=r,
         )
 
-    def price(self, mint: str) -> tuple[float, str]:
+    def price(self, mint: str) -> tuple[float, str, float | None]:
         """Live price for an open position: DexScreener first (free, saves the shared GMGN budget),
         GMGN token info only as fallback."""
         try:
@@ -97,14 +97,15 @@ class Scanner:
             pairs = [p for p in (r.json().get("pairs") or []) if p.get("chainId") == "solana"]
             best = max(pairs, key=lambda p: (p.get("liquidity") or {}).get("usd") or 0)
             if float(best["priceUsd"]) > 0:
-                return float(best["priceUsd"]), "dexscreener"
+                liq = (best.get("liquidity") or {}).get("usd")
+                return float(best["priceUsd"]), "dexscreener", float(liq) if liq is not None else None
         except Exception:  # noqa: BLE001
             pass
         try:
             j = self.gm.token_info(mint)
             p = _n((j.get("price") or {}).get("price")) if isinstance(j.get("price"), dict) else _n(j.get("price"))
             if p > 0:
-                return p, "gmgn"
+                return p, "gmgn", None
         except GmgnError as e:
             print(f"[scanner] gmgn price failed for {mint[:6]}: {e}")
-        return 0.0, "none"
+        return 0.0, "none", None

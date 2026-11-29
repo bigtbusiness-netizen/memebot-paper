@@ -53,6 +53,11 @@ class Config:
     max_entrapment: float = field(default_factory=lambda: _f("MAX_ENTRAPMENT", 0.3))
     max_bot_rate: float = field(default_factory=lambda: _f("MAX_BOT_RATE", 0.7))
     max_dev_hold: float = field(default_factory=lambda: _f("MAX_DEV_HOLD", 0.1))
+    max_twitter_dup: int = field(default_factory=lambda: _i("MAX_TWITTER_DUP", 2))        # same as main bot
+    symbol_cooldown_hours: float = field(default_factory=lambda: _f("SYMBOL_COOLDOWN_HOURS", 24))
+    exit_check_seconds: int = field(default_factory=lambda: _i("EXIT_CHECK_SECONDS", 15))
+    liq_pull_pct: float = field(default_factory=lambda: _f("LIQ_PULL_PCT", 30))  # exit if liquidity falls this much from its high
+    strategy_version: str = field(default_factory=lambda: os.getenv("STRATEGY_VERSION", "v2"))
 
     # --- paper costs (on top of half the max slippage each way) ---
     fee_per_tx_sol: float = field(default_factory=lambda: _f("FEE_PER_TX_SOL", 0.001))

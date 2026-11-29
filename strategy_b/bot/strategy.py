@@ -18,6 +18,7 @@ class Strategy:
         self.ladder = CFG.ladder()
         self.status = {"last_cycle": None, "candidates": 0, "watching": 0, "halted": ""}
         self.rejected: set[str] = set()  # failed security once: don't re-check every scan
+        self.liq_high: dict[str, float] = {}  # mint -> highest liquidity seen while holding
 
     def cycle(self, allow_entries: bool = True):
         self.manage_exits()
@@ -25,13 +26,29 @@ class Strategy:
             self.look_for_entries()
         self.status["last_cycle"] = time.time()
 
+    def ensure_marker(self):
+        v = CFG.strategy_version
+        if self.st.version_start(v) is None:
+            self.st.event("MARKER", f"{v} started: copycat filter, {CFG.exit_check_seconds}s exit checks, "
+                                    f"exit on {CFG.liq_pull_pct:.0f}% liquidity pull", symbol=v)
+
     # ================= exits =================
     def manage_exits(self):
+        held = set()
         for p in self.st.open_positions():
-            price, src = self.sc.price(p["mint"])
+            held.add(p["mint"])
+            price, src, liq = self.sc.price(p["mint"])
             if price <= 0:
                 self.st.event("WARN", "no price from gmgn or dexscreener - holding", p["mint"], p["symbol"])
                 continue
+            if liq is not None:
+                hi = max(self.liq_high.get(p["mint"], 0.0), liq)
+                self.liq_high[p["mint"]] = hi
+                if hi > 0 and liq < hi * (1 - CFG.liq_pull_pct / 100):
+                    self.st.update_position(p["id"], last_price_usd=price)
+                    self._sell(p, 1.0, price, f"liquidity pulled ({(1 - liq / hi) * 100:.0f}% off high, "
+                                              f"{(price / p['entry_price_usd'] - 1) * 100:+.0f}%)")
+                    continue
             peak = max(p["peak_price_usd"], price)
             self.st.update_position(p["id"], last_price_usd=price, peak_price_usd=peak)
             gain = (price / p["entry_price_usd"] - 1) * 100
@@ -48,6 +65,9 @@ class Strategy:
                 level, frac = self.ladder[p["tp_hits"]]
                 if gain >= level:
                     self._sell(p, frac, price, f"TP{p['tp_hits'] + 1} +{level:.0f}% ({gain:+.0f}%)", tp=True)
+        for k in list(self.liq_high):
+            if k not in held:
+                del self.liq_high[k]
 
     def _sell(self, p, frac: float, price: float, reason: str, tp: bool = False):
         qty = p["tokens_left"] * frac
@@ -87,9 +107,21 @@ class Strategy:
         self.sig.prune(set(mk))
         self.status["candidates"] = len(mk)
 
+        # copycats: for each ticker only the biggest coin in this scan is eligible
+        biggest: dict[str, float] = {}
+        for m in mk.values():
+            k = m.symbol.strip().lower()
+            biggest[k] = max(biggest.get(k, 0.0), m.fdv)
+        since = time.time() - CFG.symbol_cooldown_hours * 3600
+
         scored, seen, why_out = [], [], {}
         for m in mk.values():
             if m.mint in self.rejected or self.st.ever_traded(m.mint):
+                continue
+            k = m.symbol.strip().lower()
+            if m.fdv < biggest.get(k, 0.0) or m.g("twitter_dup") > CFG.max_twitter_dup \
+                    or self.st.traded_symbol_since(m.symbol.strip(), since):
+                why_out["copycat"] = why_out.get("copycat", 0) + 1
                 continue
             if not self._market_ok(m):
                 why_out["filters"] = why_out.get("filters", 0) + 1

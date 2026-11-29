@@ -30,11 +30,10 @@ def write_report(store: Store, out_dir: str, sol_usd: float = 0.0):
                 p["tp_hits"], p["exit_reason"] or "", p["signal"] or "",
             ])
 
-    closed = [p for p in rows if p["status"] == "closed"]
-    opened = [p for p in rows if p["status"] == "open"]
-    wins = [p for p in closed if p["sol_out"] > p["sol_in"]]
-    pnl = sum(p["sol_out"] - p["sol_in"] for p in closed)
-    usd = f" (~${pnl * sol_usd:+.2f})" if sol_usd else ""
+    v = CFG.strategy_version
+    vstart = store.version_start(v)
+    cur = [p for p in rows if vstart and p["opened_at"] >= vstart]
+    old_rows = [p for p in rows if not (vstart and p["opened_at"] >= vstart)]
     lines = [
         "# Strategy B — paper results (simulated only)",
         "",
@@ -44,11 +43,14 @@ def write_report(store: Store, out_dir: str, sol_usd: float = 0.0):
         f"- universe: mcap ${CFG.min_fdv_usd:,.0f}–${CFG.max_fdv_usd:,.0f}, liquidity ≥ ${CFG.min_liquidity_usd:,.0f}, "
         f"age {CFG.min_age_minutes:.0f}m–{CFG.max_age_hours:.0f}h, score ≥ {CFG.signal_min_score} on "
         f"{CFG.signal_confirm_scans} scans",
+        f"- {v}: copycat filter, exits checked every {CFG.exit_check_seconds}s, exit on "
+        f"{CFG.liq_pull_pct:.0f}% liquidity pull",
         "",
-        f"- closed trades: **{len(closed)}** | open: {len(opened)}",
-        f"- win rate: **{(100 * len(wins) / len(closed)):.0f}%**" if closed else "- win rate: -",
-        f"- realized P&L: **{pnl:+.4f} SOL**{usd} | per trade avg: "
-        + (f"{pnl / len(closed) / CFG.position_size_sol * 100:+.1f}%" if closed else "-"),
+        f"## {v} (current, since {_t(vstart) or 'next start'})",
+        *_block(cur, sol_usd),
+        "",
+        "## before " + v,
+        *_block(old_rows, sol_usd),
         "",
         "| # | opened | symbol | status | score | P&L % | exit |",
         "|---|---|---|---|---|---|---|",
@@ -60,6 +62,20 @@ def write_report(store: Store, out_dir: str, sol_usd: float = 0.0):
                      f"{pp} | {p['exit_reason'] or ''} |")
     with open(os.path.join(out_dir, "SUMMARY.md"), "w") as f:
         f.write("\n".join(lines) + "\n")
+
+
+def _block(rows, sol_usd) -> list[str]:
+    closed = [p for p in rows if p["status"] == "closed"]
+    opened = [p for p in rows if p["status"] == "open"]
+    wins = [p for p in closed if p["sol_out"] > p["sol_in"]]
+    pnl = sum(p["sol_out"] - p["sol_in"] for p in closed)
+    usd = f" (~${pnl * sol_usd:+.2f})" if sol_usd else ""
+    return [
+        f"- closed trades: **{len(closed)}** | open: {len(opened)}",
+        f"- win rate: **{(100 * len(wins) / len(closed)):.0f}%**" if closed else "- win rate: -",
+        f"- realized P&L: **{pnl:+.4f} SOL**{usd} | per trade avg: "
+        + (f"{pnl / len(closed) / CFG.position_size_sol * 100:+.1f}%" if closed else "-"),
+    ]
 
 
 def _t(ts) -> str:

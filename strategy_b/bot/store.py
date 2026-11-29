@@ -76,6 +76,17 @@ class Store:
         with self.lock:
             return self.db.execute("SELECT 1 FROM positions WHERE mint=? LIMIT 1", (mint,)).fetchone() is not None
 
+    def traded_symbol_since(self, symbol: str, since_ts: float) -> bool:
+        with self.lock:
+            return self.db.execute(
+                "SELECT 1 FROM positions WHERE lower(symbol)=lower(?) AND opened_at>=? LIMIT 1", (symbol, since_ts)
+            ).fetchone() is not None
+
+    def version_start(self, version: str) -> float | None:
+        with self.lock:
+            r = self.db.execute("SELECT MIN(ts) FROM events WHERE kind='MARKER' AND symbol=?", (version,)).fetchone()
+        return r[0] if r and r[0] else None
+
     def realized_today(self) -> float:
         start = time.mktime(time.localtime()[:3] + (0, 0, 0, 0, 0, -1))
         with self.lock:

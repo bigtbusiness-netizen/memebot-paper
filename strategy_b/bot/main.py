@@ -56,23 +56,28 @@ def main():
     store.event("START", f"strategy B (gmgn) mode={ex.mode} size={CFG.position_size_sol} SOL "
                          f"min_score={CFG.signal_min_score} confirm={CFG.signal_confirm_scans}"
                          f"{' run=%dm' % CFG.run_minutes if CFG.run_minutes else ''}")
-    started, last_report, n = time.time(), 0.0, 0
+    strat.ensure_marker()
+    started, last_report, last_scan, n = time.time(), 0.0, 0.0, 0
     while not STOP["flag"]:
+        tick = time.time()
         try:
-            strat.cycle()
+            # exits every EXIT_CHECK_SECONDS (DexScreener prices, free); new-coin scans every LOOP_SECONDS (GMGN)
+            strat.manage_exits()
+            if tick - last_scan >= CFG.loop_seconds:
+                last_scan = tick
+                strat.look_for_entries()
+                n += 1
+            strat.status["last_cycle"] = time.time()
         except Exception as e:  # noqa: BLE001
             store.event("ERROR", f"cycle crashed: {str(e)[:200]}")
             if "rate" not in str(e).lower():
                 traceback.print_exc()
-        n += 1
         if CFG.state_dir and time.time() - last_report > 300:
             _report(store, client)
             last_report = time.time()
         if once or (CFG.run_minutes and time.time() - started > CFG.run_minutes * 60):
             break
-        for _ in range(CFG.loop_seconds):
-            if STOP["flag"]:
-                break
+        while not STOP["flag"] and time.time() - tick < CFG.exit_check_seconds:
             time.sleep(1)
 
     store.event("STOP", f"after {n} cycles, {(time.time() - started) / 60:.0f}m | gmgn calls {gm.calls} errors {gm.errors} rate-limited {gm.rate_limited}")
