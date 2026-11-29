@@ -200,3 +200,33 @@
 [scan] 31 trending, 0 pass filters+safety ({'filters': 23}), top: 
 [scan] 33 trending, 0 pass filters+safety ({'filters': 25}), top: 
 [scan] 34 trending, 0 pass filters+safety ({'filters': 25}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 25, 'safety': 1}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 24}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 26}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 24}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 29 trending, 1 pass filters+safety ({'filters': 20}), top: SS:77(1/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 24}), top: SS:73(2/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 23, 'safety': 1}), top: SS:71(2/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 26, 'safety': 1}), top: SS:77(2/2)
+[scan] 36 trending, 2 pass filters+safety ({'filters': 24, 'safety': 1}), top: SS:94(2/2), UndoCat:39(0/2)
+[scan] 34 trending, 2 pass filters+safety ({'filters': 23}), top: SS:57(1/2), UndoCat:43(0/2)
+[scan] 32 trending, 2 pass filters+safety ({'filters': 22}), top: SS:79(1/2), UndoCat:44(0/2)
+[scan] 29 trending, 2 pass filters+safety ({'filters': 19}), top: SS:69(2/2), UndoCat:47(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 21}), top: UndoCat:79(1/2)
+[scan] 29 trending, 1 pass filters+safety ({'filters': 20}), top: UndoCat:57(1/2)
+[scan] 25 trending, 0 pass filters+safety ({'filters': 18}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
+[scan] 34 trending, 1 pass filters+safety ({'filters': 24, 'safety': 1}), top: SS:33(0/2)
+[scan] 36 trending, 2 pass filters+safety ({'filters': 25}), top: fortnite2:58(0/2), SS:32(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 26}), top: fortnite2:59(0/2)
+[scan] 41 trending, 1 pass filters+safety ({'filters': 31}), top: fortnite2:94(1/2)
+[02:58:00] SELL    Fortnite2  TP1 +50% (+53%) | +0.0687 SOL
+[scan] 41 trending, 1 pass filters+safety ({'filters': 31}), top: fortnite2:55(1/2)
+[scan] 41 trending, 1 pass filters+safety ({'filters': 30, 'safety': 1}), top: KarenBench:65(1/2)
+[scan] 38 trending, 0 pass filters+safety ({'safety': 1, 'filters': 28}), top: 
+[scan] 39 trending, 3 pass filters+safety ({'filters': 28}), top: KarenBench:75(2/2), SS:54(0/2), FAUCET:44(0/2)
+[scan] 37 trending, 3 pass filters+safety ({'filters': 27}), top: KarenBench:66(2/2), SS:49(0/2), FAUCET:44(0/2)
+[scan] 38 trending, 1 pass filters+safety ({'filters': 29}), top: FAUCET:42(0/2)
+[scan] 42 trending, 3 pass filters+safety ({'filters': 30, 'safety': 1}), top: FAUCET:71(1/2), SS:55(0/2), fortnite2:52(0/2)
