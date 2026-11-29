@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-29 16:28:37",
- "final": false,
+ "updated": "2026-11-29 16:53:41",
+ "final": true,
  "pid": 2603,
  "started": "2026-11-29 11:13:24",
  "ends": "2026-11-29 16:53:24",
  "counts": {
-  "launches_seen": 7793,
-  "candidates_evaluated": 223,
+  "launches_seen": 8575,
+  "candidates_evaluated": 250,
   "passed_filters": 12,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 4
  },
  "filtered_by_reason": {
-  "dev already sold": 142,
-  "score # below min #": 17,
-  "dev holds too much": 14,
-  "bundler rate high": 11,
-  "mcap out of range": 8,
+  "dev already sold": 162,
+  "score # below min #": 20,
+  "dev holds too much": 15,
+  "bundler rate high": 10,
+  "mcap out of range": 10,
   "serial dev (many launches, low graduation)": 7,
+  "snipers hold too much": 6,
   "weak live activity (#m buys/sells/volume)": 6,
-  "snipers hold too much": 5,
-  "copycat X link": 4,
+  "copycat X link": 5,
   "top# concentration": 2,
   "dumped #% during confirm wait": 1,
   "watch: down #% from peak": 1,
@@ -39,27 +39,43 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1925,
+  "calls": 2088,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795962508.0530753
+  "last_ok": 1795964021.0169668
  },
- "sol_usd": 71.61576647337715,
+ "sol_usd": 71.82255093716097,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 16:28:28",
-  "monitor": "2026-11-29 16:28:37",
+  "scan": "2026-11-29 16:53:08",
+  "monitor": "2026-11-29 16:53:13",
   "price": null,
-  "heartbeat": "2026-11-29 16:27:49"
+  "heartbeat": "2026-11-29 16:52:51"
  },
  "ticks_epoch": {
-  "scan": 1795962508.053376,
-  "monitor": 1795962517.3952444,
+  "scan": 1795963988.0528538,
+  "monitor": 1795963993.4163163,
   "price": 0,
-  "heartbeat": 1795962469.5096028
+  "heartbeat": 1795963971.3121128
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 8,
+  "rugged_70pct": 0,
+  "examples": [
+   "BTC pumped (skip $3007 -> ATH $10943, why: snipers hold too much)",
+   "BICO pumped (skip $5225 -> ATH $10707, why: mcap out of range)",
+   "\u5657\u5657 pumped (skip $4490 -> ATH $22299, why: dev already sold)",
+   "CRACK pumped (skip $4919 -> ATH $19477, why: bundler rate high)",
+   "BTC pumped (skip $4104 -> ATH $12956, why: dev already sold)",
+   "BICO pumped (skip $4991 -> ATH $18974, why: dev already sold)",
+   "\u5927\u9ec4 pumped (skip $3467 -> ATH $10847, why: dev already sold)",
+   "BUDDY pumped (skip $3076 -> ATH $28813, why: dev already sold)"
+  ],
+  "errors": 0
  }
 }
