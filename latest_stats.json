@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-29 22:56:46",
- "final": false,
+ "updated": "2026-11-29 23:21:57",
+ "final": true,
  "pid": 2504,
  "started": "2026-11-29 17:41:42",
  "ends": "2026-11-29 23:21:42",
  "counts": {
-  "launches_seen": 10469,
-  "candidates_evaluated": 274,
+  "launches_seen": 11335,
+  "candidates_evaluated": 295,
   "passed_filters": 23,
   "security_rejects": 0,
   "bought": 1,
   "confirm_rejects": 4
  },
  "filtered_by_reason": {
-  "dev already sold": 176,
-  "score # below min #": 19,
-  "serial dev (many launches, low graduation)": 17,
+  "dev already sold": 189,
+  "score # below min #": 20,
+  "serial dev (many launches, low graduation)": 18,
   "weak live activity (#m buys/sells/volume)": 15,
-  "dev holds too much": 13,
-  "copycat X link": 7,
+  "dev holds too much": 14,
+  "copycat X link": 9,
   "bundler rate high": 6,
   "snipers hold too much": 5,
   "mcap out of range": 3,
@@ -48,27 +48,45 @@
  "total_pnl_usd": -0.418,
  "win_rate": 0.0,
  "api": {
-  "calls": 1949,
+  "calls": 2112,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795985804.9290752
+  "last_ok": 1795987317.902831
  },
- "sol_usd": 71.86773932916525,
+ "sol_usd": 71.28253606737191,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 22:56:44",
-  "monitor": "2026-11-29 22:56:42",
+  "scan": "2026-11-29 23:21:24",
+  "monitor": "2026-11-29 23:21:30",
   "price": null,
-  "heartbeat": "2026-11-29 22:56:46"
+  "heartbeat": "2026-11-29 23:20:46"
  },
  "ticks_epoch": {
-  "scan": 1795985804.9293208,
-  "monitor": 1795985802.399806,
+  "scan": 1795987284.9358394,
+  "monitor": 1795987290.4259162,
   "price": 0,
-  "heartbeat": 1795985806.3779845
+  "heartbeat": 1795987246.7106283
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 10,
+  "rugged_70pct": 1,
+  "examples": [
+   "Ani pumped (skip $4329 -> ATH $25060, why: dev already sold)",
+   "BASQUIAT pumped (skip $3149 -> ATH $7060, why: score 1.16 below min 4.0)",
+   "HELIPAY pumped (skip $3695 -> ATH $13189, why: dev already sold)",
+   "Greg pumped (skip $4597 -> ATH $26747, why: dev already sold)",
+   "Ani pumped (skip $3694 -> ATH $9298, why: dev already sold)",
+   "Ani pumped (skip $4335 -> ATH $25790, why: dev already sold)",
+   "Ani pumped (skip $4239 -> ATH $10715, why: bundler rate high)",
+   "DOMINUS pumped (skip $4360 -> ATH $15651, why: dev already sold)",
+   "Ani pumped (skip $4371 -> ATH $15260, why: dev already sold)",
+   "Ani pumped (skip $4844 -> ATH $62753, why: bundler rate high)"
+  ],
+  "errors": 0
  }
 }
