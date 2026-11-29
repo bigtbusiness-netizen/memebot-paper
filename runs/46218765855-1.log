@@ -70,3 +70,32 @@
 [scan] 30 trending, 0 pass filters+safety ({'safety': 1, 'filters': 20}), top: 
 [scan] 33 trending, 1 pass filters+safety ({'safety': 1, 'filters': 21}), top: peanooh:35(0/2)
 [scan] 37 trending, 1 pass filters+safety ({'safety': 1, 'filters': 25}), top: peanooh:33(0/2)
+[scan] 32 trending, 1 pass filters+safety ({'safety': 1, 'filters': 21}), top: peanooh:38(0/2)
+[scan] 33 trending, 0 pass filters+safety ({'safety': 2, 'filters': 22}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'safety': 2, 'filters': 28}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'safety': 1, 'filters': 25}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'safety': 1, 'filters': 23}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'safety': 1, 'filters': 22}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'safety': 1, 'filters': 24}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 1, 'filters': 27}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'safety': 1, 'filters': 28}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'safety': 1, 'filters': 29}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'safety': 1, 'filters': 28}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 1, 'filters': 28}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'filters': 27, 'safety': 1}), top: 
+[scan] 39 trending, 1 pass filters+safety ({'safety': 1, 'filters': 26}), top: COUNTEROFR:53(0/2)
+[06:31:07] ERROR              cycle crashed: rate limited, pausing GMGN 330s: [gmgn-cli] GET /v1/market/rank failed: HTTP 429 code=429 error=RATE_LIMIT_EXCEEDED message=IP rate limit exceeded. Rate 
+[06:32:07] ERROR              cycle crashed: rate-limit cooldown, 270s left
+[06:33:07] ERROR              cycle crashed: rate-limit cooldown, 210s left
+[06:34:07] ERROR              cycle crashed: rate-limit cooldown, 150s left
+[06:35:07] ERROR              cycle crashed: rate-limit cooldown, 90s left
+[06:36:07] ERROR              cycle crashed: rate-limit cooldown, 30s left
+[scan] 34 trending, 0 pass filters+safety ({'safety': 1, 'filters': 24}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 29, 'safety': 1}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 28, 'safety': 1}), top: 
+[scan] 40 trending, 0 pass filters+safety ({'filters': 29, 'safety': 1}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'filters': 27, 'safety': 1}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
