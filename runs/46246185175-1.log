@@ -283,3 +283,33 @@
 [scan] 36 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 22}), top: 
 [scan] 37 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 22}), top: 
 [scan] 37 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 22}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 25}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 22}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 8, 'filters': 20}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 21}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 1, 'copycat': 7, 'filters': 20}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'copycat': 8, 'filters': 20}), top: 
+[scan] 40 trending, 0 pass filters+safety ({'copycat': 9, 'filters': 22}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'copycat': 9, 'filters': 17}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'copycat': 9, 'filters': 11}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'copycat': 8, 'filters': 13}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 17}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 19}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 25}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 25}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 23}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 25}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 26}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 20}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 20}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 21}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 21}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 16}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'safety': 1, 'copycat': 5, 'filters': 16}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 18}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 1, 'copycat': 6, 'filters': 17}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 20}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'copycat': 8, 'filters': 22}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'copycat': 7, 'safety': 1, 'filters': 24}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'copycat': 7, 'safety': 1, 'filters': 24}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'copycat': 5, 'safety': 1, 'filters': 23}), top: 
