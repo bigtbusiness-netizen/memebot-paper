@@ -35,3 +35,5 @@ time,action,mint,symbol,name,reason,price_usd,mcap_usd,usd_value,pnl_usd,pnl_pct
 2026-11-28 10:26:31,SELL50%,29JAHtbeCqwGWoZvgGgpzvjbQfY7jarezzdTyyc9pump,HEART,Help Get My Baby Heart Surgery,TP1 +100%,7.6418e-06,7642,2.00,+1.00,+100.2,,
 2026-11-28 10:29:44,SELL,29JAHtbeCqwGWoZvgGgpzvjbQfY7jarezzdTyyc9pump,HEART,Help Get My Baby Heart Surgery,trailing stop (+81%),6.9250e-06,6925,1.81,+0.81,+81.4,,
 2026-11-29 17:41:42,MARKER,,v2.1,strategy version start,"v2.1 started: spot cap $5,000, buy cap $8,000, buy age >= 3m, survival re-checks",,,,,,,
+2026-11-29 19:07:27,BUY,8K9XDyT8dpfXviexDdEgW3x1cVCRc6iA8DyTZRLuUqjB,Burn,Burn,passed GMGN filters + confirm,4.0030e-06,4003,2.00,,,5.24,age 4m holders 24 top10 19% smart 1 kol 0 5m 55b/31s $4233 dev_launches 1 confirmed v2.1 checks 3 age 4.0m 1m 4b peak_dd 27%
+2026-11-29 19:07:30,SELL,8K9XDyT8dpfXviexDdEgW3x1cVCRc6iA8DyTZRLuUqjB,Burn,Burn,early dump -21% in 0.1m,4.0030e-06,4003,1.58,-0.42,-20.9,,

@@ -1,59 +1,71 @@
 {
- "updated": "2026-11-29 18:56:44",
+ "updated": "2026-11-29 19:26:44",
  "final": false,
  "pid": 2504,
  "started": "2026-11-29 17:41:42",
  "ends": "2026-11-29 23:21:42",
  "counts": {
-  "launches_seen": 2644,
-  "candidates_evaluated": 71,
-  "passed_filters": 4,
+  "launches_seen": 3665,
+  "candidates_evaluated": 97,
+  "passed_filters": 9,
   "security_rejects": 0,
-  "bought": 0,
+  "bought": 1,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 45,
-  "score # below min #": 6,
-  "serial dev (many launches, low graduation)": 6,
+  "dev already sold": 61,
+  "score # below min #": 10,
+  "serial dev (many launches, low graduation)": 7,
+  "weak live activity (#m buys/sells/volume)": 6,
   "copycat X link": 3,
   "dev holds too much": 3,
-  "weak live activity (#m buys/sells/volume)": 3,
   "bundler rate high": 1,
   "mcap out of range": 1,
   "serial dev (many launches, none graduated)": 1,
   "activity faded during confirm": 1,
-  "snipers hold too much": 1
+  "snipers hold too much": 1,
+  "BOUGHT": 1,
+  "watch: down #% from peak": 1
  },
  "watching": [],
  "open_positions": [],
- "closed": [],
- "realized_pnl_usd": 0,
+ "closed": [
+  {
+   "symbol": "Burn",
+   "mint": "8K9XDyT8dpfXviexDdEgW3x1cVCRc6iA8DyTZRLuUqjB",
+   "entry_mcap": 4003,
+   "exit_reason": "early dump -21% in 0.1m",
+   "pnl_usd": -0.418,
+   "pnl_pct": -20.9,
+   "held_min": 0.1
+  }
+ ],
+ "realized_pnl_usd": -0.418,
  "unrealized_pnl_usd": 0,
- "total_pnl_usd": 0,
- "win_rate": null,
+ "total_pnl_usd": -0.418,
+ "win_rate": 0.0,
  "api": {
-  "calls": 461,
+  "calls": 655,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1795971404.7790344
+  "last_ok": 1795973204.827614
  },
- "sol_usd": 72.08900415383886,
+ "sol_usd": 71.6140820733336,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-29 18:56:44",
-  "monitor": "2026-11-29 18:56:42",
+  "scan": "2026-11-29 19:26:44",
+  "monitor": "2026-11-29 19:26:42",
   "price": null,
-  "heartbeat": "2026-11-29 18:56:43"
+  "heartbeat": "2026-11-29 19:26:43"
  },
  "ticks_epoch": {
-  "scan": 1795971404.7792044,
-  "monitor": 1795971402.1498375,
+  "scan": 1795973204.8277996,
+  "monitor": 1795973202.1806777,
   "price": 0,
-  "heartbeat": 1795971403.042602
+  "heartbeat": 1795973203.5071397
  }
 }
