@@ -129,3 +129,33 @@
 [scan] 33 trending, 1 pass filters+safety ({'filters': 23}), top: USDC:19(0/2)
 [scan] 28 trending, 1 pass filters+safety ({'filters': 19}), top: USDC:37(0/2)
 [scan] 31 trending, 1 pass filters+safety ({'filters': 21}), top: USDC:38(0/2)
+[scan] 32 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 31 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: USDC:36(0/2)
+[scan] 28 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 26 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 33 trending, 1 pass filters+safety ({'filters': 22}), top: MEMEROOKIE:77(1/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 23}), top: MEMEROOKIE:71(2/2)
+[07:24:16] BUY     MEMEROOKIE 0.100 SOL @ $3.66617e-05 | mcap $35,285 liq $23,633 | smart 1 kol 0 | score 71 (vol_accel +25, momentum +20, depth +15; vol x7.85)
+[scan] 34 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
+[scan] 30 trending, 1 pass filters+safety ({'filters': 20}), top: USDC:53(0/2)
+[scan] 28 trending, 1 pass filters+safety ({'filters': 17}), top: USDC:19(0/2)
+[scan] 22 trending, 1 pass filters+safety ({'filters': 13}), top: USDC:18(0/2)
+[scan] 25 trending, 1 pass filters+safety ({'filters': 16}), top: USDC:18(0/2)
+[scan] 25 trending, 1 pass filters+safety ({'filters': 16}), top: USDC:19(0/2)
+[scan] 29 trending, 1 pass filters+safety ({'filters': 19}), top: USDC:53(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 20}), top: USDC:54(0/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 22}), top: USDC:34(0/2)
+[scan] 33 trending, 1 pass filters+safety ({'filters': 20}), top: USDC:33(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'safety': 1, 'filters': 21}), top: USDC:34(0/2)
+[scan] 32 trending, 0 pass filters+safety ({'safety': 1, 'filters': 19}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 1, 'filters': 19}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'safety': 1, 'filters': 18}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 1, 'filters': 19}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 1, 'filters': 19}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 19}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 1, 'filters': 18}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'safety': 1, 'filters': 18}), top: 
