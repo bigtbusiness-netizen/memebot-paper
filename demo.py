@@ -345,9 +345,14 @@ def coin_age_min(x, j=None, now=None):
     return (now - created) / 60 if created else 0.0
 
 
-def mcap_over_cap(mc):
-    """HARD cap (v2): no tolerance band. Never buy above max_mcap."""
-    return mc > CFG["max_mcap"]
+def mcap_over_cap(mc, stage="spot"):
+    """HARD caps, no tolerance band.
+    stage "spot":    when a coin is first scanned/watched it must be <= max_mcap ($5k).
+    stage "confirm": during the survival wait and at the buy it may have risen up to max_mcap_confirm
+                     ($8k, v2.1): climbing during the wait is proof of survival, not a late entry.
+                     v1's $12.4k SPA6 buy stays impossible."""
+    cap = CFG.get("max_mcap_confirm", CFG["max_mcap"]) if stage == "confirm" else CFG["max_mcap"]
+    return mc > cap
 
 
 def survival_reason(pending, j, p, price, mc, now=None):
@@ -356,8 +361,8 @@ def survival_reason(pending, j, p, price, mc, now=None):
     now = now or time.time()
     if price <= 0:
         return "no price on confirm"
-    if mcap_over_cap(mc):
-        return f"mcap ${mc:,.0f} above ${CFG['max_mcap']:,.0f} hard cap"
+    if mcap_over_cap(mc, "confirm"):
+        return f"mcap ${mc:,.0f} above ${CFG.get('max_mcap_confirm', CFG['max_mcap']):,.0f} hard cap"
     if mc < CFG["min_mcap"] * 0.8:
         return "mcap fell below range"
     # price vs recent high: GMGN ath_price (the high since launch for a coin this young) + every price we saw
@@ -523,9 +528,9 @@ def open_position(x, score, price, mc, b5, s5, v5, note_extra=""):
     mint = x["address"]
     if price <= 0:
         raise ValueError(f"open_position with non-positive price {price}")
-    if mcap_over_cap(mc):  # last line of defence: the $ cap is absolute at the moment of buy
+    if mcap_over_cap(mc, "confirm"):  # last line of defence: the $ cap is absolute at the moment of buy
         reason(mint, "mcap above hard cap at buy")
-        log(f"BUY BLOCKED {x.get('symbol')} {mint} mcap ${mc:,.0f} > cap ${CFG['max_mcap']:,.0f}")
+        log(f"BUY BLOCKED {x.get('symbol')} {mint} mcap ${mc:,.0f} > cap ${CFG.get('max_mcap_confirm', CFG['max_mcap']):,.0f}")
         with LOCK:
             PENDING.pop(mint, None)
             TRADED.add(mint)
@@ -1078,7 +1083,8 @@ def mark_version():
     except FileNotFoundError:
         pass
     record({"time": ts(), "action": "MARKER", "symbol": v, "name": "strategy version start",
-            "reason": f"{v} started: hard mcap cap ${CFG['max_mcap']:,.0f}, buy age >= "
+            "reason": f"{v} started: spot cap ${CFG['max_mcap']:,.0f}, buy cap "
+                      f"${CFG.get('max_mcap_confirm', CFG['max_mcap']):,.0f}, buy age >= "
                       f"{CFG.get('min_buy_age_min')}m, survival re-checks"})
     log(f"MARKER {v} start written to trades.csv")
     return True
