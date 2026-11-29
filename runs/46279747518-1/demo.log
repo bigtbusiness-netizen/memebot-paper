@@ -261,3 +261,39 @@
 2026-11-29 21:54:45 HEARTBEAT up 253.1m left 86.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1559/0t0 r0 errors 0
 2026-11-29 21:55:45 HEARTBEAT up 254.1m left 85.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1565/0t0 r0 errors 0
 2026-11-29 21:56:45 HEARTBEAT up 255.1m left 84.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1571/0t0 r0 errors 0
+2026-11-29 21:57:45 HEARTBEAT up 256.1m left 83.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1577/0t0 r0 errors 0
+2026-11-29 21:58:45 HEARTBEAT up 257.1m left 82.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1583/0t0 r0 errors 0
+2026-11-29 21:59:45 HEARTBEAT up 258.1m left 81.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1589/0t0 r0 errors 0
+2026-11-29 22:00:45 HEARTBEAT up 259.1m left 80.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1595/0t0 r0 errors 0
+2026-11-29 22:01:45 HEARTBEAT up 260.1m left 79.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1601/0t0 r0 errors 0
+2026-11-29 22:02:45 HEARTBEAT up 261.1m left 78.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1607/0t0 r0 errors 0
+2026-11-29 22:03:45 HEARTBEAT up 262.1m left 77.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1613/0t0 r0 errors 0
+2026-11-29 22:04:45 HEARTBEAT up 263.1m left 76.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1619/0t0 r0 errors 0
+2026-11-29 22:05:45 HEARTBEAT up 264.1m left 75.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1625/0t0 r0 errors 0
+2026-11-29 22:06:45 HEARTBEAT up 265.1m left 74.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1631/0t0 r0 errors 0
+2026-11-29 22:07:07 WATCH CLIPZ 6K3yG7TND2vfhiyhSQC23rutFCmuXqkwMD8EdpY9pump mcap $4,767 age 2.4m score 14.46 — re-check every 30s, buy after >= 90s and age >= 3m if it survives
+2026-11-29 22:07:45 HEARTBEAT up 266.1m left 73.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 1 scan 20s ago mon 3s ago px -1s ago api 1639/0t0 r0 errors 0
+2026-11-29 22:08:26 CONFIRM REJECT CLIPZ 6K3yG7TND2vfhiyhSQC23rutFCmuXqkwMD8EdpY9pump — down 58% from peak
+2026-11-29 22:08:45 HEARTBEAT up 267.1m left 72.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1647/0t0 r0 errors 0
+2026-11-29 22:09:45 HEARTBEAT up 268.1m left 71.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1655/0t0 r0 errors 0
+2026-11-29 22:10:45 HEARTBEAT up 269.1m left 70.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1661/0t0 r0 errors 0
+2026-11-29 22:11:45 HEARTBEAT up 270.1m left 69.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1667/0t0 r0 errors 0
+2026-11-29 22:12:45 HEARTBEAT up 271.1m left 68.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1673/0t0 r0 errors 0
+2026-11-29 22:13:45 HEARTBEAT up 272.1m left 67.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1679/0t0 r0 errors 0
+2026-11-29 22:14:45 HEARTBEAT up 273.1m left 66.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1685/0t0 r0 errors 0
+2026-11-29 22:15:27 WATCH nihilism G1NQyWGLHHk2VJeHYgPZjZwuga5RVrsvHEM9fRECpump mcap $4,161 age 3.6m score 4.15 — re-check every 30s, buy after >= 90s and age >= 3m if it survives
+2026-11-29 22:15:45 HEARTBEAT up 274.1m left 65.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 1 scan 0s ago mon 3s ago px -1s ago api 1693/0t0 r0 errors 0
+2026-11-29 22:16:06 CONFIRM REJECT nihilism G1NQyWGLHHk2VJeHYgPZjZwuga5RVrsvHEM9fRECpump — dumped 23% during confirm wait
+2026-11-29 22:16:45 HEARTBEAT up 275.1m left 64.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1700/0t0 r0 errors 0
+2026-11-29 22:17:45 HEARTBEAT up 276.1m left 63.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1706/0t0 r0 errors 0
+2026-11-29 22:18:45 HEARTBEAT up 277.1m left 62.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1712/0t0 r0 errors 0
+2026-11-29 22:19:45 HEARTBEAT up 278.1m left 61.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1718/0t0 r0 errors 0
+2026-11-29 22:20:45 HEARTBEAT up 279.1m left 60.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1724/0t0 r0 errors 0
+2026-11-29 22:21:45 HEARTBEAT up 280.1m left 59.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1730/0t0 r0 errors 0
+2026-11-29 22:22:45 HEARTBEAT up 281.1m left 58.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1736/0t0 r0 errors 0
+2026-11-29 22:23:45 HEARTBEAT up 282.1m left 57.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1742/0t0 r0 errors 0
+2026-11-29 22:24:07 WATCH UNISONPAD 9sFNX8xAGZJ9jESaJtvC4yZ8pYs6n8exzNMuKkE3pump mcap $3,801 age 2.5m score 5.21 — re-check every 30s, buy after >= 90s and age >= 3m if it survives
+2026-11-29 22:24:45 HEARTBEAT up 283.1m left 56.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 1 scan 20s ago mon 3s ago px -1s ago api 1751/0t0 r0 errors 0
+2026-11-29 22:25:45 HEARTBEAT up 284.1m left 55.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 1 scan 0s ago mon 3s ago px -1s ago api 1758/0t0 r0 errors 0
+2026-11-29 22:26:06 CONFIRM REJECT UNISONPAD 9sFNX8xAGZJ9jESaJtvC4yZ8pYs6n8exzNMuKkE3pump — down 46% from peak
+2026-11-29 22:26:45 HEARTBEAT up 285.1m left 54.9m open 0 [-] closed 1 pnl $-0.42 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px -1s ago api 1765/0t0 r0 errors 0
