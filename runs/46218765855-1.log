@@ -9,3 +9,34 @@
 [scan] 30 trending, 1 pass filters+safety ({'filters': 17, 'safety': 1}), top: BATTLEBUS2:46(0/2)
 [scan] 31 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1}), top: BATTLEBUS2:46(0/2)
 [scan] 35 trending, 2 pass filters+safety ({'filters': 21, 'safety': 1}), top: BATTLEBUS2:45(0/2), AI:30(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'safety': 1, 'filters': 24}), top: BATTLEBUS2:45(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 24, 'safety': 1}), top: BATTLEBUS2:46(0/2)
+[scan] 40 trending, 1 pass filters+safety ({'filters': 28, 'safety': 1}), top: BATTLEBUS2:46(0/2)
+[scan] 37 trending, 0 pass filters+safety ({'filters': 28, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23, 'safety': 1}), top: 
+[scan] 30 trending, 1 pass filters+safety ({'filters': 20, 'safety': 1}), top: AI:70(1/2)
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23, 'safety': 1}), top: 
+[scan] 32 trending, 1 pass filters+safety ({'filters': 21, 'safety': 1}), top: AI:65(1/2)
+[scan] 33 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'filters': 27, 'safety': 1}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 24, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'filters': 27}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 26}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 24}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 24}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 24}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'filters': 25, 'safety': 1}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 21, 'safety': 1}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'filters': 18, 'safety': 1}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 19, 'safety': 1}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'filters': 22, 'safety': 1}), top: 
+[scan] 29 trending, 1 pass filters+safety ({'filters': 17, 'safety': 1}), top: EMMA:66(1/2)
+[scan] 33 trending, 1 pass filters+safety ({'filters': 21, 'safety': 1}), top: EMMA:79(2/2)
+[05:40:57] BUY     EMMA       0.100 SOL @ $6.54589e-05 | mcap $63,453 liq $19,055 | smart 34 kol 3 | score 79 (vol_accel +25, momentum +20, depth +15; vol x10.62)
+[scan] 31 trending, 0 pass filters+safety ({'filters': 21}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 22}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'filters': 23}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'filters': 20}), top: 
