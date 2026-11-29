@@ -313,3 +313,33 @@
 [scan] 39 trending, 0 pass filters+safety ({'copycat': 7, 'safety': 1, 'filters': 24}), top: 
 [scan] 38 trending, 0 pass filters+safety ({'copycat': 7, 'safety': 1, 'filters': 24}), top: 
 [scan] 37 trending, 0 pass filters+safety ({'copycat': 5, 'safety': 1, 'filters': 23}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 20}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 18}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 20}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'safety': 1, 'copycat': 6, 'filters': 17}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'copycat': 7, 'safety': 1, 'filters': 19}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'safety': 2, 'copycat': 7, 'filters': 20}), top: 
+[scan] 38 trending, 0 pass filters+safety ({'safety': 2, 'filters': 20, 'copycat': 7}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'safety': 2, 'filters': 20, 'copycat': 6}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'safety': 2, 'filters': 19, 'copycat': 6}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'safety': 2, 'filters': 18, 'copycat': 6}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'safety': 2, 'filters': 21, 'copycat': 5}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'safety': 2, 'filters': 21, 'copycat': 6}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'safety': 2, 'filters': 19, 'copycat': 4}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'safety': 2, 'filters': 17, 'copycat': 4}), top: 
+[scan] 34 trending, 0 pass filters+safety ({'safety': 3, 'filters': 19, 'copycat': 4}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 6, 'safety': 2, 'filters': 17}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'copycat': 5, 'safety': 2, 'filters': 14}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'copycat': 5, 'safety': 1, 'filters': 18}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'copycat': 4, 'safety': 2, 'filters': 18}), top: 
+[scan] 29 trending, 0 pass filters+safety ({'copycat': 4, 'safety': 2, 'filters': 16}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'copycat': 4, 'safety': 2, 'filters': 19}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'filters': 25, 'copycat': 4, 'safety': 1}), top: 
+[scan] 41 trending, 0 pass filters+safety ({'filters': 28, 'copycat': 4, 'safety': 2}), top: 
+[scan] 43 trending, 1 pass filters+safety ({'copycat': 5, 'safety': 2, 'filters': 28}), top: LINEAGTAVI:55(0/2)
+[scan] 44 trending, 0 pass filters+safety ({'filters': 31, 'copycat': 5, 'safety': 1}), top: 
+[scan] 39 trending, 0 pass filters+safety ({'filters': 26, 'copycat': 4, 'safety': 1}), top: 
+[scan] 37 trending, 0 pass filters+safety ({'filters': 24, 'copycat': 5, 'safety': 1}), top: 
+[scan] 40 trending, 0 pass filters+safety ({'filters': 24, 'copycat': 7, 'safety': 1}), top: 
+[scan] 36 trending, 0 pass filters+safety ({'filters': 21, 'copycat': 6, 'safety': 1}), top: 
+[16:52:07] STOP               after 338 cycles, 340m | gmgn calls 397 errors 0 rate-limited 0
