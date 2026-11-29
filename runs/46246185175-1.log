@@ -190,3 +190,35 @@
 [scan] 32 trending, 2 pass filters+safety ({'filters': 17, 'copycat': 2}), top: CHUD:53(0/2), NPC:38(0/2)
 [scan] 33 trending, 1 pass filters+safety ({'copycat': 4, 'filters': 18}), top: NPC:38(0/2)
 [scan] 33 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 18}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 17}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 18}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 16}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'filters': 18, 'copycat': 6}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'filters': 15, 'copycat': 7}), top: 
+[scan] 31 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 17}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 22}), top: 
+[scan] 28 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 16}), top: CHUD:38(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'copycat': 7, 'filters': 15}), top: CHUD:44(0/2)
+[14:31:08] SELL    WOLF21     stop loss -26% | +0.0670 SOL | CLOSED pnl -0.0330 SOL
+[scan] 33 trending, 1 pass filters+safety ({'copycat': 7, 'filters': 17}), top: CHUD:44(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'copycat': 8, 'filters': 18}), top: CHUD:46(0/2)
+[scan] 37 trending, 0 pass filters+safety ({'copycat': 8, 'filters': 21}), top: 
+[scan] 37 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 22}), top: CHUD:46(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 21}), top: CHUD:46(0/2)
+[scan] 32 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 18}), top: CHUD:45(0/2)
+[scan] 34 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 21}), top: 
+[scan] 34 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 19}), top: CHUD:46(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 19}), top: CHUD:48(0/2)
+[scan] 35 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 19}), top: CHUD:47(0/2)
+[scan] 32 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 16}), top: CHUD:50(0/2)
+[scan] 32 trending, 1 pass filters+safety ({'copycat': 7, 'filters': 14}), top: CHUD:73(1/2)
+[scan] 30 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 14}), top: CHUD:55(1/2)
+[scan] 31 trending, 1 pass filters+safety ({'copycat': 5, 'filters': 14}), top: CHUD:65(1/2)
+[scan] 33 trending, 1 pass filters+safety ({'copycat': 6, 'filters': 16}), top: CHUD:61(2/2)
+[14:45:34] BUY     CHUD       0.100 SOL @ $4.9069e-05 | mcap $47,257 liq $21,033 | smart 50 kol 3 | score 61 (momentum +20, depth +15, smart_money +10; vol x0.13)
+[scan] 35 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 17}), top: 
+[scan] 35 trending, 0 pass filters+safety ({'copycat': 7, 'filters': 18}), top: 
+[scan] 33 trending, 0 pass filters+safety ({'copycat': 5, 'filters': 18}), top: 
+[scan] 30 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 17}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'copycat': 6, 'filters': 19}), top: 
+[scan] 32 trending, 0 pass filters+safety ({'copycat': 4, 'filters': 19}), top: 

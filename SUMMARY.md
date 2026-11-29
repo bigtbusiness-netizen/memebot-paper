@@ -1,23 +1,24 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 14:18 EET
+- updated: 2026-11-29 14:48 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 - v2: copycat filter, exits checked every 15s, exit on 30% liquidity pull
 
 ## v2 (current, since 2026-11-29 11:12)
-- closed trades: **0** | open: 1
-- win rate: -
-- realized P&L: **+0.0000 SOL** (~$+0.00) | per trade avg: -
+- closed trades: **1** | open: 1
+- win rate: **0%**
+- realized P&L: **-0.0330 SOL** (~$-2.32) | per trade avg: -33.0%
 
 ## before v2
 - closed trades: **20** | open: 0
 - win rate: **40%**
-- realized P&L: **-0.2681 SOL** (~$-18.89) | per trade avg: -13.4%
+- realized P&L: **-0.2681 SOL** (~$-18.88) | per trade avg: -13.4%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
-| 21 | 2026-11-29 14:10 | WOLF21 | open | 65 | open (+5%) |  |
+| 22 | 2026-11-29 14:45 | CHUD | open | 61 | open (-5%) |  |
+| 21 | 2026-11-29 14:10 | WOLF21 | closed | 65 | -33.0% | stop loss -26% |
 | 20 | 2026-11-29 11:08 | 凌龙 | closed | 60 | -51.4% | stop loss -46% |
 | 19 | 2026-11-29 10:09 | RETIREDCEO | closed | 62 | -98.9% | stop loss -98% |
 | 18 | 2026-11-29 09:03 | PUMPMAN | closed | 80 | +19.5% | trailing stop (35% off peak, +6%) |
