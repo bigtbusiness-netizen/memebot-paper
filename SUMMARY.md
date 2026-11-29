@@ -1,6 +1,6 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 03:31 EET
+- updated: 2026-11-29 04:01 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 
@@ -10,9 +10,9 @@
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
-| 14 | 2026-11-29 03:29 | NWO | open | 92 | open (+1%) |  |
-| 13 | 2026-11-29 03:24 | KarenBench | open | 74 | open (-10%) |  |
-| 12 | 2026-11-29 03:23 | FAUCET | open | 80 | open (+21%) |  |
+| 14 | 2026-11-29 03:29 | NWO | open | 92 | open (-13%) |  |
+| 13 | 2026-11-29 03:24 | KarenBench | open | 74 | open (-20%) |  |
+| 12 | 2026-11-29 03:23 | FAUCET | open | 80 | open (+83%) |  |
 | 11 | 2026-11-29 03:16 | fortnite2 | closed | 68 | +9.0% | trailing stop (47% off peak, -13%) |
 | 10 | 2026-11-29 03:10 | USD1 | closed | 93 | -32.9% | stop loss -25% |
 | 9 | 2026-11-29 02:26 | SPSC | closed | 81 | -33.0% | stop loss -26% |
