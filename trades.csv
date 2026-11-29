@@ -15,4 +15,4 @@ id,opened,closed,symbol,mint,status,score,entry_price_usd,last_price_usd,sol_in,
 14,2026-11-29 03:29,2026-11-29 04:59,NWO,fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump,closed,92,9.72487e-05,0.0001283,0.1000,0.1193,+0.0193,+19.3,0,time stop 90m (+32%),"score 92 (vol_accel +25, momentum +19.4, buy_pressure +18.3; vol x7.96)"
 15,2026-11-29 04:10,2026-11-29 04:26,KarenBench,38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump,closed,67,4.58134e-05,3.28e-05,0.1000,0.0645,-0.0355,-35.5,0,stop loss -28%,"score 67 (buy_pressure +20.5, momentum +20, depth +15; vol x0.91)"
 16,2026-11-29 05:40,2026-11-29 06:06,EMMA,5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump,closed,79,6.54589e-05,4.866e-05,0.1000,0.0669,-0.0331,-33.1,0,stop loss -26%,"score 79 (vol_accel +25, momentum +20, depth +15; vol x10.62)"
-17,2026-11-29 07:24,,MEMEROOKIE,ErDeckN17Bx5VazsWfCL11McsYqWSorTZXAoDy1upump,open,71,3.66617e-05,4.328e-05,0.1000,0.0000,,,0,,"score 71 (vol_accel +25, momentum +20, depth +15; vol x7.85)"
+17,2026-11-29 07:24,,MEMEROOKIE,ErDeckN17Bx5VazsWfCL11McsYqWSorTZXAoDy1upump,open,71,3.66617e-05,5.415e-05,0.1000,0.0000,,,0,,"score 71 (vol_accel +25, momentum +20, depth +15; vol x7.85)"
