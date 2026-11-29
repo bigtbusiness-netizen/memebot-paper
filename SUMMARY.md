@@ -1,16 +1,16 @@
 # Strategy B — paper results (simulated only)
 
-- updated: 2026-11-29 05:42 EET
+- updated: 2026-11-29 06:12 EET
 - stake: 0.1 SOL/trade, costs: 3%/side + 0.001 SOL/tx + 0.00204 SOL rent per buy
 - universe: mcap $30,000–$5,000,000, liquidity ≥ $15,000, age 5m–24h, score ≥ 60 on 2 scans
 
-- closed trades: **15** | open: 1
-- win rate: **47%**
-- realized P&L: **-0.0729 SOL** (~$-5.13) | per trade avg: -4.9%
+- closed trades: **16** | open: 0
+- win rate: **44%**
+- realized P&L: **-0.1060 SOL** (~$-7.45) | per trade avg: -6.6%
 
 | # | opened | symbol | status | score | P&L % | exit |
 |---|---|---|---|---|---|---|
-| 16 | 2026-11-29 05:40 | EMMA | open | 79 | open (-8%) |  |
+| 16 | 2026-11-29 05:40 | EMMA | closed | 79 | -33.1% | stop loss -26% |
 | 15 | 2026-11-29 04:10 | KarenBench | closed | 67 | -35.5% | stop loss -28% |
 | 14 | 2026-11-29 03:29 | NWO | closed | 92 | +19.3% | time stop 90m (+32%) |
 | 13 | 2026-11-29 03:24 | KarenBench | closed | 74 | -36.1% | stop loss -29% |
