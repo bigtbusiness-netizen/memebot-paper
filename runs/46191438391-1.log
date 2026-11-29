@@ -364,3 +364,5 @@
 [scan] 40 trending, 0 pass filters+safety ({'filters': 30}), top: 
 [scan] 41 trending, 1 pass filters+safety ({'filters': 29}), top: BATTLEBUS2:45(0/2)
 [scan] 44 trending, 1 pass filters+safety ({'filters': 30, 'safety': 1}), top: BATTLEBUS2:44(0/2)
+[scan] 44 trending, 1 pass filters+safety ({'filters': 32}), top: BATTLEBUS2:47(0/2)
+[05:05:15] STOP               after 333 cycles, 340m | gmgn calls 412 errors 0 rate-limited 0
