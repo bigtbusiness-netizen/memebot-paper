@@ -1,0 +1,11 @@
+[05:06:06] START              strategy B (gmgn) mode=paper size=0.1 SOL min_score=60 confirm=2 run=340m
+[scan] 41 trending, 1 pass filters+safety ({'filters': 29}), top: BATTLEBUS2:47(0/2)
+[scan] 43 trending, 1 pass filters+safety ({'filters': 30}), top: BATTLEBUS2:47(0/2)
+[scan] 36 trending, 1 pass filters+safety ({'filters': 25}), top: BATTLEBUS2:46(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 26}), top: BATTLEBUS2:45(0/2)
+[scan] 39 trending, 1 pass filters+safety ({'filters': 27}), top: BATTLEBUS2:44(0/2)
+[scan] 37 trending, 1 pass filters+safety ({'filters': 26}), top: BATTLEBUS2:44(0/2)
+[scan] 34 trending, 1 pass filters+safety ({'filters': 21}), top: BATTLEBUS2:45(0/2)
+[scan] 30 trending, 1 pass filters+safety ({'filters': 17, 'safety': 1}), top: BATTLEBUS2:46(0/2)
+[scan] 31 trending, 1 pass filters+safety ({'filters': 19, 'safety': 1}), top: BATTLEBUS2:46(0/2)
+[scan] 35 trending, 2 pass filters+safety ({'filters': 21, 'safety': 1}), top: BATTLEBUS2:45(0/2), AI:30(0/2)
