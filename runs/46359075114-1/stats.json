@@ -1,20 +1,21 @@
 {
- "updated": "2026-11-30 10:50:55",
+ "updated": "2026-11-30 11:01:07",
  "final": false,
  "pid": 2576,
  "started": "2026-11-30 10:46:07",
  "ends": "2026-11-30 16:26:07",
  "counts": {
-  "launches_seen": 138,
-  "candidates_evaluated": 7,
+  "launches_seen": 315,
+  "candidates_evaluated": 13,
   "passed_filters": 1,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 6,
-  "weak live activity (#m buys/sells/volume)": 1
+  "dev already sold": 11,
+  "weak live activity (#m buys/sells/volume)": 1,
+  "serial dev (many launches, low graduation)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -24,27 +25,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 32,
+  "calls": 93,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796028649.8629265
+  "last_ok": 1796029267.548234
  },
- "sol_usd": 71.49458638089313,
+ "sol_usd": 71.48691789804725,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 10:50:49",
-  "monitor": "2026-11-30 10:50:55",
+  "scan": "2026-11-30 11:00:49",
+  "monitor": "2026-11-30 11:01:07",
   "price": null,
-  "heartbeat": "2026-11-30 10:50:07"
+  "heartbeat": "2026-11-30 11:01:07"
  },
  "ticks_epoch": {
-  "scan": 1796028649.8632245,
-  "monitor": 1796028655.1364098,
+  "scan": 1796029249.867445,
+  "monitor": 1796029267.1450825,
   "price": 0,
-  "heartbeat": 1796028607.236104
+  "heartbeat": 1796029267.984989
  }
 }
