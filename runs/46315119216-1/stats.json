@@ -1,31 +1,32 @@
 {
- "updated": "2026-11-30 07:49:44",
+ "updated": "2026-11-30 08:19:44",
  "final": false,
  "pid": 2564,
  "started": "2026-11-30 05:04:41",
  "ends": "2026-11-30 10:44:41",
  "counts": {
-  "launches_seen": 3686,
-  "candidates_evaluated": 147,
-  "passed_filters": 6,
+  "launches_seen": 4277,
+  "candidates_evaluated": 174,
+  "passed_filters": 8,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 103,
-  "serial dev (many launches, low graduation)": 11,
-  "score # below min #": 9,
-  "dev holds too much": 7,
-  "weak live activity (#m buys/sells/volume)": 4,
+  "dev already sold": 123,
+  "serial dev (many launches, low graduation)": 12,
+  "score # below min #": 10,
+  "dev holds too much": 8,
+  "weak live activity (#m buys/sells/volume)": 5,
   "bundler rate high": 4,
   "top# concentration": 2,
   "mcap out of range": 2,
+  "snipers hold too much": 2,
+  "serial dev (many launches, none graduated)": 2,
   "watch: down #% from peak": 1,
-  "snipers hold too much": 1,
   "down #% from peak": 1,
-  "serial dev (many launches, none graduated)": 1,
-  "copycat X link": 1
+  "copycat X link": 1,
+  "watch: sellers outweigh buyers (last #m)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -35,27 +36,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1005,
+  "calls": 1189,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796017784.4150634
+  "last_ok": 1796019584.4374628
  },
- "sol_usd": 71.80966147438731,
+ "sol_usd": 71.53157335227743,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 07:49:44",
-  "monitor": "2026-11-30 07:49:41",
+  "scan": "2026-11-30 08:19:44",
+  "monitor": "2026-11-30 08:19:41",
   "price": null,
-  "heartbeat": "2026-11-30 07:48:51"
+  "heartbeat": "2026-11-30 08:18:54"
  },
  "ticks_epoch": {
-  "scan": 1796017784.4154143,
-  "monitor": 1796017781.7700248,
+  "scan": 1796019584.4377863,
+  "monitor": 1796019581.7957304,
   "price": 0,
-  "heartbeat": 1796017731.9710999
+  "heartbeat": 1796019534.4261994
  }
 }
