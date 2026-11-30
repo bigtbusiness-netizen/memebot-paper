@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-30 04:38:21",
- "final": false,
+ "updated": "2026-11-30 05:03:24",
+ "final": true,
  "pid": 2571,
  "started": "2026-11-29 23:23:08",
  "ends": "2026-11-30 05:03:08",
  "counts": {
-  "launches_seen": 9227,
-  "candidates_evaluated": 319,
+  "launches_seen": 9874,
+  "candidates_evaluated": 336,
   "passed_filters": 22,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 5
  },
  "filtered_by_reason": {
-  "dev already sold": 220,
-  "serial dev (many launches, low graduation)": 23,
-  "bundler rate high": 14,
+  "dev already sold": 233,
+  "serial dev (many launches, low graduation)": 24,
+  "bundler rate high": 16,
   "weak live activity (#m buys/sells/volume)": 13,
   "score # below min #": 11,
-  "dev holds too much": 9,
+  "dev holds too much": 10,
   "mcap out of range": 9,
   "copycat X link": 4,
   "serial dev (many launches, none graduated)": 4,
@@ -40,27 +40,39 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1942,
+  "calls": 2105,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796006291.9860456
+  "last_ok": 1796007804.9264019
  },
- "sol_usd": 71.61789973270282,
+ "sol_usd": 71.80868568796295,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 04:38:11",
-  "monitor": "2026-11-30 04:38:21",
+  "scan": "2026-11-30 05:02:51",
+  "monitor": "2026-11-30 05:02:57",
   "price": null,
-  "heartbeat": "2026-11-30 04:37:33"
+  "heartbeat": "2026-11-30 05:02:35"
  },
  "ticks_epoch": {
-  "scan": 1796006291.9864476,
-  "monitor": 1796006301.3578422,
+  "scan": 1796007771.9950628,
+  "monitor": 1796007777.3787699,
   "price": 0,
-  "heartbeat": 1796006253.3011336
+  "heartbeat": 1796007755.4614618
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 4,
+  "rugged_70pct": 0,
+  "examples": [
+   "CIF pumped (skip $3782 -> ATH $16583, why: dev already sold)",
+   "nomcat pumped (skip $3337 -> ATH $13449, why: dev already sold)",
+   "Malice pumped (skip $4817 -> ATH $17911, why: dev already sold)",
+   "nom pumped (skip $4702 -> ATH $17628, why: dev already sold)"
+  ],
+  "errors": 0
  }
 }
