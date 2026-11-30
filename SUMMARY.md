@@ -1,18 +1,18 @@
 # Paper bot summary (simulated only)
 
-- updated: 2026-11-30 20:43 EET
+- updated: 2026-11-30 21:13 EET
 - v2 started: 2026-11-19 23:32:54
 - v2.1 started: 2026-11-29 17:41:42
 
 ## v2.1 (current version, since 2026-11-29 17:41:42)
-- paper buys: 2  | fully closed: 2
-- realized paper P&L: $-0.84 (stake $2/trade)
-- winners: 0/2 (0%)
+- paper buys: 3  | fully closed: 3
+- realized paper P&L: $-1.26 (stake $2/trade)
+- winners: 0/3 (0%)
 
 ## All-time (all versions)
-- paper buys: 17  | fully closed: 17
-- realized paper P&L: $-1.35 (stake $2/trade)
-- winners: 4/17 (24%)
+- paper buys: 18  | fully closed: 18
+- realized paper P&L: $-1.77 (stake $2/trade)
+- winners: 4/18 (22%)
 
 ## v1 only
 - paper buys: 10  | fully closed: 10
@@ -28,8 +28,6 @@ Last 15 trade rows:
 
 | time | ver | action | symbol | reason | usd | pnl |
 |---|---|---|---|---|---|---|
-| 2026-11-21 18:41:55 | v2 | SELL | GTA VII | trailing stop (+96%) | 1.96 | +0.96 |
-| 2026-11-22 10:30:33 | v2 | BUY | RILO | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-22 10:37:24 | v2 | SELL | RILO | stop loss -36% | 1.28 | -0.72 |
 | 2026-11-23 13:16:02 | v2 | BUY | CAIN | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-23 13:31:09 | v2 | SELL50% | CAIN | TP1 +132% | 2.32 | +1.32 |
@@ -43,3 +41,5 @@ Last 15 trade rows:
 | 2026-11-29 19:07:30 | v2.1 | SELL | Burn | early dump -21% in 0.1m | 1.58 | -0.42 |
 | 2026-11-30 12:48:12 | v2.1 | BUY | TWIN | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-30 12:48:19 | v2.1 | SELL | TWIN | early dump -21% in 0.1m | 1.58 | -0.42 |
+| 2026-11-30 20:54:06 | v2.1 | BUY | ZAP | passed GMGN filters + confirm | 2.00 |  |
+| 2026-11-30 20:54:17 | v2.1 | SELL | ZAP | early dump -21% in 0.2m | 1.58 | -0.42 |

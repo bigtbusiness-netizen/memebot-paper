@@ -39,3 +39,5 @@ time,action,mint,symbol,name,reason,price_usd,mcap_usd,usd_value,pnl_usd,pnl_pct
 2026-11-29 19:07:30,SELL,8K9XDyT8dpfXviexDdEgW3x1cVCRc6iA8DyTZRLuUqjB,Burn,Burn,early dump -21% in 0.1m,4.0030e-06,4003,1.58,-0.42,-20.9,,
 2026-11-30 12:48:12,BUY,DfWhkczqAhRofEMjuX8wdyG1xvGy2aN7zQvjPPX2pump,TWIN,Twin,passed GMGN filters + confirm,5.9513e-06,5951,2.00,,,5.44,age 4m holders 44 top10 23% smart 1 kol 0 5m 269b/117s $8400 dev_launches 1 confirmed v2.1 checks 3 age 4.4m 1m 113b peak_dd 16%
 2026-11-30 12:48:19,SELL,DfWhkczqAhRofEMjuX8wdyG1xvGy2aN7zQvjPPX2pump,TWIN,Twin,early dump -21% in 0.1m,5.9513e-06,5951,1.58,-0.42,-20.9,,
+2026-11-30 20:54:06,BUY,DJrncgDfCjdpfwDUoh7fZkXoecLrLTryXLN9RMcUNB5e,ZAP,ZapCoin,passed GMGN filters + confirm,5.5385e-06,5539,2.00,,,6.78,age 5m holders 27 top10 17% smart 1 kol 0 5m 95b/53s $5528 dev_launches 2 confirmed v2.1 checks 3 age 5.2m 1m 11b peak_dd 7%
+2026-11-30 20:54:17,SELL,DJrncgDfCjdpfwDUoh7fZkXoecLrLTryXLN9RMcUNB5e,ZAP,ZapCoin,early dump -21% in 0.2m,5.5385e-06,5539,1.58,-0.42,-20.9,,
