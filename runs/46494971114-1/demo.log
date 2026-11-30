@@ -79,3 +79,35 @@
 2026-11-30 22:39:10 HEARTBEAT up 73.0m left 267.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 278s ago api 455/0t0 r0 errors 0
 2026-11-30 22:40:10 HEARTBEAT up 74.0m left 266.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 338s ago api 461/0t0 r0 errors 0
 2026-11-30 22:41:10 HEARTBEAT up 75.0m left 265.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 398s ago api 467/0t0 r0 errors 0
+2026-11-30 22:42:10 HEARTBEAT up 76.0m left 264.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 458s ago api 473/0t0 r0 errors 0
+2026-11-30 22:43:10 HEARTBEAT up 77.0m left 263.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 518s ago api 479/0t0 r0 errors 0
+2026-11-30 22:44:10 HEARTBEAT up 78.0m left 262.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 578s ago api 485/0t0 r0 errors 0
+2026-11-30 22:45:10 HEARTBEAT up 79.0m left 261.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 638s ago api 491/0t0 r0 errors 0
+2026-11-30 22:46:10 HEARTBEAT up 80.0m left 260.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 698s ago api 497/0t0 r0 errors 0
+2026-11-30 22:47:10 HEARTBEAT up 81.0m left 259.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 758s ago api 503/0t0 r0 errors 0
+2026-11-30 22:48:10 HEARTBEAT up 82.0m left 258.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 818s ago api 509/0t0 r0 errors 0
+2026-11-30 22:49:10 HEARTBEAT up 83.0m left 257.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 878s ago api 515/0t0 r0 errors 0
+2026-11-30 22:50:10 HEARTBEAT up 84.0m left 256.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 19s ago mon 2s ago px 938s ago api 523/0t0 r0 errors 0
+2026-11-30 22:51:10 HEARTBEAT up 85.0m left 255.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 998s ago api 529/0t0 r0 errors 0
+2026-11-30 22:51:53 WATCH XoraAgent cQz4YYGV9AuEpJ4zJAsLqhaVxGd8myuTtNm5hndpump mcap $3,589 age 2.4m score 5.27 — re-check every 30s, buy after >= 90s and age >= 3m if it survives
+2026-11-30 22:52:10 HEARTBEAT up 86.0m left 254.0m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 1 scan 0s ago mon 2s ago px 1058s ago api 537/0t0 r0 errors 0
+2026-11-30 22:53:10 HEARTBEAT up 87.1m left 252.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 1 scan 20s ago mon 2s ago px 1118s ago api 544/0t0 r0 errors 0
+2026-11-30 22:53:51 CONFIRM REJECT XoraAgent cQz4YYGV9AuEpJ4zJAsLqhaVxGd8myuTtNm5hndpump — sellers outweigh buyers (last 1m)
+2026-11-30 22:54:10 HEARTBEAT up 88.1m left 251.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1178s ago api 552/0t0 r0 errors 0
+2026-11-30 22:55:10 HEARTBEAT up 89.1m left 250.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1238s ago api 558/0t0 r0 errors 0
+2026-11-30 22:56:10 HEARTBEAT up 90.1m left 249.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1298s ago api 564/0t0 r0 errors 0
+2026-11-30 22:57:10 HEARTBEAT up 91.1m left 248.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1358s ago api 570/0t0 r0 errors 0
+2026-11-30 22:58:10 HEARTBEAT up 92.1m left 247.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1418s ago api 576/0t0 r0 errors 0
+2026-11-30 22:59:10 HEARTBEAT up 93.1m left 246.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1478s ago api 582/0t0 r0 errors 0
+2026-11-30 23:00:10 HEARTBEAT up 94.1m left 245.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1538s ago api 588/0t0 r0 errors 0
+2026-11-30 23:01:10 HEARTBEAT up 95.1m left 244.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1598s ago api 594/0t0 r0 errors 0
+2026-11-30 23:02:10 HEARTBEAT up 96.1m left 243.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 2s ago px 1658s ago api 600/0t0 r0 errors 0
+2026-11-30 23:03:11 HEARTBEAT up 97.1m left 242.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 1718s ago api 606/0t0 r0 errors 0
+2026-11-30 23:04:11 HEARTBEAT up 98.1m left 241.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 1778s ago api 612/0t0 r0 errors 0
+2026-11-30 23:05:11 HEARTBEAT up 99.1m left 240.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 1838s ago api 618/0t0 r0 errors 0
+2026-11-30 23:06:11 HEARTBEAT up 100.1m left 239.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 1898s ago api 624/0t0 r0 errors 0
+2026-11-30 23:07:11 HEARTBEAT up 101.1m left 238.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 1958s ago api 630/0t0 r0 errors 0
+2026-11-30 23:08:11 HEARTBEAT up 102.1m left 237.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 2018s ago api 636/0t0 r0 errors 0
+2026-11-30 23:09:11 HEARTBEAT up 103.1m left 236.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 2078s ago api 642/0t0 r0 errors 0
+2026-11-30 23:10:11 HEARTBEAT up 104.1m left 235.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 2138s ago api 648/0t0 r0 errors 0
+2026-11-30 23:11:11 HEARTBEAT up 105.1m left 234.9m open 0 [-] closed 1 pnl $-0.88 unreal $+0.00 watching 0 scan 0s ago mon 3s ago px 2198s ago api 654/0t0 r0 errors 0
