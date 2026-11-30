@@ -1,56 +1,68 @@
 {
- "updated": "2026-11-30 22:11:10",
+ "updated": "2026-11-30 22:41:10",
  "final": false,
  "pid": 2554,
  "started": "2026-11-30 21:26:07",
  "ends": "2026-12-01 03:06:07",
  "counts": {
-  "launches_seen": 1743,
-  "candidates_evaluated": 50,
-  "passed_filters": 1,
+  "launches_seen": 2853,
+  "candidates_evaluated": 79,
+  "passed_filters": 3,
   "security_rejects": 0,
-  "bought": 0,
+  "bought": 1,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 36,
-  "score # below min #": 4,
+  "dev already sold": 58,
+  "score # below min #": 6,
   "insider/rat traders high": 4,
-  "serial dev (many launches, low graduation)": 2,
+  "serial dev (many launches, low graduation)": 3,
+  "dev holds too much": 3,
   "watch: down #% from peak": 1,
   "bundler rate high": 1,
-  "dev holds too much": 1,
-  "top# concentration": 1
+  "top# concentration": 1,
+  "mcap ran before entry": 1,
+  "BOUGHT": 1
  },
  "watching": [],
  "open_positions": [],
- "closed": [],
- "realized_pnl_usd": 0,
+ "closed": [
+  {
+   "symbol": "FullBall",
+   "mint": "E3JXtcuNF2Pd2UVgfYMZqJo78v72v5PsKyvaUHt9pump",
+   "entry_mcap": 7079,
+   "exit_reason": "early dump -32% in 1.0m",
+   "pnl_usd": -0.885,
+   "pnl_pct": -44.2,
+   "held_min": 1.0
+  }
+ ],
+ "realized_pnl_usd": -0.885,
  "unrealized_pnl_usd": 0,
- "total_pnl_usd": 0,
- "win_rate": null,
+ "total_pnl_usd": -0.885,
+ "win_rate": 0.0,
  "api": {
-  "calls": 274,
+  "calls": 467,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796069470.5946586
+  "last_ok": 1796071270.6173587
  },
- "sol_usd": 70.20600593668678,
+ "sol_usd": 70.5799883498481,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 22:11:10",
-  "monitor": "2026-11-30 22:11:07",
-  "price": null,
-  "heartbeat": "2026-11-30 22:11:09"
+  "scan": "2026-11-30 22:41:10",
+  "monitor": "2026-11-30 22:41:07",
+  "price": "2026-11-30 22:34:32",
+  "heartbeat": "2026-11-30 22:41:10"
  },
  "ticks_epoch": {
-  "scan": 1796069470.5949287,
-  "monitor": 1796069467.918614,
-  "price": 0,
-  "heartbeat": 1796069469.2494216
+  "scan": 1796071270.6176329,
+  "monitor": 1796071267.9424682,
+  "price": 1796070872.277057,
+  "heartbeat": 1796071270.3526947
  }
 }

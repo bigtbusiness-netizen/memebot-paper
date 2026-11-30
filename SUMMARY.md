@@ -1,18 +1,19 @@
 # Paper bot summary (simulated only)
 
-- updated: 2026-11-30 22:11 EET
+- updated: 2026-11-30 22:41 EET
 - v2 started: 2026-11-19 23:32:54
 - v2.1 started: 2026-11-29 17:41:42
 - v2.2 started: 2026-11-30 21:26:07
 
 ## v2.2 (current version, since 2026-11-30 21:26:07)
-- paper buys: 0  | fully closed: 0
-- realized paper P&L: $+0.00 (stake $2/trade)
+- paper buys: 1  | fully closed: 1
+- realized paper P&L: $-0.88 (stake $2/trade)
+- winners: 0/1 (0%)
 
 ## All-time (all versions)
-- paper buys: 18  | fully closed: 18
-- realized paper P&L: $-1.77 (stake $2/trade)
-- winners: 4/18 (22%)
+- paper buys: 19  | fully closed: 19
+- realized paper P&L: $-2.65 (stake $2/trade)
+- winners: 4/19 (21%)
 
 ## v1 only
 - paper buys: 10  | fully closed: 10
@@ -33,8 +34,6 @@ Last 15 trade rows:
 
 | time | ver | action | symbol | reason | usd | pnl |
 |---|---|---|---|---|---|---|
-| 2026-11-22 10:37:24 | v2 | SELL | RILO | stop loss -36% | 1.28 | -0.72 |
-| 2026-11-23 13:16:02 | v2 | BUY | CAIN | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-23 13:31:09 | v2 | SELL50% | CAIN | TP1 +132% | 2.32 | +1.32 |
 | 2026-11-23 13:34:21 | v2 | SELL | CAIN | trailing stop (+57%) | 1.57 | +0.57 |
 | 2026-11-26 01:30:26 | v2 | BUY | RIVULET | passed GMGN filters + confirm | 2.00 |  |
@@ -48,3 +47,5 @@ Last 15 trade rows:
 | 2026-11-30 12:48:19 | v2.1 | SELL | TWIN | early dump -21% in 0.1m | 1.58 | -0.42 |
 | 2026-11-30 20:54:06 | v2.1 | BUY | ZAP | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-30 20:54:17 | v2.1 | SELL | ZAP | early dump -21% in 0.2m | 1.58 | -0.42 |
+| 2026-11-30 22:33:32 | v2.2 | BUY | FullBall | passed GMGN filters + confirm | 2.00 |  |
+| 2026-11-30 22:34:32 | v2.2 | SELL | FullBall | early dump -32% in 1.0m | 1.12 | -0.88 |
