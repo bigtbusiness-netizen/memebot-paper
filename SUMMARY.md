@@ -1,13 +1,13 @@
 # Paper bot summary (simulated only)
 
-- updated: 2026-11-30 21:24 EET
+- updated: 2026-11-30 21:31 EET
 - v2 started: 2026-11-19 23:32:54
 - v2.1 started: 2026-11-29 17:41:42
+- v2.2 started: 2026-11-30 21:26:07
 
-## v2.1 (current version, since 2026-11-29 17:41:42)
-- paper buys: 3  | fully closed: 3
-- realized paper P&L: $-1.26 (stake $2/trade)
-- winners: 0/3 (0%)
+## v2.2 (current version, since 2026-11-30 21:26:07)
+- paper buys: 0  | fully closed: 0
+- realized paper P&L: $+0.00 (stake $2/trade)
 
 ## All-time (all versions)
 - paper buys: 18  | fully closed: 18
@@ -23,6 +23,11 @@
 - paper buys: 5  | fully closed: 5
 - realized paper P&L: $+4.22 (stake $2/trade)
 - winners: 3/5 (60%)
+
+## v2.1 only
+- paper buys: 3  | fully closed: 3
+- realized paper P&L: $-1.26 (stake $2/trade)
+- winners: 0/3 (0%)
 
 Last 15 trade rows:
 
