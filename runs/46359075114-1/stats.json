@@ -1,25 +1,31 @@
 {
- "updated": "2026-11-30 11:31:07",
+ "updated": "2026-11-30 12:01:09",
  "final": false,
  "pid": 2576,
  "started": "2026-11-30 10:46:07",
  "ends": "2026-11-30 16:26:07",
  "counts": {
-  "launches_seen": 865,
-  "candidates_evaluated": 32,
-  "passed_filters": 4,
+  "launches_seen": 1432,
+  "candidates_evaluated": 63,
+  "passed_filters": 8,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 24,
-  "serial dev (many launches, low graduation)": 2,
-  "watch: sellers outweigh buyers (last #m)": 2,
-  "weak live activity (#m buys/sells/volume)": 1,
+  "dev already sold": 43,
+  "weak live activity (#m buys/sells/volume)": 3,
+  "serial dev (many launches, low graduation)": 3,
+  "watch: sellers outweigh buyers (last #m)": 3,
+  "score # below min #": 2,
+  "copycat X link": 2,
   "sellers outweigh buyers (last #m)": 1,
   "mcap out of range": 1,
-  "score # below min #": 1
+  "bundler rate high": 1,
+  "dev holds too much": 1,
+  "serial dev (many launches, none graduated)": 1,
+  "mcap fell below range": 1,
+  "top# concentration": 1
  },
  "watching": [],
  "open_positions": [],
@@ -29,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 281,
+  "calls": 472,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796031049.890058
+  "last_ok": 1796032869.9007077
  },
- "sol_usd": 71.3602174121338,
+ "sol_usd": 71.15803256494542,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 11:30:49",
-  "monitor": "2026-11-30 11:31:07",
+  "scan": "2026-11-30 12:01:09",
+  "monitor": "2026-11-30 12:01:07",
   "price": null,
-  "heartbeat": "2026-11-30 11:30:09"
+  "heartbeat": "2026-11-30 12:00:11"
  },
  "ticks_epoch": {
-  "scan": 1796031049.8903553,
-  "monitor": 1796031067.1713462,
+  "scan": 1796032869.9010048,
+  "monitor": 1796032867.1986203,
   "price": 0,
-  "heartbeat": 1796031009.5069928
+  "heartbeat": 1796032811.0402117
  }
 }
