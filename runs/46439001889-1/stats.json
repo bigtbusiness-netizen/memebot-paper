@@ -1,30 +1,31 @@
 {
- "updated": "2026-11-30 19:12:52",
+ "updated": "2026-11-30 19:42:52",
  "final": false,
  "pid": 2529,
  "started": "2026-11-30 16:27:40",
  "ends": "2026-11-30 22:07:40",
  "counts": {
-  "launches_seen": 6109,
-  "candidates_evaluated": 166,
-  "passed_filters": 8,
+  "launches_seen": 7289,
+  "candidates_evaluated": 204,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 0
+  "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 116,
-  "dev holds too much": 13,
-  "score # below min #": 10,
-  "serial dev (many launches, low graduation)": 7,
+  "dev already sold": 141,
+  "dev holds too much": 17,
+  "score # below min #": 13,
+  "serial dev (many launches, low graduation)": 9,
+  "copycat X link": 5,
   "weak live activity (#m buys/sells/volume)": 4,
-  "copycat X link": 4,
   "serial dev (many launches, none graduated)": 3,
   "mcap out of range": 3,
+  "bundler rate high": 2,
   "watch: sellers outweigh buyers (last #m)": 2,
   "watch: down #% from peak": 2,
-  "bundler rate high": 1,
-  "snipers hold too much": 1
+  "snipers hold too much": 2,
+  "buyers dried up (last #m)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1008,
+  "calls": 1192,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796058763.649356
+  "last_ok": 1796060563.6266868
  },
- "sol_usd": 70.87574197818341,
+ "sol_usd": 70.92274542719387,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 19:12:43",
-  "monitor": "2026-11-30 19:12:52",
+  "scan": "2026-11-30 19:42:43",
+  "monitor": "2026-11-30 19:42:52",
   "price": null,
-  "heartbeat": "2026-11-30 19:12:50"
+  "heartbeat": "2026-11-30 19:42:51"
  },
  "ticks_epoch": {
-  "scan": 1796058763.6495597,
-  "monitor": 1796058772.929584,
+  "scan": 1796060563.62701,
+  "monitor": 1796060572.955986,
   "price": 0,
-  "heartbeat": 1796058770.009248
+  "heartbeat": 1796060571.7277024
  }
 }
