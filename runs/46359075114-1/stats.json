@@ -1,31 +1,32 @@
 {
- "updated": "2026-11-30 12:01:09",
+ "updated": "2026-11-30 12:31:09",
  "final": false,
  "pid": 2576,
  "started": "2026-11-30 10:46:07",
  "ends": "2026-11-30 16:26:07",
  "counts": {
-  "launches_seen": 1432,
-  "candidates_evaluated": 63,
-  "passed_filters": 8,
+  "launches_seen": 2084,
+  "candidates_evaluated": 83,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 43,
+  "dev already sold": 57,
+  "serial dev (many launches, low graduation)": 4,
   "weak live activity (#m buys/sells/volume)": 3,
-  "serial dev (many launches, low graduation)": 3,
   "watch: sellers outweigh buyers (last #m)": 3,
-  "score # below min #": 2,
+  "score # below min #": 3,
+  "mcap out of range": 2,
   "copycat X link": 2,
+  "bundler rate high": 2,
+  "dev holds too much": 2,
   "sellers outweigh buyers (last #m)": 1,
-  "mcap out of range": 1,
-  "bundler rate high": 1,
-  "dev holds too much": 1,
   "serial dev (many launches, none graduated)": 1,
   "mcap fell below range": 1,
-  "top# concentration": 1
+  "top# concentration": 1,
+  "mcap ran before entry": 1
  },
  "watching": [],
  "open_positions": [],
@@ -35,27 +36,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 472,
+  "calls": 654,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796032869.9007077
+  "last_ok": 1796034669.9117713
  },
- "sol_usd": 71.15803256494542,
+ "sol_usd": 71.49436856911085,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 12:01:09",
-  "monitor": "2026-11-30 12:01:07",
+  "scan": "2026-11-30 12:31:09",
+  "monitor": "2026-11-30 12:31:07",
   "price": null,
-  "heartbeat": "2026-11-30 12:00:11"
+  "heartbeat": "2026-11-30 12:30:13"
  },
  "ticks_epoch": {
-  "scan": 1796032869.9010048,
-  "monitor": 1796032867.1986203,
+  "scan": 1796034669.9120185,
+  "monitor": 1796034667.2249641,
   "price": 0,
-  "heartbeat": 1796032811.0402117
+  "heartbeat": 1796034613.4636087
  }
 }
