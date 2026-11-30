@@ -1,32 +1,20 @@
 {
- "updated": "2026-11-30 10:44:57",
- "final": true,
- "pid": 2564,
- "started": "2026-11-30 05:04:41",
- "ends": "2026-11-30 10:44:41",
+ "updated": "2026-11-30 10:50:55",
+ "final": false,
+ "pid": 2576,
+ "started": "2026-11-30 10:46:07",
+ "ends": "2026-11-30 16:26:07",
  "counts": {
-  "launches_seen": 7134,
-  "candidates_evaluated": 259,
-  "passed_filters": 11,
+  "launches_seen": 138,
+  "candidates_evaluated": 7,
+  "passed_filters": 1,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 184,
-  "score # below min #": 16,
-  "dev holds too much": 13,
-  "serial dev (many launches, low graduation)": 12,
-  "weak live activity (#m buys/sells/volume)": 8,
-  "bundler rate high": 7,
-  "mcap out of range": 4,
-  "top# concentration": 3,
-  "serial dev (many launches, none graduated)": 3,
-  "copycat X link": 3,
-  "snipers hold too much": 2,
-  "watch: down #% from peak": 1,
-  "down #% from peak": 1,
-  "watch: sellers outweigh buyers (last #m)": 1
+  "dev already sold": 6,
+  "weak live activity (#m buys/sells/volume)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -36,39 +24,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2078,
+  "calls": 32,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796028297.4638968
+  "last_ok": 1796028649.8629265
  },
- "sol_usd": 71.46398372889294,
+ "sol_usd": 71.49458638089313,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-11-30 10:44:24",
-  "monitor": "2026-11-30 10:44:29",
+  "scan": "2026-11-30 10:50:49",
+  "monitor": "2026-11-30 10:50:55",
   "price": null,
-  "heartbeat": "2026-11-30 10:44:03"
+  "heartbeat": "2026-11-30 10:50:07"
  },
  "ticks_epoch": {
-  "scan": 1796028264.501581,
-  "monitor": 1796028269.9202986,
+  "scan": 1796028649.8632245,
+  "monitor": 1796028655.1364098,
   "price": 0,
-  "heartbeat": 1796028243.0330071
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 4,
-  "rugged_70pct": 0,
-  "examples": [
-   "WLFI pumped (skip $4578 -> ATH $11920, why: activity)",
-   "TikTok pumped (skip $4359 -> ATH $13176, why: dev already sold)",
-   "MELTY pumped (skip $4197 -> ATH $13675, why: dev already sold)",
-   "BQC pumped (skip $3845 -> ATH $12328, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1796028607.236104
  }
 }
