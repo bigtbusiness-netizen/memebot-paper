@@ -382,6 +382,20 @@ def test_fixed_costs_tp1_then_trailing_stop(demo):
     assert approx(no_fee - total, lost_entry + 2 * 0.07)
 
 
+def test_real_costs_do_not_trip_early_stop_at_flat_price(demo):
+    """v2.1 bug: Burn/TWIN/ZAP were 'early dump -21% in 0.1m' at an unchanged price."""
+    demo.CFG.update({"haircut_pct": 4.0, "fee_per_tx_usd": 0.07, "account_rent_usd": 0.14})
+    m = buy_one(demo)
+    set_price(demo, m, 4.5e-6, age_min=0.1)  # same price as entry
+    demo.monitor_once()
+    assert m in demo.POS
+    set_price(demo, m, 4.5e-6 * 0.80, age_min=0.5)  # a real -20% price dump still exits early
+    demo.monitor_once()
+    assert m not in demo.POS and demo.CLOSED[0]["exit_reason"].startswith("early dump")
+    # realized loss includes the full costs, so it is worse than the trigger reading
+    assert demo.CLOSED[0]["pnl_pct"] < -25
+
+
 def test_exit_value_never_negative(demo):
     demo.CFG.update({"fee_per_tx_usd": 0.07})
     assert demo.exit_value(1.0, 1e-9) == 0.0 and demo.exit_value(0, 1.0) == 0.0
@@ -582,7 +596,7 @@ def test_close_all_at_end_paper_closes_open_positions(demo):
 # ---------------- 9. v2: hard mcap cap, survival wait, version marker ----------------
 def test_config_hard_cap_is_5k():
     cfg = json.load(open(os.path.join(HERE, "config.json")))
-    assert cfg["max_mcap"] == 5000 and cfg["max_mcap_confirm"] == 8000 and cfg["version"] == "v2.1"
+    assert cfg["max_mcap"] == 5000 and cfg["max_mcap_confirm"] == 8000 and cfg["version"] == "v2.2"
     assert cfg["min_buy_age_min"] >= 2 and cfg["confirm_min_checks"] >= 2
 
 
@@ -711,7 +725,7 @@ def test_version_marker_written_once_and_summary_splits(demo, tmp_path):
     assert demo.mark_version() is True
     assert demo.mark_version() is False
     rows = trades(demo)
-    assert [r["action"] for r in rows] == ["BUY", "MARKER"] and rows[1]["symbol"] == "v2.1"
+    assert [r["action"] for r in rows] == ["BUY", "MARKER"] and rows[1]["symbol"] == "v2.2"
     demo.record({"time": "t", "action": "SELL", "mint": "OLD", "symbol": "OLD", "pnl_usd": "-1.00"})
     demo.record({"time": "t", "action": "BUY", "mint": "NEW", "symbol": "NEW"})
     demo.record({"time": "t", "action": "SELL", "mint": "NEW", "symbol": "NEW", "pnl_usd": "+0.50"})

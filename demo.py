@@ -548,7 +548,7 @@ def open_position(x, score, price, mc, b5, s5, v5, note_extra=""):
             "tp1": False, "entry_mcap": mc,
             "realized": 0.0, "score": score, "last_price": price, "mcap": mc,
             "value": entry_value(CFG["trade_usd"]),
-            "peak_value_per_cost": entry_value(CFG["trade_usd"]) / CFG["trade_usd"], "last_price_ts": now,
+            "peak_value_per_cost": trigger_ratio({"entry_price": price}, price), "last_price_ts": now,
         }
         COUNTS["bought"] += 1
         REASONS[mint] = "BOUGHT"
@@ -708,6 +708,17 @@ def sell(mint, frac, why):
         return usd, pnl
 
 
+def trigger_ratio(p, price):
+    """Exit-rule ratio (stops, early dump, TP1, trailing). It is the PRICE move vs entry with v2's original
+    3% each-way haircut, so the rules fire exactly where v2 was calibrated. Realized P&L still uses the
+    full cost model (exit_value). Bug fixed in v2.2: v2.1 compared cost-inclusive value instead, which read
+    -20.9% the instant after a buy (fixed fee + account rent on $2) and tripped the -20% early stop at once."""
+    h = CFG.get("trigger_haircut_pct", 3.0) / 100
+    if not p.get("entry_price"):
+        return 0.0
+    return price / p["entry_price"] * (1 - h) / (1 + h)
+
+
 def mark_to_market(p, price, mc=None):
     p["last_price"] = price
     p["last_price_ts"] = time.time()
@@ -728,7 +739,7 @@ def maybe_exit(mint, stale=False):
             return None
         val = exit_value(p["tokens"], p["last_price"])
         p["value"] = val
-        ratio = val / p["cost"]
+        ratio = trigger_ratio(p, p["last_price"])
         pnl_pct = (ratio - 1) * 100
         p["peak_value_per_cost"] = max(p.get("peak_value_per_cost", 0), ratio)
         age = (time.time() - p["opened"]) / 60
