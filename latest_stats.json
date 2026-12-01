@@ -1,89 +1,51 @@
 {
- "updated": "2026-12-01 08:47:49",
- "final": true,
- "pid": 2553,
- "started": "2026-12-01 03:07:33",
- "ends": "2026-12-01 08:47:33",
+ "updated": "2026-12-01 08:54:03",
+ "final": false,
+ "pid": 2509,
+ "started": "2026-12-01 08:49:15",
+ "ends": "2026-12-01 14:29:15",
  "counts": {
-  "launches_seen": 8654,
-  "candidates_evaluated": 315,
-  "passed_filters": 17,
+  "launches_seen": 165,
+  "candidates_evaluated": 6,
+  "passed_filters": 1,
   "security_rejects": 0,
-  "bought": 1,
+  "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 205,
-  "dev holds too much": 31,
-  "serial dev (many launches, low graduation)": 25,
-  "weak live activity (#m buys/sells/volume)": 13,
-  "score # below min #": 11,
-  "mcap out of range": 8,
-  "bundler rate high": 6,
-  "serial dev (many launches, none graduated)": 3,
-  "copycat X link": 3,
-  "snipers hold too much": 3,
-  "top# concentration": 2,
-  "watch: down #% from peak": 2,
-  "BOUGHT": 1,
-  "down #% from peak": 1
+  "dev already sold": 4,
+  "down #% from peak": 1,
+  "copycat X link": 1
  },
  "watching": [],
  "open_positions": [],
- "closed": [
-  {
-   "symbol": "PONZIFI",
-   "mint": "G2oKUoxpyH3mdBgotmjQhFtRyr5uhoYS7DZYcyAdpump",
-   "entry_mcap": 5654,
-   "exit_reason": "stop loss -49%",
-   "pnl_usd": -1.183,
-   "pnl_pct": -59.2,
-   "held_min": 3.5
-  }
- ],
- "realized_pnl_usd": -1.183,
+ "closed": [],
+ "realized_pnl_usd": 0,
  "unrealized_pnl_usd": 0,
- "total_pnl_usd": -1.183,
- "win_rate": 0.0,
+ "total_pnl_usd": 0,
+ "win_rate": null,
  "api": {
-  "calls": 2112,
+  "calls": 33,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796107669.665029
+  "last_ok": 1796108037.8964975
  },
- "sol_usd": 72.862491238429,
+ "sol_usd": 73.05631881063529,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 08:47:16",
-  "monitor": "2026-12-01 08:47:22",
-  "price": "2026-12-01 04:06:46",
-  "heartbeat": "2026-12-01 08:46:52"
+  "scan": "2026-12-01 08:53:57",
+  "monitor": "2026-12-01 08:54:03",
+  "price": null,
+  "heartbeat": "2026-12-01 08:53:15"
  },
  "ticks_epoch": {
-  "scan": 1796107636.7316282,
-  "monitor": 1796107642.1099477,
-  "price": 1796090806.2341402,
-  "heartbeat": 1796107612.1782053
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 9,
-  "rugged_70pct": 0,
-  "examples": [
-   "ANT pumped (skip $3975 -> ATH $10917, why: dev holds too much)",
-   "NAIWA pumped (skip $3278 -> ATH $9349, why: dev already sold)",
-   "pepe pumped (skip $3791 -> ATH $7671, why: dev already sold)",
-   "shift pumped (skip $3263 -> ATH $36693, why: dev already sold)",
-   "der pumped (skip $3425 -> ATH $17580, why: dev already sold)",
-   "MONKEYS pumped (skip $4313 -> ATH $12977, why: dev already sold)",
-   "FUN pumped (skip $4045 -> ATH $8448, why: dev holds too much)",
-   "FUN pumped (skip $4296 -> ATH $9666, why: dev already sold)",
-   "USDT pumped (skip $3979 -> ATH $8987, why: dev already sold)"
-  ],
-  "errors": 0
+  "scan": 1796108037.8967044,
+  "monitor": 1796108043.30103,
+  "price": 0,
+  "heartbeat": 1796107995.3592732
  }
 }
