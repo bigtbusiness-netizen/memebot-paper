@@ -1,32 +1,22 @@
 {
- "updated": "2026-12-01 20:11:23",
- "final": true,
- "pid": 2348,
- "started": "2026-12-01 14:31:07",
- "ends": "2026-12-01 20:11:07",
+ "updated": "2026-12-01 20:17:27",
+ "final": false,
+ "pid": 2440,
+ "started": "2026-12-01 20:12:39",
+ "ends": "2026-12-02 01:52:39",
  "counts": {
-  "launches_seen": 12945,
-  "candidates_evaluated": 347,
-  "passed_filters": 10,
+  "launches_seen": 222,
+  "candidates_evaluated": 15,
+  "passed_filters": 0,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 2
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 224,
-  "dev holds too much": 24,
-  "bundler rate high": 21,
-  "serial dev (many launches, low graduation)": 16,
-  "score # below min #": 15,
-  "mcap out of range": 9,
-  "snipers hold too much": 8,
-  "weak live activity (#m buys/sells/volume)": 8,
-  "copycat X link": 7,
-  "serial dev (many launches, none graduated)": 5,
-  "age window": 3,
-  "top# concentration": 2,
-  "down #% from peak": 1,
-  "dumped #% during confirm wait": 1
+  "dev already sold": 11,
+  "dev holds too much": 2,
+  "snipers hold too much": 1,
+  "serial dev (many launches, none graduated)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -36,42 +26,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2079,
+  "calls": 30,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796148683.0326076
+  "last_ok": 1796149042.3014636
  },
- "sol_usd": 72.81232530449542,
+ "sol_usd": 72.99739288407851,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 20:10:50",
-  "monitor": "2026-12-01 20:10:55",
+  "scan": "2026-12-01 20:17:22",
+  "monitor": "2026-12-01 20:17:27",
   "price": null,
-  "heartbeat": "2026-12-01 20:10:33"
+  "heartbeat": "2026-12-01 20:16:39"
  },
  "ticks_epoch": {
-  "scan": 1796148650.0876362,
-  "monitor": 1796148655.5664978,
+  "scan": 1796149042.3016825,
+  "monitor": 1796149047.5753992,
   "price": 0,
-  "heartbeat": 1796148633.7842531
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 7,
-  "rugged_70pct": 1,
-  "examples": [
-   "AIWRLD pumped (skip $3451 -> ATH $62680, why: score 2.15 below min 4.0)",
-   "fomo pumped (skip $4977 -> ATH $18657, why: bundler rate high)",
-   "Liminal pumped (skip $3438 -> ATH $9448, why: serial dev (many launches, low graduation))",
-   "\u041c\u0435\u043c pumped (skip $3499 -> ATH $14571, why: snipers hold too much)",
-   "YUME pumped (skip $4079 -> ATH $16348, why: dev already sold)",
-   "AI pumped (skip $3436 -> ATH $7628, why: dev already sold)",
-   "fomo pumped (skip $4732 -> ATH $33995, why: bundler rate high)"
-  ],
-  "errors": 0
+  "heartbeat": 1796148999.7958744
  }
 }
