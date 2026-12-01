@@ -1,93 +1,51 @@
 {
- "updated": "2026-12-01 03:06:23",
- "final": true,
- "pid": 2554,
- "started": "2026-11-30 21:26:07",
- "ends": "2026-12-01 03:06:07",
+ "updated": "2026-12-01 03:12:21",
+ "final": false,
+ "pid": 2553,
+ "started": "2026-12-01 03:07:33",
+ "ends": "2026-12-01 08:47:33",
  "counts": {
-  "launches_seen": 13461,
-  "candidates_evaluated": 367,
-  "passed_filters": 22,
+  "launches_seen": 240,
+  "candidates_evaluated": 14,
+  "passed_filters": 0,
   "security_rejects": 0,
-  "bought": 1,
-  "confirm_rejects": 3
+  "bought": 0,
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 236,
-  "score # below min #": 24,
-  "serial dev (many launches, low graduation)": 21,
-  "dev holds too much": 19,
-  "bundler rate high": 16,
-  "weak live activity (#m buys/sells/volume)": 15,
-  "insider/rat traders high": 8,
-  "mcap out of range": 6,
-  "serial dev (many launches, none graduated)": 5,
-  "snipers hold too much": 5,
-  "copycat X link": 3,
-  "top# concentration": 2,
-  "activity faded during confirm": 2,
-  "watch: down #% from peak": 1,
-  "mcap ran before entry": 1,
-  "BOUGHT": 1,
-  "sellers outweigh buyers (last #m)": 1,
-  "watch: buyers dried up (last #m)": 1
+  "dev already sold": 10,
+  "dev holds too much": 3,
+  "serial dev (many launches, low graduation)": 1
  },
  "watching": [],
  "open_positions": [],
- "closed": [
-  {
-   "symbol": "FullBall",
-   "mint": "E3JXtcuNF2Pd2UVgfYMZqJo78v72v5PsKyvaUHt9pump",
-   "entry_mcap": 7079,
-   "exit_reason": "early dump -32% in 1.0m",
-   "pnl_usd": -0.885,
-   "pnl_pct": -44.2,
-   "held_min": 1.0
-  }
- ],
- "realized_pnl_usd": -0.885,
+ "closed": [],
+ "realized_pnl_usd": 0,
  "unrealized_pnl_usd": 0,
- "total_pnl_usd": -0.885,
- "win_rate": 0.0,
+ "total_pnl_usd": 0,
+ "win_rate": null,
  "api": {
-  "calls": 2114,
+  "calls": 30,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796087183.6961715
+  "last_ok": 1796087536.5488575
  },
- "sol_usd": 72.00345848925484,
+ "sol_usd": 72.17628113875293,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 03:05:50",
-  "monitor": "2026-12-01 03:05:56",
-  "price": "2026-11-30 22:34:32",
-  "heartbeat": "2026-12-01 03:05:19"
+  "scan": "2026-12-01 03:12:16",
+  "monitor": "2026-12-01 03:12:21",
+  "price": null,
+  "heartbeat": "2026-12-01 03:11:33"
  },
  "ticks_epoch": {
-  "scan": 1796087150.7608986,
-  "monitor": 1796087156.1676364,
-  "price": 1796070872.277057,
-  "heartbeat": 1796087119.728535
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 9,
-  "rugged_70pct": 0,
-  "examples": [
-   "PUMPLIFE pumped (skip $3869 -> ATH $22042, why: snipers hold too much)",
-   "LIGHTER pumped (skip $4809 -> ATH $9837, why: dev already sold)",
-   "ANOMALY pumped (skip $4801 -> ATH $12422, why: dev already sold)",
-   "OSHI pumped (skip $4427 -> ATH $11530, why: down 36% from peak)",
-   "birds pumped (skip $4315 -> ATH $24652, why: dev already sold)",
-   "BALTHAZAR pumped (skip $4929 -> ATH $14869, why: dev already sold)",
-   "Strawbaby pumped (skip $4727 -> ATH $27061, why: bundler rate high)",
-   "Sili pumped (skip $3359 -> ATH $14607, why: dev already sold)",
-   "INFINITY pumped (skip $3134 -> ATH $13494, why: dev already sold)"
-  ],
-  "errors": 0
+  "scan": 1796087536.549143,
+  "monitor": 1796087541.8249183,
+  "price": 0,
+  "heartbeat": 1796087493.9846072
  }
 }
