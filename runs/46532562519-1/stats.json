@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-01 07:22:36",
+ "updated": "2026-12-01 07:52:46",
  "final": false,
  "pid": 2553,
  "started": "2026-12-01 03:07:33",
  "ends": "2026-12-01 08:47:33",
  "counts": {
-  "launches_seen": 6838,
-  "candidates_evaluated": 251,
-  "passed_filters": 16,
+  "launches_seen": 7597,
+  "candidates_evaluated": 272,
+  "passed_filters": 17,
   "security_rejects": 0,
   "bought": 1,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 166,
-  "dev holds too much": 23,
+  "dev already sold": 178,
+  "dev holds too much": 26,
   "serial dev (many launches, low graduation)": 21,
-  "weak live activity (#m buys/sells/volume)": 12,
+  "weak live activity (#m buys/sells/volume)": 13,
   "score # below min #": 8,
-  "mcap out of range": 5,
+  "mcap out of range": 7,
+  "bundler rate high": 4,
   "serial dev (many launches, none graduated)": 3,
   "copycat X link": 3,
-  "bundler rate high": 3,
+  "snipers hold too much": 3,
   "top# concentration": 2,
   "watch: down #% from peak": 2,
   "BOUGHT": 1,
-  "down #% from peak": 1,
-  "snipers hold too much": 1
+  "down #% from peak": 1
  },
  "watching": [],
  "open_positions": [],
@@ -46,27 +46,27 @@
  "total_pnl_usd": -1.183,
  "win_rate": 0.0,
  "api": {
-  "calls": 1587,
+  "calls": 1769,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796102556.6942818
+  "last_ok": 1796104356.6943023
  },
- "sol_usd": 73.42439146951104,
+ "sol_usd": 73.38133540326128,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 07:22:36",
-  "monitor": "2026-12-01 07:22:34",
+  "scan": "2026-12-01 07:52:36",
+  "monitor": "2026-12-01 07:52:46",
   "price": "2026-12-01 04:06:46",
-  "heartbeat": "2026-12-01 07:21:46"
+  "heartbeat": "2026-12-01 07:51:48"
  },
  "ticks_epoch": {
-  "scan": 1796102556.6946275,
-  "monitor": 1796102554.0372856,
+  "scan": 1796104356.6946464,
+  "monitor": 1796104366.0628898,
   "price": 1796090806.2341402,
-  "heartbeat": 1796102506.9154248
+  "heartbeat": 1796104308.7054691
  }
 }
