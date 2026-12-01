@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-02 01:27:51",
- "final": false,
+ "updated": "2026-12-02 01:52:55",
+ "final": true,
  "pid": 2440,
  "started": "2026-12-01 20:12:39",
  "ends": "2026-12-02 01:52:39",
  "counts": {
-  "launches_seen": 11548,
-  "candidates_evaluated": 334,
+  "launches_seen": 12696,
+  "candidates_evaluated": 352,
   "passed_filters": 20,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 216,
-  "score # below min #": 23,
-  "dev holds too much": 18,
+  "dev already sold": 229,
+  "score # below min #": 24,
+  "dev holds too much": 19,
   "weak live activity (#m buys/sells/volume)": 16,
   "serial dev (many launches, low graduation)": 14,
+  "serial dev (many launches, none graduated)": 10,
   "bundler rate high": 10,
-  "serial dev (many launches, none graduated)": 9,
+  "copycat X link": 9,
   "snipers hold too much": 8,
-  "copycat X link": 8,
-  "mcap out of range": 6,
+  "mcap out of range": 7,
   "watch: down #% from peak": 3,
   "top# concentration": 2,
   "dumped #% during confirm wait": 1
@@ -35,27 +35,49 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1934,
+  "calls": 2097,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796167662.4139442
+  "last_ok": 1796169175.3961558
  },
- "sol_usd": 72.57205213005093,
+ "sol_usd": 72.44850428655414,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 01:27:42",
-  "monitor": "2026-12-02 01:27:51",
+  "scan": "2026-12-02 01:52:22",
+  "monitor": "2026-12-02 01:52:27",
   "price": null,
-  "heartbeat": "2026-12-02 01:27:02"
+  "heartbeat": "2026-12-02 01:52:03"
  },
  "ticks_epoch": {
-  "scan": 1796167662.414296,
-  "monitor": 1796167671.838869,
+  "scan": 1796169142.427097,
+  "monitor": 1796169147.8595724,
   "price": 0,
-  "heartbeat": 1796167622.7042983
+  "heartbeat": 1796169123.8699486
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 14,
+  "rugged_70pct": 0,
+  "examples": [
+   "MEMECOIN pumped (skip $3712 -> ATH $26570, why: snipers hold too much)",
+   "POPLON pumped (skip $3382 -> ATH $33461, why: dev already sold)",
+   "PILL pumped (skip $3949 -> ATH $13443, why: dev already sold)",
+   "WALL pumped (skip $3343 -> ATH $16571, why: dev already sold)",
+   "RUGNALD pumped (skip $3377 -> ATH $18069, why: dev already sold)",
+   "Ergo pumped (skip $4546 -> ATH $13858, why: dev already sold)",
+   "ERGO pumped (skip $4225 -> ATH $10956, why: dev already sold)",
+   "XDoge pumped (skip $4395 -> ATH $11704, why: dev already sold)",
+   "LeanPad pumped (skip $4326 -> ATH $11115, why: serial dev (many launches, none graduated))",
+   "XCOIN pumped (skip $4872 -> ATH $25490, why: dev already sold)",
+   "Buttcoin pumped (skip $4933 -> ATH $11817, why: dev holds too much)",
+   "CLAUDIA pumped (skip $4201 -> ATH $16472, why: dev holds too much)",
+   "TUESDAY pumped (skip $4992 -> ATH $17079, why: dev already sold)",
+   "ELIS pumped (skip $4540 -> ATH $14337, why: dev already sold)"
+  ],
+  "errors": 0
  }
 }
