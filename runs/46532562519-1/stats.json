@@ -1,31 +1,32 @@
 {
- "updated": "2026-12-01 06:52:36",
+ "updated": "2026-12-01 07:22:36",
  "final": false,
  "pid": 2553,
  "started": "2026-12-01 03:07:33",
  "ends": "2026-12-01 08:47:33",
  "counts": {
-  "launches_seen": 5920,
-  "candidates_evaluated": 228,
+  "launches_seen": 6838,
+  "candidates_evaluated": 251,
   "passed_filters": 16,
   "security_rejects": 0,
   "bought": 1,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 151,
-  "dev holds too much": 22,
-  "serial dev (many launches, low graduation)": 19,
+  "dev already sold": 166,
+  "dev holds too much": 23,
+  "serial dev (many launches, low graduation)": 21,
   "weak live activity (#m buys/sells/volume)": 12,
-  "score # below min #": 6,
+  "score # below min #": 8,
   "mcap out of range": 5,
+  "serial dev (many launches, none graduated)": 3,
+  "copycat X link": 3,
   "bundler rate high": 3,
-  "serial dev (many launches, none graduated)": 2,
-  "copycat X link": 2,
   "top# concentration": 2,
   "watch: down #% from peak": 2,
   "BOUGHT": 1,
-  "down #% from peak": 1
+  "down #% from peak": 1,
+  "snipers hold too much": 1
  },
  "watching": [],
  "open_positions": [],
@@ -45,27 +46,27 @@
  "total_pnl_usd": -1.183,
  "win_rate": 0.0,
  "api": {
-  "calls": 1407,
+  "calls": 1587,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796100756.6461916
+  "last_ok": 1796102556.6942818
  },
- "sol_usd": 73.47783993631923,
+ "sol_usd": 73.42439146951104,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 06:52:36",
-  "monitor": "2026-12-01 06:52:34",
+  "scan": "2026-12-01 07:22:36",
+  "monitor": "2026-12-01 07:22:34",
   "price": "2026-12-01 04:06:46",
-  "heartbeat": "2026-12-01 06:51:45"
+  "heartbeat": "2026-12-01 07:21:46"
  },
  "ticks_epoch": {
-  "scan": 1796100756.6465259,
-  "monitor": 1796100754.0117266,
+  "scan": 1796102556.6946275,
+  "monitor": 1796102554.0372856,
   "price": 1796090806.2341402,
-  "heartbeat": 1796100705.191588
+  "heartbeat": 1796102506.9154248
  }
 }
