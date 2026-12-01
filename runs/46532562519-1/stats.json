@@ -1,27 +1,30 @@
 {
- "updated": "2026-12-01 04:22:36",
+ "updated": "2026-12-01 04:52:38",
  "final": false,
  "pid": 2553,
  "started": "2026-12-01 03:07:33",
  "ends": "2026-12-01 08:47:33",
  "counts": {
-  "launches_seen": 2318,
-  "candidates_evaluated": 88,
-  "passed_filters": 5,
+  "launches_seen": 3122,
+  "candidates_evaluated": 123,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 1,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 55,
-  "dev holds too much": 11,
-  "serial dev (many launches, low graduation)": 8,
-  "score # below min #": 4,
-  "weak live activity (#m buys/sells/volume)": 4,
+  "dev already sold": 78,
+  "dev holds too much": 13,
+  "serial dev (many launches, low graduation)": 10,
+  "weak live activity (#m buys/sells/volume)": 7,
+  "score # below min #": 3,
+  "mcap out of range": 3,
   "serial dev (many launches, none graduated)": 2,
-  "mcap out of range": 2,
-  "copycat X link": 1,
-  "BOUGHT": 1
+  "copycat X link": 2,
+  "bundler rate high": 2,
+  "BOUGHT": 1,
+  "top# concentration": 1,
+  "watch: down #% from peak": 1
  },
  "watching": [],
  "open_positions": [],
@@ -41,27 +44,27 @@
  "total_pnl_usd": -1.183,
  "win_rate": 0.0,
  "api": {
-  "calls": 484,
+  "calls": 672,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796091756.571017
+  "last_ok": 1796093556.613466
  },
- "sol_usd": 73.44988988618827,
+ "sol_usd": 73.89329306587825,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 04:22:36",
-  "monitor": "2026-12-01 04:22:33",
+  "scan": "2026-12-01 04:52:36",
+  "monitor": "2026-12-01 04:52:33",
   "price": "2026-12-01 04:06:46",
-  "heartbeat": "2026-12-01 04:22:36"
+  "heartbeat": "2026-12-01 04:52:38"
  },
  "ticks_epoch": {
-  "scan": 1796091756.5713625,
-  "monitor": 1796091753.8823824,
+  "scan": 1796093556.6137874,
+  "monitor": 1796093553.9083657,
   "price": 1796090806.2341402,
-  "heartbeat": 1796091756.6966023
+  "heartbeat": 1796093558.2707002
  }
 }
