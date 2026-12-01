@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-01 12:34:27",
+ "updated": "2026-12-01 13:04:27",
  "final": false,
  "pid": 2509,
  "started": "2026-12-01 08:49:15",
  "ends": "2026-12-01 14:29:15",
  "counts": {
-  "launches_seen": 4690,
-  "candidates_evaluated": 148,
-  "passed_filters": 10,
+  "launches_seen": 5595,
+  "candidates_evaluated": 164,
+  "passed_filters": 11,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 3
  },
  "filtered_by_reason": {
-  "dev already sold": 110,
-  "score # below min #": 7,
+  "dev already sold": 122,
+  "score # below min #": 8,
+  "serial dev (many launches, low graduation)": 6,
   "weak live activity (#m buys/sells/volume)": 6,
   "dev holds too much": 5,
-  "serial dev (many launches, low graduation)": 5,
   "copycat X link": 4,
   "bundler rate high": 3,
-  "mcap out of range": 2,
+  "mcap out of range": 3,
+  "watch: sellers outweigh buyers (last #m)": 2,
   "down #% from peak": 1,
   "activity faded during confirm": 1,
   "dumped #% during confirm wait": 1,
   "snipers hold too much": 1,
-  "serial dev (many launches, none graduated)": 1,
-  "watch: sellers outweigh buyers (last #m)": 1
+  "serial dev (many launches, none graduated)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -36,27 +36,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1376,
+  "calls": 1558,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796121258.028951
+  "last_ok": 1796123058.0468717
  },
- "sol_usd": 73.3477033201866,
+ "sol_usd": 73.6272313641369,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-01 12:34:18",
-  "monitor": "2026-12-01 12:34:27",
+  "scan": "2026-12-01 13:04:18",
+  "monitor": "2026-12-01 13:04:27",
   "price": null,
-  "heartbeat": "2026-12-01 12:34:21"
+  "heartbeat": "2026-12-01 13:04:22"
  },
  "ticks_epoch": {
-  "scan": 1796121258.029203,
-  "monitor": 1796121267.5155468,
+  "scan": 1796123058.0471225,
+  "monitor": 1796123067.5438175,
   "price": 0,
-  "heartbeat": 1796121261.360402
+  "heartbeat": 1796123062.2666986
  }
 }
