@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-02 12:20:55",
+ "updated": "2026-12-02 12:50:55",
  "final": false,
  "pid": 2504,
  "started": "2026-12-02 07:35:42",
  "ends": "2026-12-02 13:15:42",
  "counts": {
-  "launches_seen": 5404,
-  "candidates_evaluated": 207,
+  "launches_seen": 5940,
+  "candidates_evaluated": 226,
   "passed_filters": 13,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 150,
-  "score # below min #": 14,
-  "dev holds too much": 13,
+  "dev already sold": 158,
+  "score # below min #": 17,
+  "dev holds too much": 16,
   "weak live activity (#m buys/sells/volume)": 9,
   "serial dev (many launches, low graduation)": 7,
+  "copycat X link": 7,
   "serial dev (many launches, none graduated)": 5,
-  "copycat X link": 4,
+  "bundler rate high": 3,
   "dumped #% during confirm wait": 2,
   "watch: down #% from peak": 1,
-  "watch: sellers outweigh buyers (last #m)": 1,
-  "bundler rate high": 1
+  "watch: sellers outweigh buyers (last #m)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -33,27 +33,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1741,
+  "calls": 1921,
   "errors": 1,
   "rate_limited": 0,
   "timeouts": 1,
   "last_error": "cli timeout after 15s: market trenches --chain sol --type new_creation",
-  "last_ok": 1796206845.9290695
+  "last_ok": 1796208645.9672563
  },
- "sol_usd": 72.26952691011925,
+ "sol_usd": 72.22145195858528,
  "error_count": 0,
  "api_warnings": 1,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 12:20:45",
-  "monitor": "2026-12-02 12:20:55",
+  "scan": "2026-12-02 12:50:45",
+  "monitor": "2026-12-02 12:50:55",
   "price": null,
-  "heartbeat": "2026-12-02 12:20:46"
+  "heartbeat": "2026-12-02 12:50:46"
  },
  "ticks_epoch": {
-  "scan": 1796206845.9293292,
-  "monitor": 1796206855.3875833,
+  "scan": 1796208645.9674995,
+  "monitor": 1796208655.4169734,
   "price": 0,
-  "heartbeat": 1796206846.512065
+  "heartbeat": 1796208646.8648827
  }
 }
