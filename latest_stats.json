@@ -1,31 +1,22 @@
 {
- "updated": "2026-12-02 07:34:19",
- "final": true,
- "pid": 2553,
- "started": "2026-12-02 01:54:03",
- "ends": "2026-12-02 07:34:03",
+ "updated": "2026-12-02 07:40:31",
+ "final": false,
+ "pid": 2504,
+ "started": "2026-12-02 07:35:42",
+ "ends": "2026-12-02 13:15:42",
  "counts": {
-  "launches_seen": 9517,
-  "candidates_evaluated": 290,
-  "passed_filters": 18,
+  "launches_seen": 177,
+  "candidates_evaluated": 8,
+  "passed_filters": 1,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 198,
-  "dev holds too much": 20,
-  "weak live activity (#m buys/sells/volume)": 16,
-  "serial dev (many launches, low graduation)": 11,
-  "score # below min #": 11,
-  "bundler rate high": 10,
-  "serial dev (many launches, none graduated)": 8,
-  "mcap out of range": 6,
-  "copycat X link": 4,
-  "activity faded during confirm": 1,
-  "top# concentration": 1,
-  "snipers hold too much": 1,
-  "watch: down #% from peak": 1
+  "dev already sold": 5,
+  "serial dev (many launches, none graduated)": 1,
+  "dev holds too much": 1,
+  "weak live activity (#m buys/sells/volume)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -35,45 +26,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2093,
+  "calls": 32,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796189659.4292622
+  "last_ok": 1796190025.7724223
  },
- "sol_usd": 72.54573128969008,
+ "sol_usd": 72.43408738261002,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 07:33:46",
-  "monitor": "2026-12-02 07:33:51",
+  "scan": "2026-12-02 07:40:25",
+  "monitor": "2026-12-02 07:40:31",
   "price": null,
-  "heartbeat": "2026-12-02 07:33:21"
+  "heartbeat": "2026-12-02 07:39:43"
  },
  "ticks_epoch": {
-  "scan": 1796189626.4608824,
-  "monitor": 1796189631.898368,
+  "scan": 1796190025.7726374,
+  "monitor": 1796190031.1216853,
   "price": 0,
-  "heartbeat": 1796189601.305576
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 10,
-  "rugged_70pct": 0,
-  "examples": [
-   "hashes pumped (skip $4568 -> ATH $28894, why: activity)",
-   "NEVER pumped (skip $4582 -> ATH $9742, why: dev holds too much)",
-   "BUFFETT pumped (skip $3992 -> ATH $19202, why: dev already sold)",
-   "inu pumped (skip $4342 -> ATH $21740, why: dev already sold)",
-   "Walt pumped (skip $3194 -> ATH $9860, why: dev already sold)",
-   "Walt pumped (skip $3762 -> ATH $8172, why: dev already sold)",
-   "NEVER pumped (skip $3892 -> ATH $14118, why: dev already sold)",
-   "KINDNESS pumped (skip $3862 -> ATH $21887, why: dev already sold)",
-   "Buffet pumped (skip $5050 -> ATH $10539, why: mcap out of range)",
-   "MCBUFFET pumped (skip $3829 -> ATH $9270, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1796189983.1565816
  }
 }
