@@ -596,7 +596,7 @@ def test_close_all_at_end_paper_closes_open_positions(demo):
 # ---------------- 9. v2: hard mcap cap, survival wait, version marker ----------------
 def test_config_hard_cap_is_5k():
     cfg = json.load(open(os.path.join(HERE, "config.json")))
-    assert cfg["max_mcap"] == 5000 and cfg["max_mcap_confirm"] == 8000 and cfg["version"] == "v2.2"
+    assert cfg["max_mcap"] == 5000 and cfg["max_mcap_confirm"] == 5000 and cfg["version"] == "v2.3"
     assert cfg["min_buy_age_min"] >= 2 and cfg["confirm_min_checks"] >= 2
 
 
@@ -621,18 +621,18 @@ def test_no_tolerance_over_cap_at_watch(demo):
     assert demo.REASONS["Q"] == "mcap ran before entry" and not demo.PENDING
 
 
-def test_mcap_rising_past_spot_cap_during_wait_is_bought(demo):
-    """v2.1: LPTRX/BONK rose $3.8k -> $5.3k during the wait and were wrongly rejected; they then ran 3x."""
+def test_mcap_rising_past_5k_during_wait_is_not_bought(demo):
+    """v2.3: back to the v2 rule. v2.2's only 2 trades were bought above $5k (FullBall, PONZIFI) and both lost."""
     m = queue(demo)
-    demo.FAKE.info[m] = {"price": 6.0e-6}  # $6,000: above the $5k spot cap, under the $8k buy cap
+    demo.FAKE.info[m] = {"price": 6.0e-6}  # $6,000
     age_pending(demo, m)
     demo.confirm_pending()
-    assert m in demo.POS
+    assert m not in demo.POS
 
 
 def test_mcap_crosses_buy_cap_between_watch_and_buy(demo):
     m = queue(demo)
-    demo.FAKE.info[m] = {"price": 8.01e-6}
+    demo.FAKE.info[m] = {"price": 5.01e-6}
     age_pending(demo, m)
     demo.confirm_pending()
     assert not demo.POS and demo.REASONS[m].startswith("mcap $#,# above")
@@ -725,7 +725,7 @@ def test_version_marker_written_once_and_summary_splits(demo, tmp_path):
     assert demo.mark_version() is True
     assert demo.mark_version() is False
     rows = trades(demo)
-    assert [r["action"] for r in rows] == ["BUY", "MARKER"] and rows[1]["symbol"] == "v2.2"
+    assert [r["action"] for r in rows] == ["BUY", "MARKER"] and rows[1]["symbol"] == "v2.3"
     demo.record({"time": "t", "action": "SELL", "mint": "OLD", "symbol": "OLD", "pnl_usd": "-1.00"})
     demo.record({"time": "t", "action": "BUY", "mint": "NEW", "symbol": "NEW"})
     demo.record({"time": "t", "action": "SELL", "mint": "NEW", "symbol": "NEW", "pnl_usd": "+0.50"})

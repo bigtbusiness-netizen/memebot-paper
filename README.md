@@ -48,3 +48,10 @@ pip install -r requirements.txt
 python -m pytest -q test_demo.py
 GMGN_API_KEY=... RUN_MINUTES=60 python demo.py
 ```
+
+## Coin tracker (research, no trades)
+
+`.github/workflows/tracker.yml` runs `tracker/tracker.py` 24/7 on GMGN's public demo key. It records every coin
+entering the bot's window ($3k-8k, 2-30 min old) and ~50 min later scores it with 1-minute candles: did it hit
++100% or -35% first within 45 min? Results: `SUMMARY.md` on the `tracker-data` branch. Use them to test filter
+changes against hundreds of real outcomes before changing the bot.

@@ -21,3 +21,5 @@ strategy_b/data/
 strategy_b/out/
 strategy_b/bot.log
 state-b-wt/
+tracker/data/
+tracker-wt/

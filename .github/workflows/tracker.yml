@@ -1,0 +1,104 @@
+name: coin-tracker
+
+# Research only: records every coin in the main bot's window and scores what happened next (1m candles).
+# No wallet, no trades. Uses GMGN's PUBLIC read-only demo key so the main bot's key budget is untouched.
+# Data lives on the tracker-data branch (coins.jsonl + SUMMARY.md). Runs chain via `relaunch`.
+
+on:
+  schedule:
+    - cron: '45 */5 * * *'    # BACKUP only
+  workflow_dispatch:
+    inputs:
+      run_minutes:
+        description: 'Minutes for this run (max ~340)'
+        required: false
+        default: '340'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coin-tracker
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Nicosia
+  PYTHON_VERSION: '3.12'
+  NODE_VERSION: '22'
+  GMGN_CLI_VERSION: '1.7.2'
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      RUN_TAG: ${{ github.run_id }}-${{ github.run_attempt }}
+      RUN_MINUTES: ${{ github.event.inputs.run_minutes || '340' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '${{ env.PYTHON_VERSION }}' }
+      - uses: actions/setup-node@v5
+        with: { node-version: '${{ env.NODE_VERSION }}' }
+      - name: Install and test
+        run: |
+          pip install pytest
+          python -m pytest -q tracker/test_tracker.py
+          npm install -g gmgn-cli@${GMGN_CLI_VERSION}
+          echo "GMGN_CLI=$(command -v gmgn-cli)" >> "$GITHUB_ENV"
+
+      - name: Restore tracker-data branch
+        run: |
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p tracker/data
+          if git fetch -q --depth=1 origin tracker-data 2>/dev/null; then
+            git worktree add -q tracker-wt FETCH_HEAD
+            (cd tracker-wt && git checkout -q -B tracker-data)
+            [ -f tracker-wt/coins.jsonl ] && cp tracker-wt/coins.jsonl tracker/data/coins.jsonl && echo "restored $(wc -l < tracker/data/coins.jsonl) coins"
+          else
+            git worktree add -q --detach tracker-wt
+            (cd tracker-wt && git checkout -q --orphan tracker-data && git rm -rqf . && \
+             printf '# tracker-data branch\nCoin tracker research data. See SUMMARY.md. No trades.\n' > README.md)
+            echo "new tracker-data branch"
+          fi
+
+      - name: Run tracker
+        env:
+          GMGN_API_KEY: gmgn_solbscbaseethmonadtron   # public demo key from the gmgn-cli README
+        run: |
+          ( sleep 900; bash tracker/scripts/save_state.sh; while sleep 1800; do bash tracker/scripts/save_state.sh; done ) &
+          SAVER=$!
+          rc=0
+          timeout --signal=TERM --kill-after=60 $(( RUN_MINUTES * 60 + 300 )) python -u tracker/tracker.py || rc=$?
+          kill $SAVER 2>/dev/null || true
+          echo "tracker exit code $rc"
+          exit $rc
+
+      - name: Save final state
+        if: always()
+        run: |
+          bash tracker/scripts/save_state.sh
+          head -6 tracker-wt/SUMMARY.md 2>/dev/null || true
+
+  relaunch:
+    needs: run
+    if: ${{ always() && needs.run.result == 'success' && vars.AUTO_RESTART_TRACKER != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start next run
+        run: |
+          state=$(gh api "repos/$GH_REPO/actions/workflows/tracker.yml" --jq .state)
+          if [ "$state" != "active" ]; then echo "workflow disabled ($state): not relaunching"; exit 0; fi
+          waiting=$(gh run list --workflow tracker.yml --limit 20 --json databaseId,status \
+                    --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status==\"queued\" or .status==\"pending\" or .status==\"waiting\" or .status==\"requested\" or .status==\"in_progress\")] | length")
+          if [ "${waiting:-0}" != "0" ]; then echo "$waiting other run(s) already queued/active: not relaunching"; exit 0; fi
+          gh workflow run tracker.yml --ref "${{ github.ref_name }}"
+          echo "next run requested"
