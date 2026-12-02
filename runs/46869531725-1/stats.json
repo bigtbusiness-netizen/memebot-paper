@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-02 15:02:22",
+ "updated": "2026-12-02 15:32:23",
  "final": false,
  "pid": 2355,
  "started": "2026-12-02 13:17:18",
  "ends": "2026-12-02 18:57:18",
  "counts": {
-  "launches_seen": 2451,
-  "candidates_evaluated": 101,
-  "passed_filters": 7,
+  "launches_seen": 3470,
+  "candidates_evaluated": 129,
+  "passed_filters": 8,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 56,
-  "dev holds too much": 10,
-  "score # below min #": 8,
-  "serial dev (many launches, low graduation)": 6,
-  "bundler rate high": 5,
-  "weak live activity (#m buys/sells/volume)": 5,
+  "dev already sold": 70,
+  "dev holds too much": 12,
+  "score # below min #": 10,
+  "serial dev (many launches, low graduation)": 9,
+  "bundler rate high": 8,
+  "weak live activity (#m buys/sells/volume)": 6,
+  "serial dev (many launches, none graduated)": 4,
   "mcap out of range": 3,
   "copycat X link": 3,
   "mcap ran before entry": 1,
-  "serial dev (many launches, none graduated)": 1,
   "snipers hold too much": 1,
   "sellers outweigh buyers (last #m)": 1,
   "top# concentration": 1
@@ -35,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 649,
+  "calls": 831,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796216541.3428953
+  "last_ok": 1796218341.3086083
  },
- "sol_usd": 72.14617988396296,
+ "sol_usd": 72.33627335267163,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 15:02:21",
-  "monitor": "2026-12-02 15:02:18",
+  "scan": "2026-12-02 15:32:21",
+  "monitor": "2026-12-02 15:32:18",
   "price": null,
-  "heartbeat": "2026-12-02 15:02:22"
+  "heartbeat": "2026-12-02 15:32:23"
  },
  "ticks_epoch": {
-  "scan": 1796216541.3432798,
-  "monitor": 1796216538.7043061,
+  "scan": 1796218341.3089154,
+  "monitor": 1796218338.7332623,
   "price": 0,
-  "heartbeat": 1796216542.0330973
+  "heartbeat": 1796218343.3134632
  }
 }
