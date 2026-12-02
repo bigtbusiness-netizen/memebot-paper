@@ -1,30 +1,31 @@
 {
- "updated": "2026-12-02 05:09:06",
+ "updated": "2026-12-02 05:39:06",
  "final": false,
  "pid": 2553,
  "started": "2026-12-02 01:54:03",
  "ends": "2026-12-02 07:34:03",
  "counts": {
-  "launches_seen": 6004,
-  "candidates_evaluated": 174,
-  "passed_filters": 15,
+  "launches_seen": 6719,
+  "candidates_evaluated": 202,
+  "passed_filters": 17,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 115,
-  "dev holds too much": 15,
-  "weak live activity (#m buys/sells/volume)": 14,
-  "serial dev (many launches, low graduation)": 8,
-  "score # below min #": 8,
+  "dev already sold": 135,
+  "dev holds too much": 16,
+  "weak live activity (#m buys/sells/volume)": 15,
+  "serial dev (many launches, low graduation)": 9,
+  "score # below min #": 9,
   "bundler rate high": 5,
   "serial dev (many launches, none graduated)": 3,
-  "copycat X link": 2,
+  "copycat X link": 3,
+  "mcap out of range": 3,
   "activity faded during confirm": 1,
   "top# concentration": 1,
   "snipers hold too much": 1,
-  "mcap out of range": 1
+  "watch: down #% from peak": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1204,
+  "calls": 1388,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796180946.3927586
+  "last_ok": 1796182746.455793
  },
- "sol_usd": 72.30171356012137,
+ "sol_usd": 72.00279115890888,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 05:09:06",
-  "monitor": "2026-12-02 05:09:03",
+  "scan": "2026-12-02 05:39:06",
+  "monitor": "2026-12-02 05:39:03",
   "price": null,
-  "heartbeat": "2026-12-02 05:08:13"
+  "heartbeat": "2026-12-02 05:38:15"
  },
  "ticks_epoch": {
-  "scan": 1796180946.3930216,
-  "monitor": 1796180943.7699285,
+  "scan": 1796182746.4560132,
+  "monitor": 1796182743.7971053,
   "price": 0,
-  "heartbeat": 1796180893.52777
+  "heartbeat": 1796182695.0354564
  }
 }
