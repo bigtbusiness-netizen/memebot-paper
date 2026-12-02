@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-02 16:32:30",
+ "updated": "2026-12-02 17:02:30",
  "final": false,
  "pid": 2355,
  "started": "2026-12-02 13:17:18",
  "ends": "2026-12-02 18:57:18",
  "counts": {
-  "launches_seen": 5122,
-  "candidates_evaluated": 188,
-  "passed_filters": 9,
+  "launches_seen": 6504,
+  "candidates_evaluated": 215,
+  "passed_filters": 10,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 114,
-  "dev holds too much": 15,
-  "score # below min #": 14,
-  "bundler rate high": 10,
-  "serial dev (many launches, low graduation)": 10,
+  "dev already sold": 132,
+  "score # below min #": 16,
+  "dev holds too much": 16,
+  "serial dev (many launches, low graduation)": 13,
+  "bundler rate high": 12,
   "weak live activity (#m buys/sells/volume)": 7,
   "serial dev (many launches, none graduated)": 5,
   "mcap out of range": 4,
@@ -25,7 +25,8 @@
   "snipers hold too much": 3,
   "mcap ran before entry": 1,
   "sellers outweigh buyers (last #m)": 1,
-  "top# concentration": 1
+  "top# concentration": 1,
+  "watch: sellers outweigh buyers (last #m)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -35,27 +36,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1193,
+  "calls": 1375,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796221941.3821492
+  "last_ok": 1796223741.420658
  },
- "sol_usd": 72.28405552372476,
+ "sol_usd": 71.99150229363521,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 16:32:21",
-  "monitor": "2026-12-02 16:32:30",
+  "scan": "2026-12-02 17:02:21",
+  "monitor": "2026-12-02 17:02:30",
   "price": null,
-  "heartbeat": "2026-12-02 16:32:25"
+  "heartbeat": "2026-12-02 17:02:26"
  },
  "ticks_epoch": {
-  "scan": 1796221941.382557,
-  "monitor": 1796221950.7897897,
+  "scan": 1796223741.421037,
+  "monitor": 1796223750.816475,
   "price": 0,
-  "heartbeat": 1796221945.80687
+  "heartbeat": 1796223746.950512
  }
 }
