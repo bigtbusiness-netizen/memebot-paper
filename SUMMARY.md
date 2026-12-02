@@ -1,19 +1,19 @@
 # Paper bot summary (simulated only)
 
-- updated: 2026-12-02 17:02 EET
+- updated: 2026-12-02 17:32 EET
 - v2 started: 2026-11-19 23:32:54
 - v2.1 started: 2026-11-29 17:41:42
 - v2.2 started: 2026-11-30 21:26:07
 
 ## v2.2 (current version, since 2026-11-30 21:26:07)
-- paper buys: 2  | fully closed: 2
-- realized paper P&L: $-2.06 (stake $2/trade)
-- winners: 0/2 (0%)
+- paper buys: 3  | fully closed: 3
+- realized paper P&L: $-2.79 (stake $2/trade)
+- winners: 0/3 (0%)
 
 ## All-time (all versions)
-- paper buys: 20  | fully closed: 20
-- realized paper P&L: $-3.83 (stake $2/trade)
-- winners: 4/20 (20%)
+- paper buys: 21  | fully closed: 21
+- realized paper P&L: $-4.56 (stake $2/trade)
+- winners: 4/21 (19%)
 
 ## v1 only
 - paper buys: 10  | fully closed: 10
@@ -34,8 +34,6 @@ Last 15 trade rows:
 
 | time | ver | action | symbol | reason | usd | pnl |
 |---|---|---|---|---|---|---|
-| 2026-11-26 01:30:26 | v2 | BUY | RIVULET | passed GMGN filters + confirm | 2.00 |  |
-| 2026-11-26 02:01:25 | v2 | SELL | RIVULET | stop loss -37% | 1.25 | -0.75 |
 | 2026-11-28 10:20:48 | v2 | BUY | HEART | passed GMGN filters + confirm | 2.00 |  |
 | 2026-11-28 10:26:31 | v2 | SELL50% | HEART | TP1 +100% | 2.00 | +1.00 |
 | 2026-11-28 10:29:44 | v2 | SELL | HEART | trailing stop (+81%) | 1.81 | +0.81 |
@@ -49,3 +47,5 @@ Last 15 trade rows:
 | 2026-11-30 22:34:32 | v2.2 | SELL | FullBall | early dump -32% in 1.0m | 1.12 | -0.88 |
 | 2026-12-01 04:03:18 | v2.2 | BUY | PONZIFI | passed GMGN filters + confirm | 2.00 |  |
 | 2026-12-01 04:06:46 | v2.2 | SELL | PONZIFI | stop loss -49% | 0.82 | -1.18 |
+| 2026-12-02 17:05:23 | v2.2 | BUY | Stream | passed GMGN filters + confirm | 2.00 |  |
+| 2026-12-02 17:06:31 | v2.2 | SELL | Stream | early dump -23% in 1.1m | 1.27 | -0.73 |
