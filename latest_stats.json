@@ -1,30 +1,22 @@
 {
- "updated": "2026-12-02 13:15:58",
- "final": true,
- "pid": 2504,
- "started": "2026-12-02 07:35:42",
- "ends": "2026-12-02 13:15:42",
+ "updated": "2026-12-02 13:22:06",
+ "final": false,
+ "pid": 2355,
+ "started": "2026-12-02 13:17:18",
+ "ends": "2026-12-02 18:57:18",
  "counts": {
-  "launches_seen": 6444,
-  "candidates_evaluated": 246,
-  "passed_filters": 13,
+  "launches_seen": 146,
+  "candidates_evaluated": 6,
+  "passed_filters": 0,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 2
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 170,
-  "dev holds too much": 19,
-  "score # below min #": 19,
-  "weak live activity (#m buys/sells/volume)": 9,
-  "serial dev (many launches, low graduation)": 7,
-  "copycat X link": 7,
-  "serial dev (many launches, none graduated)": 6,
-  "bundler rate high": 3,
-  "dumped #% during confirm wait": 2,
-  "watch: down #% from peak": 1,
-  "watch: sellers outweigh buyers (last #m)": 1,
-  "mcap out of range": 1
+  "dev already sold": 3,
+  "serial dev (many launches, none graduated)": 1,
+  "bundler rate high": 1,
+  "score # below min #": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,42 +26,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2084,
-  "errors": 1,
+  "calls": 30,
+  "errors": 0,
   "rate_limited": 0,
-  "timeouts": 1,
-  "last_error": "cli timeout after 15s: market trenches --chain sol --type new_creation",
-  "last_ok": 1796210158.9327104
+  "timeouts": 0,
+  "last_error": "",
+  "last_ok": 1796210521.2498226
  },
- "sol_usd": 72.33229904848824,
+ "sol_usd": 72.27348103250357,
  "error_count": 0,
- "api_warnings": 1,
+ "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 13:15:25",
-  "monitor": "2026-12-02 13:15:31",
+  "scan": "2026-12-02 13:22:01",
+  "monitor": "2026-12-02 13:22:06",
   "price": null,
-  "heartbeat": "2026-12-02 13:14:47"
+  "heartbeat": "2026-12-02 13:21:18"
  },
  "ticks_epoch": {
-  "scan": 1796210125.9826398,
-  "monitor": 1796210131.4411733,
+  "scan": 1796210521.2501292,
+  "monitor": 1796210526.6153347,
   "price": 0,
-  "heartbeat": 1796210087.186626
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 7,
-  "rugged_70pct": 1,
-  "examples": [
-   "PONK pumped (skip $3265 -> ATH $9247, why: dev already sold)",
-   "SOCIAL pumped (skip $4466 -> ATH $9556, why: dev already sold)",
-   "ATM pumped (skip $4437 -> ATH $13746, why: dev holds too much)",
-   "BONKv2 pumped (skip $4817 -> ATH $10654, why: activity)",
-   "NESSUS pumped (skip $4835 -> ATH $12061, why: dev already sold)",
-   "PUMPCHAN pumped (skip $4435 -> ATH $10353, why: dev already sold)",
-   "NICK pumped (skip $3498 -> ATH $7897, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1796210478.6908937
  }
 }
