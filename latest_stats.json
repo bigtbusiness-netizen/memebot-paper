@@ -1,88 +1,54 @@
 {
- "updated": "2026-12-02 18:57:34",
- "final": true,
- "pid": 2355,
- "started": "2026-12-02 13:17:18",
- "ends": "2026-12-02 18:57:18",
+ "updated": "2026-12-02 19:03:42",
+ "final": false,
+ "pid": 2613,
+ "started": "2026-12-02 18:58:54",
+ "ends": "2026-12-03 00:38:54",
  "counts": {
-  "launches_seen": 10573,
-  "candidates_evaluated": 333,
-  "passed_filters": 14,
+  "launches_seen": 230,
+  "candidates_evaluated": 12,
+  "passed_filters": 1,
   "security_rejects": 0,
-  "bought": 1,
-  "confirm_rejects": 1
+  "bought": 0,
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 222,
-  "score # below min #": 21,
-  "dev holds too much": 19,
-  "bundler rate high": 17,
-  "serial dev (many launches, low graduation)": 16,
-  "weak live activity (#m buys/sells/volume)": 10,
-  "mcap out of range": 6,
-  "serial dev (many launches, none graduated)": 6,
-  "snipers hold too much": 6,
-  "copycat X link": 4,
-  "top# concentration": 2,
-  "mcap ran before entry": 1,
-  "sellers outweigh buyers (last #m)": 1,
-  "watch: sellers outweigh buyers (last #m)": 1,
-  "BOUGHT": 1
+  "dev already sold": 7,
+  "serial dev (many launches, low graduation)": 1,
+  "score # below min #": 1,
+  "mcap out of range": 1,
+  "bundler rate high": 1,
+  "weak live activity (#m buys/sells/volume)": 1
  },
  "watching": [],
  "open_positions": [],
- "closed": [
-  {
-   "symbol": "Stream",
-   "mint": "bDDHGhjFAR7SZw8kKdTXTS8DQokqFrydnchfcnQpump",
-   "entry_mcap": 6123,
-   "exit_reason": "early dump -23% in 1.1m",
-   "pnl_usd": -0.726,
-   "pnl_pct": -36.3,
-   "held_min": 1.1
-  }
- ],
- "realized_pnl_usd": -0.726,
+ "closed": [],
+ "realized_pnl_usd": 0,
  "unrealized_pnl_usd": 0,
- "total_pnl_usd": -0.726,
- "win_rate": 0.0,
+ "total_pnl_usd": 0,
+ "win_rate": null,
  "api": {
-  "calls": 2096,
+  "calls": 32,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796230654.4315853
+  "last_ok": 1796231017.6920674
  },
- "sol_usd": 72.43339252262176,
+ "sol_usd": 72.23185666656539,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 18:57:01",
-  "monitor": "2026-12-02 18:57:06",
-  "price": "2026-12-02 17:06:31",
-  "heartbeat": "2026-12-02 18:56:31"
+  "scan": "2026-12-02 19:03:37",
+  "monitor": "2026-12-02 19:03:42",
+  "price": null,
+  "heartbeat": "2026-12-02 19:02:55"
  },
  "ticks_epoch": {
-  "scan": 1796230621.4706624,
-  "monitor": 1796230626.9206817,
-  "price": 1796223991.1309533,
-  "heartbeat": 1796230591.4457355
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 7,
-  "rugged_70pct": 0,
-  "examples": [
-   "CWB pumped (skip $4038 -> ATH $12130, why: dev already sold)",
-   "Obvious pumped (skip $4352 -> ATH $10401, why: dev already sold)",
-   "independ pumped (skip $3249 -> ATH $11930, why: dev already sold)",
-   "Disaster pumped (skip $3100 -> ATH $10037, why: dev already sold)",
-   "GENNYKIT pumped (skip $4809 -> ATH $21297, why: activity)",
-   "Jellykit pumped (skip $4483 -> ATH $9714, why: activity)",
-   "Chonk pumped (skip $3610 -> ATH $8853, why: dev already sold)"
-  ],
-  "errors": 0
+  "scan": 1796231017.692352,
+  "monitor": 1796231022.9568343,
+  "price": 0,
+  "heartbeat": 1796230975.028287
  }
 }
