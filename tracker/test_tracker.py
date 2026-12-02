@@ -48,3 +48,14 @@ def test_report_writes(tmp_path):
     report.write(str(src), str(dst))
     s = dst.read_text()
     assert "scored: **2**" in s and "| BOT-LIKE: <$5k + dev holding + smart>=1 | 1 | **1 (100%)**" in s
+
+
+def test_429_inside_good_reply_is_not_a_rate_limit():
+    j = tracker._parse(0, '{"list":[{"time":1,"open":"0.00004291","close":"0.0000429"}]}', "")
+    assert j["list"][0]["open"] == "0.00004291"
+
+
+def test_real_rate_limit_raises():
+    import pytest
+    with pytest.raises(tracker.RateLimited):
+        tracker._parse(1, "", "error 429 RATE_LIMIT_BANNED")

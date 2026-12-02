@@ -41,23 +41,32 @@ class RateLimited(Exception):
 
 
 def gm(args: list[str]) -> dict:
-    global _last_call, _cool_until
+    global _last_call
     wait = max(_cool_until, _last_call + MIN_GAP_S) - time.time()
     if wait > 0:
         time.sleep(wait)
     _last_call = time.time()
     STATS["calls"] += 1
     p = subprocess.run([CLI, *args, "--raw"], capture_output=True, text=True, timeout=40)
-    out = (p.stdout or "") + (p.stderr or "")
+    return _parse(p.returncode, p.stdout or "", p.stderr or "")
+
+
+def _parse(rc: int, stdout: str, stderr: str) -> dict:
+    """Rate limits are only looked for when the call FAILED: a good kline reply can contain '429' in its
+    prices, and treating that as a ban froze scoring on the first such coin (bug in the first version)."""
+    global _cool_until
+    if rc == 0 and stdout.lstrip().startswith(("{", "[")):
+        try:
+            return json.loads(stdout)
+        except ValueError:
+            pass
+    out = stderr + stdout
     if "RATE_LIMIT" in out or "429" in out[:300]:
         STATS["rate_limited"] += 1
         _cool_until = time.time() + RATE_COOLDOWN_S
         raise RateLimited(out[:120])
-    try:
-        return json.loads(p.stdout)
-    except Exception as e:  # noqa: BLE001
-        STATS["errors"] += 1
-        raise RuntimeError(f"bad json: {out[:160]}") from e
+    STATS["errors"] += 1
+    raise RuntimeError(f"gmgn failed rc={rc}: {out[:160]}")
 
 
 def num(x) -> float:
