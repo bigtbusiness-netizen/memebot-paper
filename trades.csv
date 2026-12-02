@@ -48,3 +48,4 @@ time,action,mint,symbol,name,reason,price_usd,mcap_usd,usd_value,pnl_usd,pnl_pct
 2026-12-01 04:06:46,SELL,G2oKUoxpyH3mdBgotmjQhFtRyr5uhoYS7DZYcyAdpump,PONZIFI,PonziFI,stop loss -49%,3.0342e-06,3034,0.82,-1.18,-59.2,,
 2026-12-02 17:05:23,BUY,bDDHGhjFAR7SZw8kKdTXTS8DQokqFrydnchfcnQpump,Stream,STREAMOORE,passed GMGN filters + confirm,6.1232e-06,6123,2.00,,,5.64,age 7m holders 62 top10 16% smart 1 kol 0 5m 280b/69s $4650 dev_launches 1 confirmed v2.2 checks 3 age 7.9m 1m 48b peak_dd 4%
 2026-12-02 17:06:31,SELL,bDDHGhjFAR7SZw8kKdTXTS8DQokqFrydnchfcnQpump,Stream,STREAMOORE,early dump -23% in 1.1m,4.9820e-06,4982,1.27,-0.73,-36.3,,
+2026-12-03 00:40:26,MARKER,,v2.3,strategy version start,"v2.3 started: spot cap $5,000, buy cap $5,000, buy age >= 3m, survival re-checks",,,,,,,
