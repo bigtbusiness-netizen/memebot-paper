@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02 22:43:57",
+ "updated": "2026-12-02 23:14:07",
  "final": false,
  "pid": 2613,
  "started": "2026-12-02 18:58:54",
  "ends": "2026-12-03 00:38:54",
  "counts": {
-  "launches_seen": 8731,
-  "candidates_evaluated": 223,
-  "passed_filters": 18,
+  "launches_seen": 9714,
+  "candidates_evaluated": 246,
+  "passed_filters": 22,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 137,
-  "dev holds too much": 24,
-  "weak live activity (#m buys/sells/volume)": 16,
-  "score # below min #": 11,
-  "serial dev (many launches, low graduation)": 8,
+  "dev already sold": 149,
+  "dev holds too much": 25,
+  "weak live activity (#m buys/sells/volume)": 20,
+  "score # below min #": 12,
+  "serial dev (many launches, low graduation)": 10,
+  "bundler rate high": 7,
   "mcap out of range": 7,
-  "bundler rate high": 6,
   "snipers hold too much": 4,
   "copycat X link": 4,
+  "serial dev (many launches, none graduated)": 4,
   "top# concentration": 2,
-  "dev sold during confirm wait": 2,
-  "serial dev (many launches, none graduated)": 2
+  "dev sold during confirm wait": 2
  },
  "watching": [],
  "open_positions": [],
@@ -34,27 +34,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1391,
+  "calls": 1579,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796244237.8123221
+  "last_ok": 1796246037.831562
  },
- "sol_usd": 72.5952310255249,
+ "sol_usd": 72.25435590071001,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 22:43:57",
-  "monitor": "2026-12-02 22:43:55",
+  "scan": "2026-12-02 23:13:57",
+  "monitor": "2026-12-02 23:14:07",
   "price": null,
-  "heartbeat": "2026-12-02 22:43:06"
+  "heartbeat": "2026-12-02 23:14:07"
  },
  "ticks_epoch": {
-  "scan": 1796244237.8127017,
-  "monitor": 1796244235.1501274,
+  "scan": 1796246037.8319962,
+  "monitor": 1796246047.1762056,
   "price": 0,
-  "heartbeat": 1796244186.6565998
+  "heartbeat": 1796246047.3693118
  }
 }
