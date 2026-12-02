@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02 22:14:05",
+ "updated": "2026-12-02 22:43:57",
  "final": false,
  "pid": 2613,
  "started": "2026-12-02 18:58:54",
  "ends": "2026-12-03 00:38:54",
  "counts": {
-  "launches_seen": 7411,
-  "candidates_evaluated": 198,
-  "passed_filters": 15,
+  "launches_seen": 8731,
+  "candidates_evaluated": 223,
+  "passed_filters": 18,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 126,
-  "dev holds too much": 20,
-  "weak live activity (#m buys/sells/volume)": 13,
-  "score # below min #": 10,
+  "dev already sold": 137,
+  "dev holds too much": 24,
+  "weak live activity (#m buys/sells/volume)": 16,
+  "score # below min #": 11,
   "serial dev (many launches, low graduation)": 8,
+  "mcap out of range": 7,
   "bundler rate high": 6,
-  "mcap out of range": 6,
-  "snipers hold too much": 3,
+  "snipers hold too much": 4,
+  "copycat X link": 4,
   "top# concentration": 2,
   "dev sold during confirm wait": 2,
-  "copycat X link": 1,
-  "serial dev (many launches, none graduated)": 1
+  "serial dev (many launches, none graduated)": 2
  },
  "watching": [],
  "open_positions": [],
@@ -34,27 +34,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1205,
+  "calls": 1391,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796242437.805435
+  "last_ok": 1796244237.8123221
  },
- "sol_usd": 72.59046298226116,
+ "sol_usd": 72.5952310255249,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-02 22:13:57",
-  "monitor": "2026-12-02 22:13:55",
+  "scan": "2026-12-02 22:43:57",
+  "monitor": "2026-12-02 22:43:55",
   "price": null,
-  "heartbeat": "2026-12-02 22:14:05"
+  "heartbeat": "2026-12-02 22:43:06"
  },
  "ticks_epoch": {
-  "scan": 1796242437.8058317,
-  "monitor": 1796242435.1225312,
+  "scan": 1796244237.8127017,
+  "monitor": 1796244235.1501274,
   "price": 0,
-  "heartbeat": 1796242445.0590117
+  "heartbeat": 1796244186.6565998
  }
 }
