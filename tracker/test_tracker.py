@@ -64,3 +64,14 @@ def test_real_rate_limit_raises():
 def test_path_is_relative_to_first_sight_and_capped():
     p = tracker.path([k(-1, 1, 9, 1, 2), k(0, 2, 2, 2, 2), k(1, 2, 3, 1, 2.5), k(200, 2, 50, 2, 2)], T0 + 30)
     assert p == [[0.5, 1.5, 0.5, 1.25]]
+
+
+def test_exit_sim_basic():
+    import exits
+    path = [[1, 1.1, 0.95, 1.0], [2, 2.2, 1.0, 2.0], [3, 2.0, 0.5, 0.6]]
+    full = exits.sim(path, 1.0, 1.0, 0.0, 0.35, 45, 0)        # sell all at 2x
+    assert abs(full - (2 * 0.96 / 1.04 - 1 - (0.07 * 2 + 0.14) / 2)) < 1e-9
+    stopped = exits.sim([[1, 1.0, 0.6, 0.7]], 1.0, 1.0, 0.0, 0.35, 45, 0)
+    assert abs(stopped - (0.65 * 0.96 / 1.04 - 1 - 0.14)) < 1e-9
+    timed = exits.sim([[1, 1.1, 0.9, 1.05], [10, 1.2, 1.0, 1.1]], 1.0, 1.0, 0.0, 0.35, 5, 0)
+    assert abs(timed - (1.05 * 0.96 / 1.04 - 1 - 0.14)) < 1e-9
