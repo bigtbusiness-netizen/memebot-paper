@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-03 05:55:38",
- "final": false,
+ "updated": "2026-12-03 06:20:42",
+ "final": true,
  "pid": 2331,
  "started": "2026-12-03 00:40:26",
  "ends": "2026-12-03 06:20:26",
  "counts": {
-  "launches_seen": 9469,
-  "candidates_evaluated": 256,
+  "launches_seen": 9968,
+  "candidates_evaluated": 277,
   "passed_filters": 14,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 3
  },
  "filtered_by_reason": {
-  "dev already sold": 157,
-  "serial dev (many launches, low graduation)": 20,
-  "score # below min #": 16,
-  "dev holds too much": 15,
+  "dev already sold": 170,
+  "serial dev (many launches, low graduation)": 22,
+  "dev holds too much": 18,
+  "score # below min #": 17,
   "copycat X link": 11,
   "weak live activity (#m buys/sells/volume)": 11,
-  "bundler rate high": 7,
-  "serial dev (many launches, none graduated)": 6,
+  "bundler rate high": 8,
+  "serial dev (many launches, none graduated)": 7,
   "mcap out of range": 3,
   "top# concentration": 2,
   "snipers hold too much": 2,
@@ -36,27 +36,40 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1923,
+  "calls": 2086,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796270129.0708811
+  "last_ok": 1796271642.09096
  },
- "sol_usd": 71.08707445710459,
+ "sol_usd": 71.03925894537242,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 05:55:29",
-  "monitor": "2026-12-03 05:55:38",
+  "scan": "2026-12-03 06:20:09",
+  "monitor": "2026-12-03 06:20:14",
   "price": null,
-  "heartbeat": "2026-12-03 05:54:50"
+  "heartbeat": "2026-12-03 06:19:51"
  },
  "ticks_epoch": {
-  "scan": 1796270129.0711834,
-  "monitor": 1796270138.5301669,
+  "scan": 1796271609.0913026,
+  "monitor": 1796271614.5542734,
   "price": 0,
-  "heartbeat": 1796270090.6368284
+  "heartbeat": 1796271591.7424774
+ },
+ "skipped_followup": {
+  "checked": 15,
+  "pumped_2x": 5,
+  "rugged_70pct": 0,
+  "examples": [
+   "RICHIE pumped (skip $4920 -> ATH $12481, why: score 2.21 below min 4.0)",
+   "SBRIDGE pumped (skip $4367 -> ATH $9624, why: activity)",
+   "AGI pumped (skip $3487 -> ATH $8436, why: activity)",
+   "OTHERHAND pumped (skip $3056 -> ATH $7376, why: dev already sold)",
+   "YOMOGI pumped (skip $4052 -> ATH $10421, why: dev already sold)"
+  ],
+  "errors": 0
  }
 }
