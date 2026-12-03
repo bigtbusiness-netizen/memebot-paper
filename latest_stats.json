@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-03 03:55:29",
+ "updated": "2026-12-03 04:25:29",
  "final": false,
  "pid": 2331,
  "started": "2026-12-03 00:40:26",
  "ends": "2026-12-03 06:20:26",
  "counts": {
-  "launches_seen": 6268,
-  "candidates_evaluated": 162,
-  "passed_filters": 8,
+  "launches_seen": 7045,
+  "candidates_evaluated": 181,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 1
  },
  "filtered_by_reason": {
-  "dev already sold": 97,
-  "score # below min #": 13,
-  "serial dev (many launches, low graduation)": 12,
-  "dev holds too much": 11,
+  "dev already sold": 111,
+  "serial dev (many launches, low graduation)": 14,
+  "score # below min #": 12,
+  "dev holds too much": 12,
   "copycat X link": 10,
-  "weak live activity (#m buys/sells/volume)": 7,
+  "weak live activity (#m buys/sells/volume)": 8,
   "bundler rate high": 4,
-  "serial dev (many launches, none graduated)": 3,
+  "serial dev (many launches, none graduated)": 4,
+  "mcap out of range": 2,
   "top# concentration": 1,
   "insider/rat traders high": 1,
   "snipers hold too much": 1,
-  "mcap out of range": 1,
   "dumped #% during confirm wait": 1
  },
  "watching": [],
@@ -35,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1189,
+  "calls": 1371,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796262929.0255735
+  "last_ok": 1796264729.0129662
  },
- "sol_usd": 71.24705088873498,
+ "sol_usd": 71.02874794109742,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 03:55:29",
-  "monitor": "2026-12-03 03:55:26",
+  "scan": "2026-12-03 04:25:29",
+  "monitor": "2026-12-03 04:25:26",
   "price": null,
-  "heartbeat": "2026-12-03 03:54:41"
+  "heartbeat": "2026-12-03 04:24:44"
  },
  "ticks_epoch": {
-  "scan": 1796262929.0258749,
-  "monitor": 1796262926.4190779,
+  "scan": 1796264729.0132136,
+  "monitor": 1796264726.447451,
   "price": 0,
-  "heartbeat": 1796262881.9081433
+  "heartbeat": 1796264684.4264922
  }
 }
