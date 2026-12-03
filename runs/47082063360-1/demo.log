@@ -284,3 +284,80 @@
 2026-12-03 16:45:48 HEARTBEAT up 282.3m left 57.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 2s ago px -1s ago api 1712/0t0 r0 errors 0
 2026-12-03 16:46:49 HEARTBEAT up 283.3m left 56.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 2s ago px -1s ago api 1718/0t0 r0 errors 0
 2026-12-03 16:47:49 HEARTBEAT up 284.3m left 55.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 2s ago px -1s ago api 1724/0t0 r0 errors 0
+2026-12-03 16:48:49 HEARTBEAT up 285.3m left 54.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1730/0t0 r0 errors 0
+2026-12-03 16:49:49 HEARTBEAT up 286.3m left 53.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1736/0t0 r0 errors 0
+2026-12-03 16:50:49 HEARTBEAT up 287.3m left 52.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1742/0t0 r0 errors 0
+2026-12-03 16:51:49 HEARTBEAT up 288.3m left 51.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1748/0t0 r0 errors 0
+2026-12-03 16:52:49 HEARTBEAT up 289.3m left 50.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1754/0t0 r0 errors 0
+2026-12-03 16:53:49 HEARTBEAT up 290.3m left 49.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1760/0t0 r0 errors 0
+2026-12-03 16:54:49 HEARTBEAT up 291.3m left 48.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1766/0t0 r0 errors 0
+2026-12-03 16:55:49 HEARTBEAT up 292.3m left 47.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1772/0t0 r0 errors 0
+2026-12-03 16:56:49 HEARTBEAT up 293.3m left 46.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1778/0t0 r0 errors 0
+2026-12-03 16:57:49 HEARTBEAT up 294.3m left 45.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 12s ago mon 3s ago px -1s ago api 1784/0t0 r0 errors 0
+2026-12-03 16:58:49 HEARTBEAT up 295.3m left 44.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1790/0t0 r0 errors 0
+2026-12-03 16:59:49 HEARTBEAT up 296.3m left 43.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1796/0t0 r0 errors 0
+2026-12-03 16:59:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:00:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:00:49 HEARTBEAT up 297.3m left 42.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1802/0t0 r0 errors 0
+2026-12-03 17:01:49 HEARTBEAT up 298.3m left 41.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1808/0t0 r0 errors 0
+2026-12-03 17:02:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:02:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:02:50 HEARTBEAT up 299.3m left 40.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1814/0t0 r0 errors 0
+2026-12-03 17:02:57 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:03:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:03:50 HEARTBEAT up 300.3m left 39.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 3s ago px -1s ago api 1820/0t0 r0 errors 0
+2026-12-03 17:04:50 HEARTBEAT up 301.3m left 38.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1826/0t0 r0 errors 0
+2026-12-03 17:05:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:05:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:05:50 HEARTBEAT up 302.3m left 37.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1832/0t0 r0 errors 0
+2026-12-03 17:05:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:06:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:06:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:06:50 HEARTBEAT up 303.3m left 36.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1838/0t0 r0 errors 0
+2026-12-03 17:06:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:07:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:07:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:07:50 HEARTBEAT up 304.3m left 35.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1844/0t0 r0 errors 0
+2026-12-03 17:07:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:08:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:08:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:08:50 HEARTBEAT up 305.3m left 34.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1850/0t0 r0 errors 0
+2026-12-03 17:08:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:09:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:09:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:09:50 HEARTBEAT up 306.3m left 33.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1856/0t0 r0 errors 0
+2026-12-03 17:09:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:10:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:10:37 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:10:50 HEARTBEAT up 307.3m left 32.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1862/0t0 r0 errors 0
+2026-12-03 17:10:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:11:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:11:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:11:50 HEARTBEAT up 308.3m left 31.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1868/0t0 r0 errors 0
+2026-12-03 17:11:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:12:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:12:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:12:50 HEARTBEAT up 309.3m left 30.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1874/0t0 r0 errors 0
+2026-12-03 17:12:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:13:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:13:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:13:50 HEARTBEAT up 310.3m left 29.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1880/0t0 r0 errors 0
+2026-12-03 17:13:56 wind-down: 4 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:14:16 wind-down: 4 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:14:36 wind-down: 4 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:14:50 HEARTBEAT up 311.3m left 28.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1886/0t0 r0 errors 0
+2026-12-03 17:14:56 wind-down: 4 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:15:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:15:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:15:50 HEARTBEAT up 312.3m left 27.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 13s ago mon 4s ago px -1s ago api 1892/0t0 r0 errors 0
+2026-12-03 17:15:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:16:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:16:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:16:50 HEARTBEAT up 313.3m left 26.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 14s ago mon 4s ago px -1s ago api 1898/0t0 r0 errors 0
+2026-12-03 17:16:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:17:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:17:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:17:50 HEARTBEAT up 314.3m left 25.7m open 0 [-] closed 0 pnl $+0.00 unreal $+0.00 watching 0 scan 14s ago mon 4s ago px -1s ago api 1904/0t0 r0 errors 0
+2026-12-03 17:17:56 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:18:16 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
+2026-12-03 17:18:36 wind-down: 2 candidate(s) ignored, no new buys in the last 50m of the run
