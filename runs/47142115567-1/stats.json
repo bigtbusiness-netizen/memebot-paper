@@ -1,33 +1,34 @@
 {
- "updated": "2026-12-03 21:00:08",
+ "updated": "2026-12-03 21:30:08",
  "final": false,
  "pid": 2338,
  "started": "2026-12-03 17:45:04",
  "ends": "2026-12-03 23:25:04",
  "counts": {
-  "launches_seen": 7537,
-  "candidates_evaluated": 191,
-  "passed_filters": 13,
+  "launches_seen": 8527,
+  "candidates_evaluated": 219,
+  "passed_filters": 16,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 121,
-  "score # below min #": 12,
-  "weak live activity (#m buys/sells/volume)": 9,
-  "dev holds too much": 9,
+  "dev already sold": 140,
+  "score # below min #": 13,
+  "weak live activity (#m buys/sells/volume)": 11,
+  "dev holds too much": 10,
   "copycat X link": 8,
   "bundler rate high": 7,
+  "serial dev (many launches, none graduated)": 7,
+  "serial dev (many launches, low graduation)": 6,
   "snipers hold too much": 5,
-  "serial dev (many launches, low graduation)": 5,
-  "serial dev (many launches, none graduated)": 4,
   "mcap out of range": 4,
   "watch: buyers dried up (last #m)": 2,
   "top# concentration": 2,
   "mcap $#,# above $#,# hard cap": 1,
   "watch: sellers outweigh buyers (last #m)": 1,
-  "age window": 1
+  "age window": 1,
+  "activity faded during confirm": 1
  },
  "watching": [],
  "open_positions": [],
@@ -37,27 +38,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1200,
+  "calls": 1387,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796324408.0307832
+  "last_ok": 1796326208.0511978
  },
- "sol_usd": 66.97887742976249,
+ "sol_usd": 66.74161826871399,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 21:00:08",
-  "monitor": "2026-12-03 21:00:05",
+  "scan": "2026-12-03 21:30:08",
+  "monitor": "2026-12-03 21:30:05",
   "price": null,
-  "heartbeat": "2026-12-03 20:59:19"
+  "heartbeat": "2026-12-03 21:29:21"
  },
  "ticks_epoch": {
-  "scan": 1796324408.0310817,
-  "monitor": 1796324405.3955324,
+  "scan": 1796326208.051522,
+  "monitor": 1796326205.423568,
   "price": 0,
-  "heartbeat": 1796324359.2454345
+  "heartbeat": 1796326161.4853075
  }
 }
