@@ -59,3 +59,8 @@ def test_real_rate_limit_raises():
     import pytest
     with pytest.raises(tracker.RateLimited):
         tracker._parse(1, "", "error 429 RATE_LIMIT_BANNED")
+
+
+def test_path_is_relative_to_first_sight_and_capped():
+    p = tracker.path([k(-1, 1, 9, 1, 2), k(0, 2, 2, 2, 2), k(1, 2, 3, 1, 2.5), k(200, 2, 50, 2, 2)], T0 + 30)
+    assert p == [[0.5, 1.5, 0.5, 1.25]]

@@ -25,7 +25,8 @@ CLI = os.environ.get("GMGN_CLI", "gmgn-cli")
 SCAN_EVERY_S = 90          # one trenches call per 90 s
 MIN_GAP_S = 5              # never two GMGN calls closer than this
 RATE_COOLDOWN_S = 330      # GMGN bans a key ~5 min on overuse; calls during the ban extend it
-SCORE_AFTER_MIN = 50       # candles needed up to first-seen + 45 min, plus a margin
+PATH_MIN = 90              # minute-by-minute price path saved for exit-rule tests
+SCORE_AFTER_MIN = 95       # candles needed up to first-seen + PATH_MIN, plus a margin
 HORIZON_MIN = 45           # same as the bot's time stop
 TP_X, STOP_X = 2.0, 0.65   # bot's TP1 (+100%) and stop (-35%)
 MAX_SCORE_TRIES = 3
@@ -145,6 +146,20 @@ def outcome(candles: list[dict], t0: float) -> dict:
             "end_x": round(num(after[-1]["close"]) / entry, 3)}
 
 
+def path(candles: list[dict], t0: float) -> list[list[float]]:
+    """[minute after first sight, high, low, close] as multiples of the first-sight price, up to PATH_MIN."""
+    c = sorted(candles, key=lambda k: num(k.get("time")))
+    before = [k for k in c if num(k["time"]) / 1000 <= t0]
+    after = [k for k in c if t0 < num(k["time"]) / 1000 <= t0 + PATH_MIN * 60]
+    if not after:
+        return []
+    entry = num(before[-1]["close"]) if before else num(after[0]["open"])
+    if entry <= 0:
+        return []
+    return [[round((num(k["time"]) / 1000 - t0) / 60, 2), round(num(k["high"]) / entry, 4),
+             round(num(k["low"]) / entry, 4), round(num(k["close"]) / entry, 4)] for k in after]
+
+
 def score_due(coins: dict[str, dict], budget_s: float) -> int:
     done, end = 0, time.time() + budget_s
     due = [c for c in coins.values() if c["res"] is None and time.time() - c["t"] >= SCORE_AFTER_MIN * 60]
@@ -154,8 +169,11 @@ def score_due(coins: dict[str, dict], budget_s: float) -> int:
         t0 = int(c["t"])
         try:
             j = gm(["market", "kline", "--chain", "sol", "--address", c["mint"], "--resolution", "1m",
-                    "--from", str(t0 - 120), "--to", str(t0 + (HORIZON_MIN + 2) * 60)])
-            o = outcome((j.get("list") or []) if isinstance(j, dict) else [], c["t"])
+                    "--from", str(t0 - 120), "--to", str(t0 + (PATH_MIN + 2) * 60)])
+            kl = (j.get("list") or []) if isinstance(j, dict) else []
+            o = outcome(kl, c["t"])
+            if o["res"] != "nodata":
+                o["path"] = path(kl, c["t"])
         except RateLimited:
             raise
         except Exception as e:  # noqa: BLE001
