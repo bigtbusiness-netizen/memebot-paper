@@ -1,30 +1,22 @@
 {
- "updated": "2026-12-03 17:43:49",
- "final": true,
- "pid": 2564,
- "started": "2026-12-03 12:03:33",
- "ends": "2026-12-03 17:43:33",
+ "updated": "2026-12-03 17:49:53",
+ "final": false,
+ "pid": 2338,
+ "started": "2026-12-03 17:45:04",
+ "ends": "2026-12-03 23:25:04",
  "counts": {
-  "launches_seen": 8986,
-  "candidates_evaluated": 240,
-  "passed_filters": 9,
+  "launches_seen": 223,
+  "candidates_evaluated": 9,
+  "passed_filters": 1,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 166,
-  "bundler rate high": 18,
-  "score # below min #": 16,
-  "serial dev (many launches, low graduation)": 12,
-  "weak live activity (#m buys/sells/volume)": 8,
-  "mcap out of range": 7,
-  "dev holds too much": 4,
-  "serial dev (many launches, none graduated)": 3,
-  "copycat X link": 2,
-  "top# concentration": 2,
-  "watch: down #% from peak": 1,
-  "snipers hold too much": 1
+  "dev already sold": 5,
+  "bundler rate high": 2,
+  "weak live activity (#m buys/sells/volume)": 1,
+  "serial dev (many launches, none graduated)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -34,41 +26,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2073,
+  "calls": 32,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796312629.6630507
+  "last_ok": 1796312987.9139054
  },
- "sol_usd": 67.31553864551675,
+ "sol_usd": 67.4796022288507,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 17:43:16",
-  "monitor": "2026-12-03 17:43:22",
+  "scan": "2026-12-03 17:49:47",
+  "monitor": "2026-12-03 17:49:53",
   "price": null,
-  "heartbeat": "2026-12-03 17:42:52"
+  "heartbeat": "2026-12-03 17:49:05"
  },
  "ticks_epoch": {
-  "scan": 1796312596.7180498,
-  "monitor": 1796312602.110489,
+  "scan": 1796312987.914203,
+  "monitor": 1796312993.2287507,
   "price": 0,
-  "heartbeat": 1796312572.6480615
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 6,
-  "rugged_70pct": 0,
-  "examples": [
-   "SIGMA pumped (skip $4361 -> ATH $10237, why: dev already sold)",
-   "zero pumped (skip $3368 -> ATH $6825, why: dev already sold)",
-   "souper pumped (skip $4911 -> ATH $19598, why: activity)",
-   "Decembear pumped (skip $3397 -> ATH $8196, why: dev already sold)",
-   "Bill pumped (skip $4885 -> ATH $15541, why: dev already sold)",
-   "PqSC pumped (skip $3686 -> ATH $9055, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1796312945.3535538
  }
 }
