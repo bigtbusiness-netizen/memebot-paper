@@ -1,28 +1,29 @@
 {
- "updated": "2026-12-03 09:06:59",
+ "updated": "2026-12-03 09:36:59",
  "final": false,
  "pid": 2340,
  "started": "2026-12-03 06:21:56",
  "ends": "2026-12-03 12:01:56",
  "counts": {
-  "launches_seen": 3802,
-  "candidates_evaluated": 159,
-  "passed_filters": 3,
+  "launches_seen": 4412,
+  "candidates_evaluated": 179,
+  "passed_filters": 4,
   "security_rejects": 0,
   "bought": 0,
   "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 117,
-  "serial dev (many launches, low graduation)": 10,
-  "score # below min #": 8,
+  "dev already sold": 132,
+  "serial dev (many launches, low graduation)": 11,
+  "score # below min #": 11,
   "mcap out of range": 8,
-  "dev holds too much": 4,
-  "bundler rate high": 4,
-  "weak live activity (#m buys/sells/volume)": 3,
+  "dev holds too much": 5,
+  "weak live activity (#m buys/sells/volume)": 4,
+  "bundler rate high": 3,
   "copycat X link": 2,
-  "serial dev (many launches, none graduated)": 2,
-  "top# concentration": 1
+  "serial dev (many launches, none graduated)": 1,
+  "top# concentration": 1,
+  "snipers hold too much": 1
  },
  "watching": [],
  "open_positions": [],
@@ -32,27 +33,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 998,
+  "calls": 1180,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796281619.4180398
+  "last_ok": 1796283419.3217
  },
- "sol_usd": 66.99959156494322,
+ "sol_usd": 66.53414677165271,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 09:06:59",
-  "monitor": "2026-12-03 09:06:56",
+  "scan": "2026-12-03 09:36:59",
+  "monitor": "2026-12-03 09:36:56",
   "price": null,
-  "heartbeat": "2026-12-03 09:06:08"
+  "heartbeat": "2026-12-03 09:36:10"
  },
  "ticks_epoch": {
-  "scan": 1796281619.418384,
-  "monitor": 1796281616.7241025,
+  "scan": 1796283419.3220475,
+  "monitor": 1796283416.751743,
   "price": 0,
-  "heartbeat": 1796281568.7652721
+  "heartbeat": 1796283370.2044544
  }
 }
