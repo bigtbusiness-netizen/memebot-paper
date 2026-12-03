@@ -1,31 +1,21 @@
 {
- "updated": "2026-12-03 12:02:12",
- "final": true,
- "pid": 2340,
- "started": "2026-12-03 06:21:56",
- "ends": "2026-12-03 12:01:56",
+ "updated": "2026-12-03 12:08:21",
+ "final": false,
+ "pid": 2564,
+ "started": "2026-12-03 12:03:33",
+ "ends": "2026-12-03 17:43:33",
  "counts": {
-  "launches_seen": 8031,
-  "candidates_evaluated": 253,
-  "passed_filters": 10,
+  "launches_seen": 167,
+  "candidates_evaluated": 8,
+  "passed_filters": 2,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 2
+  "confirm_rejects": 0
  },
  "filtered_by_reason": {
-  "dev already sold": 177,
-  "score # below min #": 19,
-  "serial dev (many launches, low graduation)": 14,
-  "mcap out of range": 10,
-  "dev holds too much": 9,
-  "weak live activity (#m buys/sells/volume)": 8,
-  "bundler rate high": 5,
-  "serial dev (many launches, none graduated)": 3,
-  "copycat X link": 2,
-  "top# concentration": 2,
-  "mcap $#,# above $#,# hard cap": 1,
-  "sellers outweigh buyers (last #m)": 1,
-  "snipers hold too much": 1
+  "dev already sold": 5,
+  "weak live activity (#m buys/sells/volume)": 2,
+  "serial dev (many launches, low graduation)": 1
  },
  "watching": [],
  "open_positions": [],
@@ -35,41 +25,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 2077,
+  "calls": 34,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796292132.3768601
+  "last_ok": 1796292496.4992318
  },
- "sol_usd": 65.01120387475052,
+ "sol_usd": 65.60947965342251,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 12:01:39",
-  "monitor": "2026-12-03 12:01:44",
+  "scan": "2026-12-03 12:08:16",
+  "monitor": "2026-12-03 12:08:21",
   "price": null,
-  "heartbeat": "2026-12-03 12:01:21"
+  "heartbeat": "2026-12-03 12:07:33"
  },
  "ticks_epoch": {
-  "scan": 1796292099.420255,
-  "monitor": 1796292104.8865325,
+  "scan": 1796292496.4995687,
+  "monitor": 1796292501.7979915,
   "price": 0,
-  "heartbeat": 1796292081.8000104
- },
- "skipped_followup": {
-  "checked": 15,
-  "pumped_2x": 6,
-  "rugged_70pct": 0,
-  "examples": [
-   "POWHCOIN pumped (skip $3659 -> ATH $9980, why: dev holds too much)",
-   "PQC pumped (skip $3730 -> ATH $10706, why: dev already sold)",
-   "UNCRUST pumped (skip $4841 -> ATH $13790, why: dev already sold)",
-   "PQC pumped (skip $3790 -> ATH $29813, why: dev already sold)",
-   "WPM pumped (skip $4133 -> ATH $14685, why: score 2.50 below min 4.0)",
-   "PQI pumped (skip $3351 -> ATH $7648, why: dev already sold)"
-  ],
-  "errors": 0
+  "heartbeat": 1796292453.8438203
  }
 }
