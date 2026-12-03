@@ -1,29 +1,31 @@
 {
- "updated": "2026-12-03 10:37:08",
+ "updated": "2026-12-03 11:07:08",
  "final": false,
  "pid": 2340,
  "started": "2026-12-03 06:21:56",
  "ends": "2026-12-03 12:01:56",
  "counts": {
-  "launches_seen": 6439,
-  "candidates_evaluated": 215,
-  "passed_filters": 8,
+  "launches_seen": 7038,
+  "candidates_evaluated": 229,
+  "passed_filters": 9,
   "security_rejects": 0,
   "bought": 0,
-  "confirm_rejects": 1
+  "confirm_rejects": 2
  },
  "filtered_by_reason": {
-  "dev already sold": 155,
-  "serial dev (many launches, low graduation)": 13,
-  "score # below min #": 13,
-  "dev holds too much": 8,
-  "mcap out of range": 8,
+  "dev already sold": 163,
+  "serial dev (many launches, low graduation)": 14,
+  "score # below min #": 14,
+  "dev holds too much": 9,
+  "mcap out of range": 9,
   "weak live activity (#m buys/sells/volume)": 7,
   "bundler rate high": 5,
   "copycat X link": 2,
   "serial dev (many launches, none graduated)": 2,
   "top# concentration": 1,
-  "mcap $#,# above $#,# hard cap": 1
+  "mcap $#,# above $#,# hard cap": 1,
+  "sellers outweigh buyers (last #m)": 1,
+  "snipers hold too much": 1
  },
  "watching": [],
  "open_positions": [],
@@ -33,27 +35,27 @@
  "total_pnl_usd": 0,
  "win_rate": null,
  "api": {
-  "calls": 1549,
+  "calls": 1732,
   "errors": 0,
   "rate_limited": 0,
   "timeouts": 0,
   "last_error": "",
-  "last_ok": 1796287019.347721
+  "last_ok": 1796288819.4020393
  },
- "sol_usd": 66.70405503539618,
+ "sol_usd": 66.43242100818658,
  "error_count": 0,
  "api_warnings": 0,
  "errors": [],
  "ticks": {
-  "scan": "2026-12-03 10:36:59",
-  "monitor": "2026-12-03 10:37:08",
+  "scan": "2026-12-03 11:06:59",
+  "monitor": "2026-12-03 11:07:08",
   "price": null,
-  "heartbeat": "2026-12-03 10:36:15"
+  "heartbeat": "2026-12-03 11:06:18"
  },
  "ticks_epoch": {
-  "scan": 1796287019.3480227,
-  "monitor": 1796287028.8076067,
+  "scan": 1796288819.4022956,
+  "monitor": 1796288828.8334897,
   "price": 0,
-  "heartbeat": 1796286975.785406
+  "heartbeat": 1796288778.533754
  }
 }
