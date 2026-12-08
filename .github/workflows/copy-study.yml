@@ -1,0 +1,103 @@
+name: copy-study
+
+# Research only: follows a frozen list of 10 wallets through GMGN's smart-money/KOL feeds and logs what
+# happens after each new position they open. No wallet, no trades. Public demo key. Data: copy-data branch.
+
+on:
+  schedule:
+    - cron: '15 */5 * * *'    # BACKUP only
+  workflow_dispatch:
+    inputs:
+      run_minutes:
+        description: 'Minutes for this run (max ~340)'
+        required: false
+        default: '340'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copy-study
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Nicosia
+  PYTHON_VERSION: '3.12'
+  NODE_VERSION: '22'
+  GMGN_CLI_VERSION: '1.7.2'
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      RUN_TAG: ${{ github.run_id }}-${{ github.run_attempt }}
+      RUN_MINUTES: ${{ github.event.inputs.run_minutes || '340' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '${{ env.PYTHON_VERSION }}' }
+      - uses: actions/setup-node@v5
+        with: { node-version: '${{ env.NODE_VERSION }}' }
+      - name: Install and test
+        run: |
+          pip install pytest
+          python -m pytest -q tracker/test_tracker.py copytrade/test_follow.py
+          npm install -g gmgn-cli@${GMGN_CLI_VERSION}
+          echo "GMGN_CLI=$(command -v gmgn-cli)" >> "$GITHUB_ENV"
+
+      - name: Restore copy-data branch
+        run: |
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p copytrade/data
+          if git fetch -q --depth=1 origin copy-data 2>/dev/null; then
+            git worktree add -q copy-wt FETCH_HEAD
+            (cd copy-wt && git checkout -q -B copy-data)
+            [ -f copy-wt/signals.jsonl ] && cp copy-wt/signals.jsonl copytrade/data/signals.jsonl && echo "restored $(wc -l < copytrade/data/signals.jsonl) signals"
+          else
+            git worktree add -q --detach copy-wt
+            (cd copy-wt && git checkout -q --orphan copy-data && git rm -rqf . && \
+             printf '# copy-data branch\nCopy-trade study data. See SUMMARY.md. No trades.\n' > README.md)
+            echo "new copy-data branch"
+          fi
+
+      - name: Run copy study
+        env:
+          GMGN_API_KEY: gmgn_solbscbaseethmonadtron   # public demo key from the gmgn-cli README
+        run: |
+          ( sleep 900; bash copytrade/scripts/save_state.sh; while sleep 1800; do bash copytrade/scripts/save_state.sh; done ) &
+          SAVER=$!
+          rc=0
+          timeout --signal=TERM --kill-after=60 $(( RUN_MINUTES * 60 + 300 )) python -u copytrade/follow.py || rc=$?
+          kill $SAVER 2>/dev/null || true
+          echo "copy exit code $rc"
+          exit $rc
+
+      - name: Save final state
+        if: always()
+        run: |
+          bash copytrade/scripts/save_state.sh
+          head -6 copy-wt/SUMMARY.md 2>/dev/null || true
+
+  relaunch:
+    needs: run
+    if: ${{ always() && needs.run.result == 'success' && vars.AUTO_RESTART_COPY != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start next run
+        run: |
+          state=$(gh api "repos/$GH_REPO/actions/workflows/copy-study.yml" --jq .state)
+          if [ "$state" != "active" ]; then echo "workflow disabled ($state): not relaunching"; exit 0; fi
+          waiting=$(gh run list --workflow copy-study.yml --limit 20 --json databaseId,status \
+                    --jq "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status==\"queued\" or .status==\"pending\" or .status==\"waiting\" or .status==\"requested\" or .status==\"in_progress\")] | length")
+          if [ "${waiting:-0}" != "0" ]; then echo "$waiting other run(s) already queued/active: not relaunching"; exit 0; fi
+          gh workflow run copy-study.yml --ref "${{ github.ref_name }}"
+          echo "next run requested"
