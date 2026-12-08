@@ -1,7 +1,7 @@
 # Copy-trade study — following 10 frozen wallets (paper, no trades)
 
-- updated: 2026-12-08 21:02 EET
-- signals (a followed wallet opens a new coin): **4** | with price path: **0** of 300 needed | waiting ~95 min: 4 | no data: 0
+- updated: 2026-12-08 21:32 EET
+- signals (a followed wallet opens a new coin): **13** | with price path: **0** of 300 needed | waiting ~95 min: 13 | no data: 0
 - our entry = close of the minute they bought. Median price we pay vs theirs: -
 - results are AFTER costs on a $50 trade (4% per side + network fees). Stop counted first when both hit in one minute.
 
