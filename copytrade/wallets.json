@@ -1,0 +1,106 @@
+{
+ "picked": "2026-12-08",
+ "rule": "active in GMGN smart-money/KOL feed, 30d ROI > 10%, >= 50 tokens traded. List is FROZEN: results after this date are out-of-sample.",
+ "wallets": [
+  {
+   "wallet": "ALk1gEijT8f2wgprQcVjVQJGXQmHTn5L34vNBvPqh4Ex",
+   "roi_30d": 0.4972,
+   "profit_usd_30d": 7451,
+   "tokens_30d": 148,
+   "winrate": 0.363,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "mbCE1K1GcXg7273PWxE4nz6XHHuxxiZeZbNS1Wfknk1",
+   "roi_30d": 0.2701,
+   "profit_usd_30d": 1287,
+   "tokens_30d": 92,
+   "winrate": 0.256,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "7fcKWSXmDLY5idE1UdgAvUovxXx7ohnxMa5Lr7X8sqiL",
+   "roi_30d": 0.265,
+   "profit_usd_30d": 1232,
+   "tokens_30d": 83,
+   "winrate": 0.287,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "AsrqY9WJGh7nJWFJ7zbbhaNL3KTbKjK6yJLbFfaN6Fqo",
+   "roi_30d": 0.2396,
+   "profit_usd_30d": 1168,
+   "tokens_30d": 67,
+   "winrate": 0.323,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+   "roi_30d": 0.1863,
+   "profit_usd_30d": 44740,
+   "tokens_30d": 981,
+   "winrate": 0.628,
+   "src": [
+    "kol"
+   ]
+  },
+  {
+   "wallet": "2mHw5m1H3hWLaCGvGVm8jURjrHhAUV6e55JMeWn1gDBU",
+   "roi_30d": 0.18,
+   "profit_usd_30d": 20526,
+   "tokens_30d": 320,
+   "winrate": 0.246,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "7B9kAfm3f9FXnpmiSbmspSwxex3pjWAooKtJ8ab4i8BQ",
+   "roi_30d": 0.1772,
+   "profit_usd_30d": 14352,
+   "tokens_30d": 551,
+   "winrate": 0.27,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "4fZFcK8ms3bFMpo1ACzEUz8bH741fQW4zhAMGd5yZMHu",
+   "roi_30d": 0.1484,
+   "profit_usd_30d": 25261,
+   "tokens_30d": 1273,
+   "winrate": 0.66,
+   "src": [
+    "kol"
+   ]
+  },
+  {
+   "wallet": "FESMnWYHXR1Nu2wSeqZyBaKW1iQNdECZk3RSu1MMLURy",
+   "roi_30d": 0.1266,
+   "profit_usd_30d": 331,
+   "tokens_30d": 360,
+   "winrate": 0.633,
+   "src": [
+    "smartmoney"
+   ]
+  },
+  {
+   "wallet": "HEBov96RdNZC7vrH9taLXwJ3b7MTHBemSee8nuvwDz3P",
+   "roi_30d": 0.1116,
+   "profit_usd_30d": 15205,
+   "tokens_30d": 563,
+   "winrate": 0.264,
+   "src": [
+    "smartmoney"
+   ]
+  }
+ ]
+}
