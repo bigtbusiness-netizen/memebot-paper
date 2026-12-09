@@ -1,23 +1,23 @@
 # Copy-trade study — following 10 frozen wallets (paper, no trades)
 
-- updated: 2026-12-09 02:27 EET
-- signals (a followed wallet opens a new coin): **56** | with price path: **42** of 300 needed | waiting ~95 min: 14 | no data: 0
-- our entry = close of the minute they bought. Median price we pay vs theirs: **+4.1%**
+- updated: 2026-12-09 02:42 EET
+- signals (a followed wallet opens a new coin): **59** | with price path: **43** of 300 needed | waiting ~95 min: 16 | no data: 0
+- our entry = close of the minute they bought. Median price we pay vs theirs: **+4.0%**
 - results are AFTER costs on a $50 trade (4% per side + network fees). Stop counted first when both hit in one minute.
 
 | exit plan | all signals | older half | newer half | win rate | control (other smart wallets) |
 |---|---|---|---|---|---|
-| old bot rule: +100% half, trail 30%, stop -35%, 45m | **-5.4%** | -33.1% | +22.4% | 26% | -14.4% (n=575) |
-| +40% sell all, stop -20%, 20m | **-6.7%** | -7.3% | -6.1% | 33% | -9.3% (n=575) |
-| +100% half, trail 30%, stop -10%, 90m | **+2.4%** | -16.1% | +20.9% | 19% | -7.5% (n=575) |
-| hold 90m, stop -50% (no target) | **-11.8%** | -39.3% | +15.7% | 12% | -19.7% (n=575) |
+| old bot rule: +100% half, trail 30%, stop -35%, 45m | **-6.2%** | -33.1% | +19.5% | 26% | -15.1% (n=604) |
+| +40% sell all, stop -20%, 20m | **-7.2%** | -7.3% | -7.1% | 33% | -9.6% (n=604) |
+| +100% half, trail 30%, stop -10%, 90m | **+2.0%** | -16.1% | +19.2% | 19% | -7.8% (n=604) |
+| hold 90m, stop -50% (no target) | **-12.2%** | -39.3% | +13.6% | 12% | -20.8% (n=604) |
 
 ## Per wallet (exit plan 1)
 
 | wallet | signals | avg result | win rate |
 |---|---|---|---|
 | 2mHw5m.. | 8 | -36.5% | 0% |
-| 4fZFcK.. | 2 | +115.8% | 100% |
+| 4fZFcK.. | 3 | +63.7% | 67% |
 | 78N177.. | 7 | -29.4% | 0% |
 | 7B9kAf.. | 1 | -40.6% | 0% |
 | 7fcKWS.. | 4 | -6.3% | 25% |
